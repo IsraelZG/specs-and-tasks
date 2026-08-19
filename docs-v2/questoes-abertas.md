@@ -186,4 +186,160 @@ Avelino, Marilda e Ilda são nomes próprios, homenagem a três dos quatro avós
 terceiro pilar segue com o substantivo comum **Contratos**, e a plataforma com o
 provisório **SuperApp**. O esquema de nomes tem um slot vazio evidente.
 
-O namespace do terceiro pilar (ADR-027) fica pendente desta decisão.
+O namespace do terceiro pilar já não depende disto: o ADR-028 o fixou em
+`@contratos/*`.
+
+## Q-10 — Conteúdo do registro de subtipos e arestas
+
+**Status: RESOLVIDA em 2026-08-06 pelo ADR-029.** Os 18 subtipos herdados entram
+por antiguidade, marcados `herdado: true`; `ASSET:INVITE` entra e
+`ASSET:REPUTATION` sai; os cinco verbos-raiz seguem fechados para a forma
+composta, e as 21 arestas simples formam registro. Toda aresta passa a declarar
+domínio e alcance como dado.
+
+A medição desfez a premissa inicial: a lista de verbos-raiz nunca tinha sido
+violada — as 6 arestas compostas em uso conformam todas. O que não tinha regra
+era a forma simples.
+
+## Q-11 — Como expressar disjunção
+
+**Status: RESOLVIDA em 2026-08-06 pelo ADR-030.** Disjunção é uma
+`SPECIFICATION` declarativa, não aresta: é lei, não fato, e aresta negativa não
+existe num grafo append-only de registros assinados. A gramática de perfil segue
+com quatro operadores.
+
+Fica em aberto — herdado do ADR-025 — o que acontece quando uma disjunção é
+introduzida numa rede onde alguém já detém os dois papéis.
+
+## Q-12 — Sistema de documentação do corpus
+
+**Status: RESOLVIDA em 2026-08-06 pelo ADR-031.** Índice gerado e gitignored,
+JSON, backlinks e um check de redefinição por heading; `[[slug]]` readotado no
+v2. Sem RDF nem triple store — reavaliar acima de ~1000 conceitos.
+
+## Ainda em aberto
+
+- **Q-09** — nome da plataforma.
+- O que dirige a escala progressiva de alcance (ADR-024).
+- Caminho de recurso quando regra determinística barra operação legítima
+  (ADR-024).
+- Composição, versionamento e aplicação de perfil a rede viva (ADR-025, ADR-030).
+- Formato da cena e identidade estável de instância (ADR-015, ADR-028).
+- Camadas intermediárias de customização — organização, papel, dispositivo
+  (ADR-016).
+- O que acontece com os dados de um módulo cuja admissão foi revogada (ADR-026).
+- **Inferência como projeção, nunca como registro** — analisado em 2026-08-06,
+  ADR ainda não escrito.
+
+## Q-13 — `CONTENT:INTENT`: admitido e aposentado ao mesmo tempo
+
+**Status: RESOLVIDA em 2026-08-19 pelo ADR-033.** A premissa do ADR-008 era
+falsa: proposta, registro e nó são três coisas, não três nomes. O tipo
+`CONTENT:INTENT` permanece; o que fica aposentado é o uso da palavra para
+designar fase do ciclo. O nó só existe para ator autorizado, e persiste com o
+motivo quando a regra de domínio falha.
+
+O registro abaixo fica como histórico.
+
+O ADR-029 admitiu `CONTENT:INTENT` entre os 18 subtipos herdados. O ADR-008,
+seção "Vocabulário aposentado", aposenta `CONTENT:INTENT` como conceito, em
+favor de **proposta** (comando `duravel` emitido) e **registro** (proposta
+confirmada), dizendo que não há terceiro nome para a mesma coisa.
+
+Não é divergência cosmética. Na ontologia herdada, `CONTENT:INTENT` é o **hub**
+das transações serializadas de `ASSET`: `SPENDS` ancora nele o débito e
+`CREDITS` o crédito. Aposentar o nome sem substituir o papel deixa o modelo de
+transação sem o nó em que as duas âncoras se encontram.
+
+Três saídas possíveis, nenhuma escolhida:
+
+1. o registro confirmado **é** o hub, e `CONTENT:INTENT` some de fato;
+2. o hub é um subtipo com outro nome, e `SPENDS`/`CREDITS` apontam para ele;
+3. o ADR-008 aposentou o vocabulário mas não a estrutura, e `CONTENT:INTENT`
+   permanece como tipo sem ser usado como nome de conceito.
+
+**Bloqueia a escrita da ontologia.** Ver `ADR-029`, `ADR-008`.
+
+## Q-14 — Despacho de efeito externo não tem mecanismo
+
+**Status: aberta. Requisito órfão já no corpus.**
+
+`sdk/connectors.md` §2 regra 2 exige que "uma reentrega com o mesmo
+`external_ref` seja um no-op", e o teste §5.4 verifica isso. **Nada no corpus
+reentrega.** A palavra "efeito" não aparece em nenhum documento fora dos ADRs.
+
+A outbox especificada em `sdk/sqlite-schema.md` §6 é de **propostas do cliente
+para a autoridade**, e seu estado termina em `confirmed`/`rejected`. Ela não
+cobre o caminho inverso — registro confirmado que precisa produzir chamada a
+provedor externo.
+
+Sem esse mecanismo, a chamada acontece no caminho de confirmação, e duas falhas
+ficam abertas: queda entre confirmar e chamar perde o efeito enquanto o grafo
+afirma que ele ocorreu; repetição da confirmação duplica a chamada.
+
+Não é hipotético: `connectors.md` §1 já lista **11 portas de conector** do perfil
+de securitização, 7 delas obrigatórias, e as classes C e D escrevem de volta por
+definição.
+
+Fonte da análise: `C:\Dev2026\securitizadora\HANDOFF-ZEN-PGMQ.md` §8, que prova
+o mecanismo com PGMQ em ambiente dev e recomenda que PGMQ seja **adaptador**, não
+contrato. Consistente com o ADR-003.
+
+Pendente de decisão: nome e forma da porta, e se ela entra agora ou depois dos
+spikes de conector reais.
+
+## Q-15 — O modelo de movimentação de valor não foi migrado para o v2
+
+**Status: aberta. É lacuna de migração, não contradição de desenho.**
+
+O corpus antigo especifica um modelo único e coerente:
+
+- valor mora em **nó** (`ASSET:BALANCE_STATE`), nunca em aresta;
+- uma transferência é um **hub** com âncoras assimétricas — `SPENDS` no **head**
+  do ativo de origem (débito é não-comutativo, serializado por validador),
+  `CREDITS` no **entity_id** do destino (crédito é comutativo, merge aditivo
+  `base + Δ₁ + Δ₂`);
+- **partida dobrada é nativa**: um `SPENDS`, N `CREDITS`. A contabilidade apenas
+  *classifica* esses movimentos em contas, por regra Zen numa SPEC contábil
+  parametrizável por jurisdição (`caderno-3-sdk/17` §1);
+- saldo **não** é soma de peso de aresta. É o payload do head da linhagem; as
+  arestas guardam causalidade e autoria, e os valores ficam cifrados em payloads
+  individuais, sem vazamento na camada de banco plano (`caderno-3-sdk/01`);
+- `asset_balances` é projeção reativa alimentada pelo head, não agregação.
+
+**O v2 não carrega nada disso.** `SPENDS`, `CREDITS` e `BALANCE_STATE` têm zero
+ocorrências fora dos ADRs; `ASSET` aparece 3 vezes, só como `INVITE` e
+`PERMISSION_ID`. E `perfil-securitizacao/titularidade-e-movimentacao.md` define
+`HolderAccount`, `Movement` e `MovementOrder` sem referenciar o modelo.
+
+Pela leitura do corpus antigo, a reconciliação provável é direta: `HolderAccount`
+é **projeção** (como `asset_balances`), e `Movement` é o par `SPENDS`/`CREDITS`
+sobre um hub, com `MovementOrder` carregando a cadeia de aprovação que o modelo
+antigo expressa por `APPROVED_BY`/`RESOLVES`. **Provável não é especificado** — é
+o que falta escrever.
+
+Depende da Q-13: se `CONTENT:INTENT` sai sem substituto estrutural, o hub das
+duas âncoras fica sem nó.
+
+Fontes a migrar: `caderno-2-protocol/01` §2.2, `caderno-2-protocol/04` §4.3,
+`caderno-3-sdk/01`, `caderno-3-sdk/17` §1, `caderno-4-governance/03` §3.5.
+
+## Q-16 — `SyncError` não é definido, e `PROPOSAL_REJECTED` colapsa dois casos
+
+**Status: aberta. Defeito em documento `status: ativo`.**
+
+`protocolo/graph-sync-protocol.md` §2 declara
+`ProposalResult = { status: 'rejected'; error: SyncError }` — e **`SyncError`
+não é definido em lugar nenhum do corpus**. O README do v2 exige "tipos exatos"
+e "nenhum documento deixa decisão de design para o implementador".
+
+Além disso, a tabela §8 tem um único código `PROPOSAL_REJECTED` para
+*"regra de domínio **ou** permissão falhou"*, com ação do cliente *"remover da
+outbox e registrar o motivo"* — sem dizer onde o motivo é registrado. Hoje ele
+evapora.
+
+Os dois casos precisam ser separados porque têm consequências opostas na
+persistência do nó de comando: falha de autorização não deve deixar rastro no
+grafo (senão recusa vira primitiva de escrita para quem não tem permissão);
+falha de regra de domínio sobre ator autorizado deve deixar, porque é fato de
+negócio e alimenta a detecção de anomalia do ADR-024.

@@ -43,7 +43,11 @@ ao validar. O engano morre no portão.
 `ASSET` é o nó de valor e poder transacionável. Seus subtipos cobrem o espaço de
 dano quase inteiro: `asset-permission` e `asset-role` (aumento de escopo),
 `asset-invite` (admissão), `asset-lock` (bloqueio), `asset-consent`
-(consentimento), `asset-reputation`.
+(consentimento).
+
+> **Emenda de 2026-08-06 (ADR-029).** A lista citava `asset-reputation`, que saiu
+> do registro por falhar no critério 1 do portão de minimalismo. O argumento não
+> dependia dele.
 
 `CONTENT` só ganha alcance por `ASSET` — publicar com grande alcance é conceder
 permissão de leitura a muitos, o que é operação de `ASSET`. Um critério só cobre

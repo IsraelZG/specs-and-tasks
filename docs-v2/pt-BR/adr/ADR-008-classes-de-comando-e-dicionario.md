@@ -40,6 +40,13 @@ Um agente lê o dicionário do modo em que está e descobre o que pode fazer.
 
 ## Vocabulário aposentado
 
+> **Emenda de 2026-08-19 (ADR-033).** A primeira alínea abaixo parte de uma
+> premissa falsa. Proposta (envelope do cliente), registro (entrada de feed) e
+> `CONTENT:INTENT` (o nó que o registro confirma) são **três coisas em lugares
+> diferentes**, não três nomes para a mesma. O tipo de nó permanece. Segue
+> aposentado o uso da palavra "intent" para designar fase do ciclo.
+
+
 - **`CONTENT:INTENT` como conceito.** Um comando `duravel` produz uma
   **proposta**; confirmada, ela é um **registro**. Não há terceiro nome para a
   mesma coisa em outro momento do ciclo.
