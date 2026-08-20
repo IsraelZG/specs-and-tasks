@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://superapp/contratos/schema/tipos-canonicos.json",
+  "title": "Tipos canônicos — numérico e temporal",
+  "description": "ADR-036. Adota D-20 (Securitizadora) para numérico; temporal é novo.",
+  "$defs": {
+    "IntegerString": {
+      "type": "string",
+      "pattern": "^-?(0|[1-9][0-9]*)$",
+      "description": "Inteiro serializado como texto. JSON não tem int64."
+    },
+    "Scale": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 18,
+      "description": "Casas decimais. Inteiro, nunca string."
+    },
+    "Amount": {
+      "type": "object",
+      "description": "Valor monetário ou quantidade. Mesma forma; muda o registro da unidade.",
+      "properties": {
+        "value": { "$ref": "#/$defs/IntegerString" },
+        "unit": { "type": "string", "minLength": 1, "maxLength": 16 },
+        "unit_system": { "enum": ["iso4217", "unece_rec20"] },
+        "scale": { "$ref": "#/$defs/Scale" }
+      },
+      "required": ["value", "unit", "unit_system", "scale"],
+      "additionalProperties": false
+    },
+    "Rate": {
+      "type": "object",
+      "description": "Taxa. Carrega período — taxa sem período é ambiguidade.",
+      "properties": {
+        "mantissa": { "$ref": "#/$defs/IntegerString" },
+        "scale": { "$ref": "#/$defs/Scale" },
+        "period": {
+          "type": "string",
+          "pattern": "^P(?:[0-9]+Y)?(?:[0-9]+M)?(?:[0-9]+D)?$",
+          "description": "Duração ISO 8601. P1M = ao mês."
+        }
+      },
+      "required": ["mantissa", "scale", "period"],
+      "additionalProperties": false
+    },
+    "Instant": {
+      "type": "integer",
+      "description": "Milissegundos Unix. Quando algo aconteceu."
+    },
+    "CivilDate": {
+      "type": "object",
+      "description": "Data civil num fuso. Quando algo vence ou produz efeito. NÃO é instante.",
+      "properties": {
+        "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "tz": { "type": "string", "minLength": 3, "description": "IANA, ex. America/Sao_Paulo" }
+      },
+      "required": ["date", "tz"],
+      "additionalProperties": false
+    },
+    "Period": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}$",
+      "description": "Competência. Apuração, folha, fechamento."
+    }
+  }
+}
