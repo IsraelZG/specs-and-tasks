@@ -176,7 +176,12 @@ verificável por leitura, não só por build.
 
 ## Q-09 — Nome da plataforma
 
-**Status:** parcialmente resolvida. O terceiro pilar virou **Contratos** pelo
+**Status: RESOLVIDA em 2026-08-19.** **SuperApp** fica como nome de projeto, sem
+prazo de validade. Nome comercial é decisão de marketing e vem depois; não
+bloqueia arquitetura nem namespace — `@avelino/*`, `@marilda/*`, `@contratos/*` e
+`@ilda/*` não dependem dele.
+
+Registro do que era a questão: O terceiro pilar virou **Contratos** pelo
 ADR-028 — substantivo comum deliberado, porque ele não tem agência. Segue aberto
 apenas o nome da plataforma, provisoriamente **SuperApp**.
 
@@ -300,7 +305,13 @@ spikes de conector reais.
 
 ## Q-15 — O modelo de movimentação de valor não foi migrado para o v2
 
-**Status: aberta. É lacuna de migração, não contradição de desenho.**
+**Status: RESOLVIDA em 2026-08-19 pelo ADR-038.** Migra o hub, as âncoras
+`SPENDS`/`CREDITS`, saldo como payload do head e partida dobrada nativa. NÃO
+migram eleição de validador, quórum K-de-N, lease de líder nem merge aditivo — a
+autoridade única ordena em vez de reconciliar. As âncoras sobrevivem por
+auditoria verificável por terceiro, não por necessidade técnica.
+
+O registro abaixo fica como histórico.
 
 O corpus antigo especifica um modelo único e coerente:
 
@@ -336,7 +347,12 @@ Fontes a migrar: `caderno-2-protocol/01` §2.2, `caderno-2-protocol/04` §4.3,
 
 ## Q-16 — `SyncError` não é definido, e `PROPOSAL_REJECTED` colapsa dois casos
 
-**Status: aberta. Defeito em documento `status: ativo`.**
+**Status: RESOLVIDA em 2026-08-19 pelo ADR-039.** Três classes fechadas no
+protocolo — `unauthorized`, `domain_rule`, `malformed` — com o código específico
+declarado na SPEC do domínio. A classe é a forma, não um campo, porque é ela que
+decide se o nó de comando entra no grafo. Schema e vetores em `contratos/`.
+
+O registro abaixo fica como histórico.
 
 `protocolo/graph-sync-protocol.md` §2 declara
 `ProposalResult = { status: 'rejected'; error: SyncError }` — e **`SyncError`
@@ -356,7 +372,12 @@ negócio e alimenta a detecção de anomalia do ADR-024.
 
 ## Q-17 — Identidade legal não tem tipo de nó
 
-**Status: aberta. Bloqueia o mapeamento de cadastro.**
+**Status: RESOLVIDA em 2026-08-19 pelo ADR-040.** Identidade legal é `CONTENT`
+governado por uma `SPECIFICATION` de identidade, apontado pelo `PROFILE` por
+aresta. Quem age continua sendo `PROFILE`. Separados porque a obrigação de guarda
+expira e a referência de autoria não.
+
+O registro abaixo fica como histórico.
 
 `legal_identity_id` é referenciado **8 vezes** no corpus — `KeyIdentityBinding`,
 `titularidade-e-movimentacao`, `retencao-e-privacidade`, `perfil` — e **nunca é
@@ -384,7 +405,16 @@ o que exatamente pode ser apagado, a fronteira entre os dois nós não fecha.
 
 ## Q-18 — LGPD e retenção obrigatória de instituição financeira
 
-**Status: aberta. Exige pesquisa normativa, não decisão de arquitetura.**
+**Status: RESOLVIDA em 2026-08-19 pelo ADR-040**, com embasamento normativo
+levantado e sujeito a validação jurídica. LGPD art. 16 I autoriza conservação por
+obrigação legal, e art. 18 VI ata o direito de eliminação ao tratamento por
+consentimento — que não é a base da maioria dos dados aqui. O prazo de 10 anos da
+Circular BCB 3.978/2020 domina, então a colisão não morde nesta década.
+
+Decisão: classificação por base legal e prazo entra **agora** (não tem backfill);
+o expurgo é especificado e não construído.
+
+O registro abaixo fica como histórico.
 
 O direito ao esquecimento da LGPD e as normas de guarda do Banco Central
 incidem sobre o mesmo dado com prazos e finalidades diferentes. A arquitetura

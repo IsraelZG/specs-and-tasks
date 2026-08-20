@@ -1,56 +1,238 @@
 {
   "descricao": "Vetores de conformidade dos tipos canônicos (ADR-036). Copie para o projeto consumidor e rode validar.mjs.",
   "validos": [
-    { "nome": "money-brl", "tipo": "Amount",
-      "valor": { "value": "10000", "unit": "BRL", "unit_system": "iso4217", "scale": 2 },
-      "significa": "R$ 100,00" },
-    { "nome": "money-jpy-sem-decimais", "tipo": "Amount",
-      "valor": { "value": "5000", "unit": "JPY", "unit_system": "iso4217", "scale": 0 },
-      "significa": "¥5000 — ISO 4217 dá expoente 0 para JPY" },
-    { "nome": "money-preco-unitario-escala-alta", "tipo": "Amount",
-      "valor": { "value": "35", "unit": "BRL", "unit_system": "iso4217", "scale": 5 },
-      "significa": "R$ 0,00035 — escala legitimamente maior que a unidade menor" },
-    { "nome": "quantidade-kg", "tipo": "Amount",
-      "valor": { "value": "1500", "unit": "KGM", "unit_system": "unece_rec20", "scale": 3 },
-      "significa": "1,5 kg — mesma forma do dinheiro, outro registro" },
-    { "nome": "valor-negativo", "tipo": "Amount",
-      "valor": { "value": "-2550", "unit": "BRL", "unit_system": "iso4217", "scale": 2 },
-      "significa": "-R$ 25,50" },
-    { "nome": "taxa-mensal", "tipo": "Rate",
-      "valor": { "mantissa": "150", "scale": 4, "period": "P1M" },
-      "significa": "1,5% ao mês" },
-    { "nome": "instante", "tipo": "Instant", "valor": 1787169125000,
-      "significa": "quando algo aconteceu" },
-    { "nome": "vencimento", "tipo": "CivilDate",
-      "valor": { "date": "2026-09-10", "tz": "America/Sao_Paulo" },
-      "significa": "vence dia 10 — data civil, não instante" },
-    { "nome": "competencia", "tipo": "Period", "valor": "2026-09",
-      "significa": "apuração de setembro" }
+    {
+      "nome": "money-brl",
+      "tipo": "Amount",
+      "valor": {
+        "value": "10000",
+        "unit": "BRL",
+        "unit_system": "iso4217",
+        "scale": 2
+      },
+      "significa": "R$ 100,00"
+    },
+    {
+      "nome": "money-jpy-sem-decimais",
+      "tipo": "Amount",
+      "valor": {
+        "value": "5000",
+        "unit": "JPY",
+        "unit_system": "iso4217",
+        "scale": 0
+      },
+      "significa": "¥5000 — ISO 4217 dá expoente 0 para JPY"
+    },
+    {
+      "nome": "money-preco-unitario-escala-alta",
+      "tipo": "Amount",
+      "valor": {
+        "value": "35",
+        "unit": "BRL",
+        "unit_system": "iso4217",
+        "scale": 5
+      },
+      "significa": "R$ 0,00035 — escala legitimamente maior que a unidade menor"
+    },
+    {
+      "nome": "quantidade-kg",
+      "tipo": "Amount",
+      "valor": {
+        "value": "1500",
+        "unit": "KGM",
+        "unit_system": "unece_rec20",
+        "scale": 3
+      },
+      "significa": "1,5 kg — mesma forma do dinheiro, outro registro"
+    },
+    {
+      "nome": "valor-negativo",
+      "tipo": "Amount",
+      "valor": {
+        "value": "-2550",
+        "unit": "BRL",
+        "unit_system": "iso4217",
+        "scale": 2
+      },
+      "significa": "-R$ 25,50"
+    },
+    {
+      "nome": "taxa-mensal",
+      "tipo": "Rate",
+      "valor": {
+        "mantissa": "150",
+        "scale": 4,
+        "period": "P1M"
+      },
+      "significa": "1,5% ao mês"
+    },
+    {
+      "nome": "instante",
+      "tipo": "Instant",
+      "valor": 1787169125000,
+      "significa": "quando algo aconteceu"
+    },
+    {
+      "nome": "vencimento",
+      "tipo": "CivilDate",
+      "valor": {
+        "date": "2026-09-10",
+        "tz": "America/Sao_Paulo"
+      },
+      "significa": "vence dia 10 — data civil, não instante"
+    },
+    {
+      "nome": "competencia",
+      "tipo": "Period",
+      "valor": "2026-09",
+      "significa": "apuração de setembro"
+    },
+    {
+      "nome": "erro-nao-autorizado",
+      "tipo": "SyncError",
+      "valor": {
+        "class": "unauthorized",
+        "reason": "capability_insufficient"
+      },
+      "significa": "nó de comando NÃO é criado (ADR-033)"
+    },
+    {
+      "nome": "erro-regra-de-dominio",
+      "tipo": "SyncError",
+      "valor": {
+        "class": "domain_rule",
+        "code": "LIEN_CONFLICT",
+        "specification": "perfil-securitizacao/gravames-e-eventos"
+      },
+      "significa": "ator autorizado, negócio recusou — nó PERSISTE com o motivo"
+    },
+    {
+      "nome": "erro-malformado",
+      "tipo": "SyncError",
+      "valor": {
+        "class": "malformed",
+        "reason": "unknown_version"
+      },
+      "significa": "quarentena; nó não é criado"
+    }
   ],
   "invalidos": [
-    { "nome": "forma-antiga-securitizadora", "tipo": "Amount",
-      "valor": { "value": "10000", "type": "BRL", "decimals": "2" },
-      "porque": "type/decimals foram substituídos por unit/unit_system/scale; scale é inteiro" },
-    { "nome": "valor-como-numero", "tipo": "Amount",
-      "valor": { "value": 10000, "unit": "BRL", "unit_system": "iso4217", "scale": 2 },
-      "porque": "inteiro precisa ser texto — JSON não tem int64" },
-    { "nome": "valor-fracionario", "tipo": "Amount",
-      "valor": { "value": "100.50", "unit": "BRL", "unit_system": "iso4217", "scale": 2 },
-      "porque": "o valor é inteiro escalado; ponto decimal nunca aparece" },
-    { "nome": "escala-como-string", "tipo": "Amount",
-      "valor": { "value": "10000", "unit": "BRL", "unit_system": "iso4217", "scale": "2" },
-      "porque": "scale é inteiro; string cria comparação \"2\" vs 2" },
-    { "nome": "sem-unit-system", "tipo": "Amount",
-      "valor": { "value": "1500", "unit": "KGM", "scale": 3 },
-      "porque": "BRL e KGM vêm de registros diferentes; o código sozinho é ambíguo" },
-    { "nome": "taxa-sem-periodo", "tipo": "Rate",
-      "valor": { "mantissa": "150", "scale": 4 },
-      "porque": "taxa sem período não é número" },
-    { "nome": "vencimento-como-instante", "tipo": "CivilDate", "valor": 1789000000000,
-      "porque": "vencimento é data civil; instante força escolha de fuso na escrita" },
-    { "nome": "data-sem-fuso", "tipo": "CivilDate", "valor": { "date": "2026-09-10" },
-      "porque": "sem fuso, horário de verão desloca o vencimento" },
-    { "nome": "competencia-com-dia", "tipo": "Period", "valor": "2026-09-10",
-      "porque": "competência é ano-mês" }
+    {
+      "nome": "forma-antiga-securitizadora",
+      "tipo": "Amount",
+      "valor": {
+        "value": "10000",
+        "type": "BRL",
+        "decimals": "2"
+      },
+      "porque": "type/decimals foram substituídos por unit/unit_system/scale; scale é inteiro"
+    },
+    {
+      "nome": "valor-como-numero",
+      "tipo": "Amount",
+      "valor": {
+        "value": 10000,
+        "unit": "BRL",
+        "unit_system": "iso4217",
+        "scale": 2
+      },
+      "porque": "inteiro precisa ser texto — JSON não tem int64"
+    },
+    {
+      "nome": "valor-fracionario",
+      "tipo": "Amount",
+      "valor": {
+        "value": "100.50",
+        "unit": "BRL",
+        "unit_system": "iso4217",
+        "scale": 2
+      },
+      "porque": "o valor é inteiro escalado; ponto decimal nunca aparece"
+    },
+    {
+      "nome": "escala-como-string",
+      "tipo": "Amount",
+      "valor": {
+        "value": "10000",
+        "unit": "BRL",
+        "unit_system": "iso4217",
+        "scale": "2"
+      },
+      "porque": "scale é inteiro; string cria comparação \"2\" vs 2"
+    },
+    {
+      "nome": "sem-unit-system",
+      "tipo": "Amount",
+      "valor": {
+        "value": "1500",
+        "unit": "KGM",
+        "scale": 3
+      },
+      "porque": "BRL e KGM vêm de registros diferentes; o código sozinho é ambíguo"
+    },
+    {
+      "nome": "taxa-sem-periodo",
+      "tipo": "Rate",
+      "valor": {
+        "mantissa": "150",
+        "scale": 4
+      },
+      "porque": "taxa sem período não é número"
+    },
+    {
+      "nome": "vencimento-como-instante",
+      "tipo": "CivilDate",
+      "valor": 1789000000000,
+      "porque": "vencimento é data civil; instante força escolha de fuso na escrita"
+    },
+    {
+      "nome": "data-sem-fuso",
+      "tipo": "CivilDate",
+      "valor": {
+        "date": "2026-09-10"
+      },
+      "porque": "sem fuso, horário de verão desloca o vencimento"
+    },
+    {
+      "nome": "competencia-com-dia",
+      "tipo": "Period",
+      "valor": "2026-09-10",
+      "porque": "competência é ano-mês"
+    },
+    {
+      "nome": "erro-sem-classe",
+      "tipo": "SyncError",
+      "valor": {
+        "code": "LIEN_CONFLICT"
+      },
+      "porque": "a classe é o que decide se o nó entra no grafo; sem ela o efeito é indefinido"
+    },
+    {
+      "nome": "erro-classe-antiga",
+      "tipo": "SyncError",
+      "valor": {
+        "class": "PROPOSAL_REJECTED"
+      },
+      "porque": "PROPOSAL_REJECTED fundia autorização com regra de domínio — substituído pelo ADR-039"
+    },
+    {
+      "nome": "erro-dominio-sem-spec",
+      "tipo": "SyncError",
+      "valor": {
+        "class": "domain_rule",
+        "code": "LIEN_CONFLICT"
+      },
+      "porque": "código de domínio precisa dizer qual SPEC o declarou — o protocolo não tem catálogo"
+    },
+    {
+      "nome": "erro-dominio-codigo-livre",
+      "tipo": "SyncError",
+      "valor": {
+        "class": "domain_rule",
+        "code": "lien conflict",
+        "specification": "x"
+      },
+      "porque": "código segue MAIUSCULA_COM_UNDERSCORE"
+    }
   ]
 }

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://superapp/contratos/schema/erro-de-proposta.json",
+  "title": "SyncError — resultado de proposta recusada",
+  "description": "ADR-039. Classes fechadas no protocolo; código aberto no domínio. A classe decide se o nó de comando entra no grafo (ADR-033).",
+  "$defs": {
+    "SyncError": {
+      "oneOf": [
+        {
+          "type": "object",
+          "description": "Ator não autorizado. O nó de comando NÃO é criado.",
+          "properties": {
+            "class": { "const": "unauthorized" },
+            "reason": { "enum": ["signature_invalid", "ucan_invalid", "capability_insufficient", "binding_absent"] }
+          },
+          "required": ["class", "reason"],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "description": "Ator autorizado, regra de negócio recusou. O nó de comando PERSISTE com o motivo.",
+          "properties": {
+            "class": { "const": "domain_rule" },
+            "code": { "type": "string", "pattern": "^[A-Z][A-Z0-9_]{2,63}$", "description": "Declarado na SPECIFICATION do domínio, não no protocolo." },
+            "specification": { "type": "string", "minLength": 1, "description": "Qual SPEC declarou este código." }
+          },
+          "required": ["class", "code", "specification"],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "description": "Formato, versão ou schema desconhecido. O nó de comando NÃO é criado.",
+          "properties": {
+            "class": { "const": "malformed" },
+            "reason": { "enum": ["unknown_version", "schema_violation", "frame_too_large", "decode_failed"] }
+          },
+          "required": ["class", "reason"],
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

@@ -16,6 +16,7 @@ const INT = /^-?(0|[1-9][0-9]*)$/;
 const ISO_DUR = /^P(?:[0-9]+Y)?(?:[0-9]+M)?(?:[0-9]+D)?$/;
 const YMD = /^[0-9]{4}-[0-9]{2}-[0-9]{2}$/;
 const YM = /^[0-9]{4}-[0-9]{2}$/;
+const CODE = /^[A-Z][A-Z0-9_]{2,63}$/;
 const UNIT_SYSTEMS = ['iso4217', 'unece_rec20'];
 
 const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
@@ -63,6 +64,29 @@ const TIPOS = {
   },
   Period(v) {
     return typeof v === 'string' && YM.test(v) ? null : 'esperado YYYY-MM (competência é ano-mês)';
+  },
+  /** ADR-039. A CLASSE decide se o nó de comando entra no grafo — por isso é a forma, não um campo. */
+  SyncError(v) {
+    if (!isObj(v)) return 'esperado objeto';
+    if (v.class === 'unauthorized' || v.class === 'malformed') {
+      const razoes = v.class === 'unauthorized'
+        ? ['signature_invalid', 'ucan_invalid', 'capability_insufficient', 'binding_absent']
+        : ['unknown_version', 'schema_violation', 'frame_too_large', 'decode_failed'];
+      const e = [];
+      if (!razoes.includes(v.reason)) e.push(`reason: esperado um de ${razoes.join('|')}`);
+      const x = extras(v, ['class', 'reason']);
+      if (x.length) e.push(`campos não previstos: ${x.join(', ')}`);
+      return e.length ? e.join(' · ') : null;
+    }
+    if (v.class === 'domain_rule') {
+      const e = [];
+      if (typeof v.code !== 'string' || !CODE.test(v.code)) e.push('code: MAIUSCULA_COM_UNDERSCORE, declarado na SPEC do domínio');
+      if (typeof v.specification !== 'string' || !v.specification) e.push('specification: qual SPEC declarou o código');
+      const x = extras(v, ['class', 'code', 'specification']);
+      if (x.length) e.push(`campos não previstos: ${x.join(', ')}`);
+      return e.length ? e.join(' · ') : null;
+    }
+    return 'class: esperado unauthorized | domain_rule | malformed';
   },
 };
 
