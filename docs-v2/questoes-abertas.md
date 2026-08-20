@@ -353,3 +353,53 @@ persistência do nó de comando: falha de autorização não deve deixar rastro 
 grafo (senão recusa vira primitiva de escrita para quem não tem permissão);
 falha de regra de domínio sobre ator autorizado deve deixar, porque é fato de
 negócio e alimenta a detecção de anomalia do ADR-024.
+
+## Q-17 — Identidade legal não tem tipo de nó
+
+**Status: aberta. Bloqueia o mapeamento de cadastro.**
+
+`legal_identity_id` é referenciado **8 vezes** no corpus — `KeyIdentityBinding`,
+`titularidade-e-movimentacao`, `retencao-e-privacidade`, `perfil` — e **nunca é
+definido como tipo de nó**. É um `Ulid` que aponta para algo sem nome.
+
+O ator existe e está claro: `PROFILE:AUTHENTICATION` é a identidade-âncora, única
+por rede; `PROFILE:PERSONA` são as máscaras, múltiplas; `PROFILE:ORGANIZATION`
+representa PJ. Falta o registro de dados verificados — CPF/CNPJ, documentos, KYC
+— que o perfil referencia.
+
+Opções levantadas, **nenhuma escolhida**:
+
+1. **`CONTENT` sob SPEC de identidade.** Registro passivo e versionado, apontado
+   pelo perfil por aresta. Separa retenção de autoria: apagável enquanto a
+   referência de autoria no ledger sobrevive. Passa no portão do ADR-023 por
+   comportamento sistêmico distinto e arestas exclusivas.
+2. **É o próprio `PROFILE:AUTHENTICATION`.** Um nó só. Simples, mas exclusão de
+   dados pessoais e permanência do ledger colidem no mesmo nó.
+3. **Novo subtipo de `PROFILE`.** Contraria a definição de `PROFILE` na ontologia
+   — "entidades ativas que atuam como sujeitos de ações" —, e identidade legal
+   não age.
+
+A decisão depende da Q-18: sem saber por quanto tempo a retenção é obrigatória e
+o que exatamente pode ser apagado, a fronteira entre os dois nós não fecha.
+
+## Q-18 — LGPD e retenção obrigatória de instituição financeira
+
+**Status: aberta. Exige pesquisa normativa, não decisão de arquitetura.**
+
+O direito ao esquecimento da LGPD e as normas de guarda do Banco Central
+incidem sobre o mesmo dado com prazos e finalidades diferentes. A arquitetura
+precisa saber, antes de definir a identidade legal (Q-17):
+
+- que classes de dado a retenção obrigatória alcança, e por quanto tempo;
+- que classes o titular pode exigir apagar, e a partir de quando;
+- se a base legal de obrigação regulatória suspende o direito de exclusão
+  durante o prazo, ou apenas o posterga;
+- o que acontece com dado pessoal embutido em evidência de operação — anexo,
+  documento assinado, payload de conector.
+
+A resposta define o corte entre o que é apagável e o que é permanente, e portanto
+a fronteira entre o registro de identidade e a referência de autoria.
+
+Isto **não é questão de design**: é levantamento normativo, e a resposta deve ser
+citada, não inferida. `perfil-securitizacao/retencao-e-privacidade.md` já traz a
+matriz de classes documentais e é o ponto de partida.
