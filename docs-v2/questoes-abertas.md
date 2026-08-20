@@ -262,7 +262,17 @@ Três saídas possíveis, nenhuma escolhida:
 
 ## Q-14 — Despacho de efeito externo não tem mecanismo
 
-**Status: aberta. Requisito órfão já no corpus.**
+**Status: RESOLVIDA em 2026-08-19 pelo ADR-034.** Não há fila como store.
+Trabalho pendente é derivado do grafo — nó sem a aresta de conclusão que seu tipo
+de trabalho exige. Tentativa é gravada antes da chamada, com chave derivada do id
+do nó de intenção; tentativa sem resultado significa desfecho desconhecido e
+manda reconciliar, nunca repetir. Posse entre instâncias é determinística e fica
+fora do caminho crítico, porque duplicata é desperdício e não corrupção.
+
+O requisito órfão de `connectors.md` §2 ganhou dono: quem reentrega é o agente de
+sistema que varre pendências.
+
+O registro abaixo fica como histórico.
 
 `sdk/connectors.md` §2 regra 2 exige que "uma reentrega com o mesmo
 `external_ref` seja um no-op", e o teste §5.4 verifica isso. **Nada no corpus
