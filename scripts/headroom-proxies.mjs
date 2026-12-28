@@ -104,6 +104,13 @@ const PROXIES = {
     apiBaseEnv: 'KIMI_API_KEY',
     apiBase: 'https://api.kimi.com/coding/v1',
   },
+  clinepass: {
+    port: 8797,
+    backend: 'anyllm',
+    anyllmProvider: 'openai',
+    apiBaseEnv: 'CLINEPASS_API_KEY',
+    apiBase: 'https://api.cline.bot/api/v1',
+  },
 };
 
 const PID_FILE = join(tmpdir(), 'headroom-proxies.pid.json');
@@ -706,7 +713,7 @@ function queueItem(item){
 }
 function queueCancelAction(item){
   if(!item.token||!item.pid)return '';
-  return '<div class="actions"><button type="button" class="stop" onclick="cancelValidationQueue(\''+item.token+'\',this)">■ Encerrar processo</button></div>';
+  return \`<div class="actions"><button type="button" class="stop" onclick="cancelValidationQueue('\${item.token}',this)">■ Encerrar processo</button></div>\`;
 }
 async function cancelValidationQueue(token,btn){
   if(!confirm('Encerrar o processo que detém a fila de validação? O ticket seguinte poderá iniciar.'))return;

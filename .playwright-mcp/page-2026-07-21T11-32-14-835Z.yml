@@ -1,0 +1,46 @@
+- generic [ref=e1]:
+  - generic: FindBorderBarSize
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e14]:
+        - generic [ref=e17] [cursor=pointer]: Chat
+        - generic [ref=e21] [cursor=pointer]: Board
+        - generic [ref=e25] [cursor=pointer]: Execução
+        - generic [ref=e29] [cursor=pointer]: Frota
+        - generic [ref=e33] [cursor=pointer]: Docs/RAG
+      - generic [ref=e39]:
+        - generic [ref=e40] [cursor=pointer]: Decisões
+        - generic [ref=e43] [cursor=pointer]: Custo
+        - generic [ref=e46] [cursor=pointer]: Config
+        - generic [ref=e49] [cursor=pointer]: Planejamento
+    - generic [ref=e52]: Terminal
+  - generic [ref=e60]:
+    - generic [ref=e61]:
+      - generic [ref=e62]:
+        - generic [ref=e63]: Conversas
+        - button "+ Nova conversa" [ref=e64] [cursor=pointer]
+      - paragraph [ref=e65]: Não foi possível carregar as conversas.
+    - generic [ref=e67]:
+      - generic [ref=e68]:
+        - button "Ocultar conversas" [ref=e69] [cursor=pointer]: «
+        - combobox [disabled] [ref=e70]:
+          - generic: Erro ao carregar
+          - generic [ref=e71]: ▼
+        - generic [ref=e72] [cursor=pointer]:
+          - checkbox "Modo agente" [ref=e73]
+          - text: Modo agente
+        - generic [ref=e74] [cursor=pointer]:
+          - checkbox "CLAUDE.md" [ref=e75]
+          - text: CLAUDE.md
+      - log [ref=e76]
+  - generic [ref=e77]:
+    - generic [ref=e78]: Decisões
+    - generic [ref=e81]: Custo
+    - generic [ref=e84]: Config
+    - generic [ref=e87]: Planejamento
+    - generic [ref=e90]: Terminal
+    - generic [ref=e93]: Chat
+    - generic [ref=e96]: Board
+    - generic [ref=e99]: Execução
+    - generic [ref=e102]: Frota
+    - generic [ref=e105]: Docs/RAG

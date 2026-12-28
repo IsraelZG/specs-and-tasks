@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="better-harness codex-html">
+  <title>Harness Insights · Docs</title>
+  <style>
+    :root { color-scheme: dark; --bg:#111315; --panel:#1a1d20; --panel-2:#21252a; --line:#31363d; --text:#f5f7fa; --muted:#9aa3ad; --blue:#6cb8ff; --blue-2:#1b6ca8; --orange:#ff9a5a; --green:#53d69b; --red:#ff6b6b; }
+    * { box-sizing:border-box; }
+    html { background:var(--bg); scroll-behavior:smooth; }
+    .cjk-phrase { white-space:nowrap; }
+    body { margin:0; min-width:320px; font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:var(--text); background:radial-gradient(circle at 12% -10%,#22364a 0,transparent 34rem),var(--bg); line-height:1.55; }
+    .sr-only { position:absolute!important; width:1px!important; height:1px!important; padding:0!important; margin:-1px!important; overflow:hidden!important; clip:rect(0,0,0,0)!important; white-space:nowrap!important; border:0!important; }
+    body::before { content:""; position:fixed; inset:0; pointer-events:none; opacity:.22; background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px); background-size:28px 28px; }
+    main { position:relative; width:min(1180px,calc(100% - 40px)); margin:0 auto; padding:52px 0 88px; }
+    h1,h2,h3,p { margin-top:0; }
+    .eyebrow,.label { color:var(--blue); font-size:12px; font-weight:700; letter-spacing:.11em; text-transform:uppercase; }
+    .hero { display:grid; grid-template-columns:minmax(0,1fr) 190px; gap:36px; align-items:end; min-height:270px; padding:42px; border:1px solid var(--line); border-radius:28px; background:linear-gradient(135deg,rgba(36,43,51,.96),rgba(21,24,27,.94)); box-shadow:0 28px 70px rgba(0,0,0,.28); }
+    .hero h1 { margin:12px 0 10px; font-size:clamp(42px,7vw,82px); line-height:.96; letter-spacing:-.055em; }
+    .hero p { max-width:760px; margin-bottom:22px; color:#c9d0d8; font-size:18px; }
+    .hero-tags { display:flex; flex-wrap:wrap; gap:8px; }
+    .score-orbit { width:174px; aspect-ratio:1; display:grid; place-content:center; text-align:center; border:14px solid #343a41; border-top-color:var(--blue); border-right-color:var(--blue-2); border-radius:50%; background:#1a2026; box-shadow:inset 0 0 0 1px var(--line); }
+    .score-orbit strong { font-size:44px; line-height:1; }
+    .score-orbit > span { width:110px; margin-top:7px; color:var(--muted); font-size:12px; }
+    .pill { display:inline-flex; align-items:center; min-height:26px; padding:3px 10px; border-radius:999px; color:#d4dae0; background:#30353b; font-size:12px; font-weight:700; }
+    .pill.accent { color:#c9e8ff; background:#164e75; }.pill.good { color:#c9f9e5; background:#165c43; }.pill.warning { color:#ffe1c8; background:#754322; }.pill.danger { color:#ffd4d4; background:#762e31; }.pill.muted,.pill.neutral { color:#c8cdd3; background:#34383d; }
+    .metrics { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:18px 0 54px; }
+    .metric { min-height:126px; padding:22px 24px; border:1px solid var(--line); border-radius:20px; background:rgba(30,34,38,.9); }
+    .metric > span,.metric > small { display:block; color:var(--muted); }.metric > strong { display:block; margin:5px 0 2px; font-size:34px; line-height:1.1; }.metric > small { font-size:12px; }
+    .section { margin-top:64px; scroll-margin-top:24px; }.section-heading { display:flex; justify-content:space-between; gap:30px; align-items:end; margin-bottom:20px; }.section-heading h2 { margin:5px 0 0; font-size:30px; letter-spacing:-.025em; }.section-heading > p { max-width:420px; margin:0; color:var(--muted); text-align:right; font-size:14px; }
+    .dimension-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; }.dimension-card { min-height:230px; padding:19px; border:1px solid var(--line); border-radius:19px; background:linear-gradient(180deg,var(--panel-2),var(--panel)); }.dimension-top { display:flex; min-height:52px; justify-content:space-between; gap:8px; align-items:flex-start; font-weight:700; }.score-line { display:flex; align-items:baseline; gap:4px; margin-top:14px; }.score-line strong { font-size:34px; }.score-line span { color:var(--muted); font-size:12px; }.track { height:8px; margin:8px 0 16px; overflow:hidden; border-radius:999px; background:#30353a; }.track i { display:block; height:100%; border-radius:inherit; background:linear-gradient(90deg,var(--blue-2),var(--blue)); }.dimension-card p { margin:0; color:var(--muted); font-size:13px; }
+    .activity-layout { display:grid; grid-template-columns:minmax(0,1.8fr) minmax(230px,.7fr); gap:14px; }.activity-panel,.subpanel,.finding,.custom-grid article,.evidence-grid,.evidence-note { border:1px solid var(--line); border-radius:19px; background:var(--panel); }.activity-panel { display:flex; min-width:0; flex-direction:column; justify-content:center; padding:22px; overflow:hidden; }.heat-scroll { width:100%; min-width:0; overflow-x:auto; padding-bottom:8px; }.heatmap,.heat-axis { display:grid; grid-template-columns:repeat(var(--heat-days),minmax(13px,1fr)); column-gap:4px; min-width:var(--heat-min-width); }.heatmap { align-items:center; }.heat-cell { width:13px; height:13px; justify-self:center; border-radius:3px; background:#2b3035; }.heat-cell.l1{background:#174d70}.heat-cell.l2{background:#206f9e}.heat-cell.l3{background:#319bd1}.heat-cell.l4{background:#70c9ff}.heat-axis { margin-top:10px; color:var(--muted); font-size:10px; }.heat-tick { justify-self:center; white-space:nowrap; }.heat-tick.first { justify-self:start; }.heat-tick.last { justify-self:end; }.heatmap-empty { color:var(--muted); }.stacked-metrics { display:grid; gap:14px; }.stacked-metrics .metric { min-height:0; }
+    .two-column { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:14px; }.subpanel { padding:22px; }.subpanel h3 { font-size:15px; }.usage-list { display:grid; gap:12px; }.usage-row { display:grid; grid-template-columns:minmax(100px,.75fr) 1fr 52px; gap:12px; align-items:center; font-size:12px; }.usage-row > span { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }.usage-row i { height:7px; overflow:hidden; border-radius:999px; background:#30353a; }.usage-row b { display:block; height:100%; background:linear-gradient(90deg,var(--blue-2),var(--blue)); }.usage-row strong { text-align:right; }
+    .finding-list { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }.finding-card { min-width:0; min-height:220px; display:flex; flex-direction:column; padding:18px; border:1px solid var(--line); border-radius:19px; background:linear-gradient(180deg,#1c2329,var(--panel)); }.finding-card-main { display:grid; gap:10px; }.finding-meta { display:flex; flex-wrap:wrap; gap:7px; }.finding-card h3 { min-height:2.8em; margin:0; display:-webkit-box; overflow:hidden; font-size:17px; line-height:1.4; -webkit-box-orient:vertical; -webkit-line-clamp:2; }.finding-preview { margin:0; color:#c7ced6; display:-webkit-box; overflow:hidden; font-size:13px; line-height:1.55; -webkit-box-orient:vertical; -webkit-line-clamp:2; }.finding-actions,.dialog-actions { display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; margin-top:auto; padding-top:16px; }.action-button { min-height:38px; padding:8px 13px; border:1px solid transparent; border-radius:10px; color:var(--text); background:#30363d; font:inherit; font-size:13px; font-weight:700; cursor:pointer; }.action-button:hover { filter:brightness(1.12); }.action-button:focus-visible { outline:2px solid var(--blue); outline-offset:2px; }.action-button.secondary { color:#cceaff; border-color:#286d9b; background:#164e75; }.action-button.ghost { color:#d4dae0; border-color:var(--line); background:transparent; }.finding-dialog,.manual-copy-dialog { width:min(880px,calc(100vw - 32px)); max-height:calc(100vh - 32px); overflow:auto; padding:24px; border:1px solid var(--line); border-radius:20px; color:var(--text); background:var(--panel); box-shadow:0 30px 90px rgba(0,0,0,.55); }.finding-dialog::backdrop,.manual-copy-dialog::backdrop { background:rgba(4,8,12,.72); }.dialog-heading { display:flex; justify-content:space-between; gap:18px; align-items:flex-start; }.dialog-heading h3 { margin:6px 0 0; font-size:24px; }.dialog-section { margin-top:18px; }.dialog-section p { margin:7px 0 0; color:#d1d7de; }.dialog-section ol,.dialog-section ul { margin:8px 0 0; padding-left:22px; color:#d1d7de; }.manual-copy-dialog textarea { width:100%; min-height:260px; margin-top:14px; padding:14px; resize:vertical; border:1px solid var(--line); border-radius:12px; color:var(--text); background:#11161b; font:13px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace; }.no-js .finding-actions,.no-js .manual-copy-dialog { display:none!important; }.no-js .finding-dialog:not([open]) { display:block; position:static; width:auto; max-height:none; margin-top:16px; box-shadow:none; }
+    .suggestion-block { margin-top:28px; padding-top:24px; border-top:1px solid var(--line); }.suggestion-heading { display:flex; justify-content:space-between; gap:20px; align-items:end; margin-bottom:14px; }.suggestion-heading h3 { margin:4px 0 0; font-size:20px; }.suggestion-heading p { margin:0; color:var(--muted); font-size:12px; }.suggestion-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; }.suggestion { padding:18px; border:1px solid var(--line); border-radius:17px; background:linear-gradient(180deg,#1b252d,var(--panel)); }.suggestion-top { display:flex; justify-content:space-between; gap:8px; }.suggestion h3 { margin:13px 0 7px; font-size:16px; }.suggestion > p { color:#c7ced6; font-size:13px; }.suggestion dl { display:grid; gap:9px; margin:14px 0 0; }.suggestion dl div { display:grid; gap:2px; }.suggestion dt { color:var(--muted); font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }.suggestion dd { margin:0; color:#d7dde4; font-size:12px; }
+    .custom-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; }.custom-grid article { display:flex; gap:14px; align-items:center; padding:18px; }.custom-grid h3 { margin:0; font-size:15px; }.custom-grid p { margin:3px 0 0; color:var(--muted); font-size:12px; }.custom-mark { display:grid; flex:0 0 38px; aspect-ratio:1; place-content:center; border-radius:12px; color:#d9efff; background:#164e75; font-weight:800; }
+    .evidence-grid { display:grid; grid-template-columns:repeat(3,1fr); overflow:hidden; }.evidence-grid div { padding:20px; border-right:1px solid var(--line); border-bottom:1px solid var(--line); }.evidence-grid > div > span,.evidence-grid > div > strong { display:block; }.evidence-grid > div > span { color:var(--muted); font-size:12px; }.evidence-grid > div > strong { margin-top:4px; }.evidence-note { margin-top:14px; padding:20px; }.method-note,.empty { color:var(--muted); }.method-note { max-width:800px; margin:18px 0 0; font-size:13px; }
+    footer { margin-top:64px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:12px; }
+    @media (max-width:1000px) { .finding-list{grid-template-columns:repeat(2,minmax(0,1fr))} }
+    @media (max-width:900px) { .metrics,.dimension-grid{grid-template-columns:repeat(2,1fr)}.activity-layout,.two-column{grid-template-columns:1fr}.evidence-grid{grid-template-columns:repeat(2,1fr)} }
+    @media (max-width:680px) { .finding-list{grid-template-columns:1fr}.finding-card{min-height:0} }
+    @media (max-width:620px) { main{width:min(100% - 24px,1180px);padding-top:18px}.hero{grid-template-columns:1fr;min-height:0;padding:25px;border-radius:22px}.hero h1{font-size:44px}.hero p{font-size:15px}.score-orbit{width:126px}.score-orbit strong{font-size:34px}.metrics{grid-template-columns:1fr;margin-bottom:42px}.metric{min-height:0}.section{margin-top:46px}.section-heading,.suggestion-heading{display:block}.section-heading > p,.suggestion-heading > p{text-align:left;margin-top:8px}.dimension-grid{grid-template-columns:1fr}.dimension-card{min-height:0}.evidence-grid{grid-template-columns:1fr}.usage-row{grid-template-columns:minmax(92px,.7fr) 1fr 44px}.finding-dialog{padding:18px}.dialog-heading{display:grid} }
+    @media print { :root{color-scheme:light;--bg:#fff;--panel:#fff;--panel-2:#f6f8fa;--line:#d8dee4;--text:#111;--muted:#59636e}body{background:#fff}body::before{display:none}.hero{box-shadow:none}.section{break-inside:avoid}.finding-list{display:block}.finding-card{margin-bottom:16px;break-inside:avoid}.finding-actions,.dialog-actions,.manual-copy-dialog{display:none!important}.finding-dialog:not([open]){display:block!important;position:static;width:auto;max-height:none;margin-top:16px;box-shadow:none} }
+  </style>
+</head>
+<body>
+<div id="copy-status" class="sr-only" role="status" aria-live="polite"></div>
+<main id="harness-report" data-report-mode="codex-html">
+<header class="hero" data-section="overview">
+    <div class="hero-copy">
+      <span class="eyebrow">Harness Insights · Codex HTML</span>
+      <h1>specs-and-tasks (Docs)</h1>
+      <p>A same-day docs-v2/ addition (105 files, one commit) is a real architectural reset for the platform, but it isn&#39;t referenced by either entrypoint doc (AGENTS.md, CLAUDE.md), so an agent following the documented routing won&#39;t discover it. The two hardest acceptance controls remain effectively silent: CI has failed on every recorded run for weeks on an unfixed Node/pnpm version mismatch (today&#39;s run failed on unrelated GitHub infrastructure before even reaching that step), and no reviewed check was found closing any sampled Task Episode. A same-day commit-queue bug (docs-v2/ paths silently dropped) was fixed reactively but has no regression test. The remaining findings are smaller wiring gaps carried over from the prior review: an unenforced &#39;no git in this repo&#39; rule, one agent with wider tool access than its declared role, and a couple of stale or missing local docs.</p>
+      <div class="hero-tags"><span class="pill accent">agent-work-loop-v4</span><span class="pill muted">Evidence-bound</span></div>
+    </div>
+    <div class="score-orbit"><strong>5</strong><span>reviewed dimensions</span></div>
+  </header>
+  <div class="metrics">
+    <div class="metric">
+    <span>Loop Effectiveness</span>
+    <strong>44 / 100</strong>
+    <small>Changes after later task outcomes</small>
+  </div>
+    <div class="metric">
+    <span>Asset Health / Repair Progress</span>
+    <strong>0 / 100</strong>
+    <small>0 verified · 0 partial · 12 pending</small>
+  </div>
+    <div class="metric">
+    <span>Sessions analyzed</span>
+    <strong>0 / 0</strong>
+    
+  </div>
+    <div class="metric">
+    <span>Findings</span>
+    <strong>12</strong>
+    <small>1 High · 4 Medium</small>
+  </div>
+  </div>
+  <section class="section" data-section="fluency" aria-labelledby="section-fluency">
+    <div class="section-heading">
+      <div><span class="eyebrow">01 · Readiness</span><h2 id="section-fluency">Five-dimension fluency</h2></div>
+      <p>Scores and states come from the reviewed source.</p>
+    </div>
+    <div class="dimension-grid">
+    <article class="dimension-card" data-dimension-id="task-understanding">
+        <div class="dimension-top"><span>Task Understanding</span><span class="pill muted">Reviewed</span></div>
+        <div class="score-line"><strong>55</strong><span>/ 100</span></div>
+        <div class="track" role="progressbar" aria-label="Task Understanding 55 of 100" aria-valuemin="0" aria-valuemax="100" aria-valuenow="55"><i style="width:55%"></i></div>
+        <p>Root CLAUDE.md/AGENTS.md route clearly to canonical process, but a same-day 105-file architectural addition (docs-v2/) isn&#39;t referenced by either entrypoint, and older drift (a stale agent list, no local AGENTS.md in the two hottest directories, untracked agent-tool artifacts inflating the project&#39;s own risk signal) is still unaddressed.</p>
+      </article>
+<article class="dimension-card" data-dimension-id="controlled-execution">
+        <div class="dimension-top"><span>Controlled Execution</span><span class="pill muted">Reviewed</span></div>
+        <div class="score-line"><strong>42</strong><span>/ 100</span></div>
+        <div class="track" role="progressbar" aria-label="Controlled Execution 42 of 100" aria-valuemin="0" aria-valuemax="100" aria-valuenow="42"><i style="width:42%"></i></div>
+        <p>Setup and package-manager pins are explicit, but the repo&#39;s own &#39;INVIOLAVEL&#39; git-parallelism rule still has no mechanical guardrail, one custom agent still has wider tool access than its declared role, and the orchestrator&#39;s required API keys have no committed template.</p>
+      </article>
+<article class="dimension-card" data-dimension-id="change-validation">
+        <div class="dimension-top"><span>Change Validation</span><span class="pill muted">Reviewed</span></div>
+        <div class="score-line"><strong>45</strong><span>/ 100</span></div>
+        <div class="track" role="progressbar" aria-label="Change Validation 45 of 100" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45"><i style="width:45%"></i></div>
+        <p>The finish-gate artifact check is a real mechanical verifier, but CI&#39;s Test step still has no matching root script, and no sampled Task Episode was observed closing with a reviewed relevant check.</p>
+      </article>
+<article class="dimension-card" data-dimension-id="reliable-delivery">
+        <div class="dimension-top"><span>Reliable Delivery</span><span class="pill muted">Reviewed</span></div>
+        <div class="score-line"><strong>28</strong><span>/ 100</span></div>
+        <div class="track" role="progressbar" aria-label="Reliable Delivery 28 of 100" aria-valuemin="0" aria-valuemax="100" aria-valuenow="28"><i style="width:28%"></i></div>
+        <p>CI on master is still unfixed at the Node/pnpm layer and has not produced a real accept/reject decision in weeks; separately, today&#39;s commit queue silently dropped a queued path until a same-day manual fix, with no regression test guarding against recurrence.</p>
+      </article>
+<article class="dimension-card" data-dimension-id="learning-capture">
+        <div class="dimension-top"><span>Learning Capture</span><span class="pill muted">Reviewed</span></div>
+        <div class="score-line"><strong>52</strong><span>/ 100</span></div>
+        <div class="track" role="progressbar" aria-label="Learning Capture 52 of 100" aria-valuemin="0" aria-valuemax="100" aria-valuenow="52"><i style="width:52%"></i></div>
+        <p>29 Skills and 9 Agents are configured and evidence shows some are actively invoked, but session evidence remains too truncated to confirm a clean window, and several Skills still lack progressive disclosure for their INVIOLAVEL rules.</p>
+      </article>
+  </div>
+  </section>
+  
+  <section class="section" data-section="findings" aria-labelledby="section-findings">
+    <div class="section-heading">
+      <div><span class="eyebrow">03 · Action</span><h2 id="section-findings">Findings and recommendations</h2></div>
+      <p>12 findings · 0 suggestions</p>
+    </div>
+    <div class="finding-list"><article class="finding-card" data-finding-id="ci-node-pnpm-version-mismatch">
+      <div class="finding-card-main">
+        <div class="finding-meta">
+          <span class="pill danger">High</span>
+          <span class="pill neutral">Reliable Delivery</span>
+        </div>
+        <h3>CI has failed on every recent run due to an unfixed Node/pnpm version mismatch</h3>
+        <p class="finding-preview">ci.yml still pins node-version: 20 on both matrix runners, and package.json still pins packageManager pnpm@11.1.2, which requires Node.js &gt;=22.13 (it imports the node:sqlite builtin) -- confirmed unchanged by reading both files directly. Historically this failed every run at the pnpm/action-setup@v4 step with &#39;Error [ERR_UNKNOWN_BUILTIN_MODULE]: No such built-in module: node:sqlite&#39;. Today&#39;s run (31121018175, 2026-08-06) instead failed earlier on an unrelated GitHub Actions infrastructure error (&#39;Failed to resolve action download info: Service Unavailable&#39;), so it never even reached that step -- meaning the underlying mismatch is confirmed still present and would still fail once infrastructure is stable. The required CI acceptance boundary continues to produce zero real accept/reject decisions.</p>
+      </div>
+      <div class="finding-actions">
+        <button type="button" class="action-button secondary" data-copy-finding="ci-node-pnpm-version-mismatch" aria-label="Copy AI Fix: CI has failed on every recent run due to an unfixed Node/pnpm version mismatch">Copy AI Fix</button>
+        <button type="button" class="action-button ghost" data-view-finding-dialog="finding-dialog-1" aria-label="View details: CI has failed on every recent run due to an unfixed Node/pnpm version mismatch">View details</button>
+      </div>
+      <dialog class="finding-dialog" id="finding-dialog-1" data-finding-dialog-id="ci-node-pnpm-version-mismatch" aria-labelledby="finding-dialog-1-title">
+        <div class="dialog-heading">
+          <div><span class="label">Finding details</span><h3 id="finding-dialog-1-title">CI has failed on every recent run due to an unfixed Node/pnpm version mismatch</h3></div>
+          <span class="pill danger">High</span>
+        </div>
+        <div class="dialog-section"><span class="label">Cause</span><p>ci.yml still pins node-version: 20 on both matrix runners, and package.json still pins packageManager pnpm@11.1.2, which requires Node.js &gt;=22.13 (it imports the node:sqlite builtin) -- confirmed unchanged by reading both files directly. Historically this failed every run at the pnpm/action-setup@v4 step with &#39;Error [ERR_UNKNOWN_BUILTIN_MODULE]: No such built-in module: node:sqlite&#39;. Today&#39;s run (31121018175, 2026-08-06) instead failed earlier on an unrelated GitHub Actions infrastructure error (&#39;Failed to resolve action download info: Service Unavailable&#39;), so it never even reached that step -- meaning the underlying mismatch is confirmed still present and would still fail once infrastructure is stable. The required CI acceptance boundary continues to produce zero real accept/reject decisions.</p></div>
+        <div class="dialog-section"><span class="label">Expected Output</span><ol><li>CI reaches the Lint/Build/Test steps instead of failing during pnpm setup, restoring real acceptance signal for every push to master.</li></ol></div>
+        <div class="dialog-section"><span class="label">Acceptance Checks</span><ul><li>Push and confirm the next CI run passes the Install Dependencies step</li><li>Confirm pnpm -v in the CI log matches the pinned packageManager version</li></ul></div>
+        <div class="dialog-actions">
+          <button type="button" class="action-button secondary" data-copy-finding="ci-node-pnpm-version-mismatch" aria-label="Copy AI Fix: CI has failed on every recent run due to an unfixed Node/pnpm version mismatch">Copy AI Fix</button>
+          <button type="button" class="action-button ghost" data-close-finding-dialog="finding-dialog-1">Close</button>
+        </div>
+      </dialog>
+    </article>
+<article class="finding-card" data-finding-id="docs-v2-unrouted-from-entrypoint">
+      <div class="finding-card-main">
+        <div class="finding-meta">
+          <span class="pill warning">Medium</span>
+          <span class="pill neutral">Task Understanding</span>
+        </div>
+        <h3>A same-day 105-file architectural reset (docs-v2/) isn&#39;t referenced by either entrypoint doc</h3>
+        <p class="finding-preview">docs-v2/ (CONTEXT-MAP.md, four bounded-context folders with their own CONTEXT.md and ADR-002..028, pt-BR/en glossaries, open questions) was added in a single commit (47d3b57, 2026-08-06 13:46:29) and its own CONTEXT-MAP.md describes it as &#39;the seed of a new repository&#39; -- a distinct architectural direction from the docs/ tree that CLAUDE.md and AGENTS.md currently document (SuperApp V0.41 via caderno-1..4 and docs/conceitos). Confirmed directly: neither AGENTS.md nor CLAUDE.md&#39;s &#39;Wiki&#39; section (which only names docs/conceitos/ and docs/caderno-{1..4}/) mentions docs-v2/ anywhere. An agent following the documented entrypoint has no route to discover this content exists.</p>
+      </div>
+      <div class="finding-actions">
+        <button type="button" class="action-button secondary" data-copy-finding="docs-v2-unrouted-from-entrypoint" aria-label="Copy AI Fix: A same-day 105-file architectural reset (docs-v2/) isn&#39;t referenced by either entrypoint doc">Copy AI Fix</button>
+        <button type="button" class="action-button ghost" data-view-finding-dialog="finding-dialog-2" aria-label="View details: A same-day 105-file architectural reset (docs-v2/) isn&#39;t referenced by either entrypoint doc">View details</button>
+      </div>
+      <dialog class="finding-dialog" id="finding-dialog-2" data-finding-dialog-id="docs-v2-unrouted-from-entrypoint" aria-labelledby="finding-dialog-2-title">
+        <div class="dialog-heading">
+          <div><span class="label">Finding details</span><h3 id="finding-dialog-2-title">A same-day 105-file architectural reset (docs-v2/) isn&#39;t referenced by either entrypoint doc</h3></div>
+          <span class="pill warning">Medium</span>
+        </div>
+        <div class="dialog-section"><span class="label">Cause</span><p>docs-v2/ (CONTEXT-MAP.md, four bounded-context folders with their own CONTEXT.md and ADR-002..028, pt-BR/en glossaries, open questions) was added in a single commit (47d3b57, 2026-08-06 13:46:29) and its own CONTEXT-MAP.md describes it as &#39;the seed of a new repository&#39; -- a distinct architectural direction from the docs/ tree that CLAUDE.md and AGENTS.md currently document (SuperApp V0.41 via caderno-1..4 and docs/conceitos). Confirmed directly: neither AGENTS.md nor CLAUDE.md&#39;s &#39;Wiki&#39; section (which only names docs/conceitos/ and docs/caderno-{1..4}/) mentions docs-v2/ anywhere. An agent following the documented entrypoint has no route to discover this content exists.</p></div>
+        <div class="dialog-section"><span class="label">Expected Output</span><ol><li>A cold read of the entrypoint docs surfaces docs-v2/ instead of requiring a directory listing to discover it.</li></ol></div>
+        <div class="dialog-section"><span class="label">Acceptance Checks</span><ul><li>Confirm an agent reading only AGENTS.md/CLAUDE.md can discover docs-v2/ exists and knows whether to treat it as current</li></ul></div>
+        <div class="dialog-actions">
+          <button type="button" class="action-button secondary" data-copy-finding="docs-v2-unrouted-from-entrypoint" aria-label="Copy AI Fix: A same-day 105-file architectural reset (docs-v2/) isn&#39;t referenced by either entrypoint doc">Copy AI Fix</button>
+          <button type="button" class="action-button ghost" data-close-finding-dialog="finding-dialog-2">Close</button>
+        </div>
+      </dialog>
+    </article>
+<article class="finding-card" data-finding-id="ci-test-script-missing-and-core-excluded">
+      <div class="finding-card-main">
+        <div class="finding-meta">
+          <span class="pill warning">Medium</span>
+          <span class="pill neutral">Change Validation</span>
+        </div>
+        <h3>CI&#39;s Test step has no matching root script, and the highest-risk package is excluded from root build/lint</h3>
+        <p class="finding-preview">ci.yml&#39;s Test step runs &#39;pnpm test&#39;, but the root package.json still defines no test script (only build, dev, lint, nexus, nexus:stop, wt) -- reconfirmed by reading package.json directly in this review. Root build and lint still explicitly exclude apps/nexus-backend and apps/nexus-frontend via --filter=!nexus-backend --filter=!nexus-frontend. nexus-backend remains the highest-scoring core-change candidate (score 80) in the project&#39;s own risk pack. This defect is currently masked by the still-unfixed Node/pnpm CI failure, but will surface as soon as that is fixed.</p>
+      </div>
+      <div class="finding-actions">
+        <button type="button" class="action-button secondary" data-copy-finding="ci-test-script-missing-and-core-excluded" aria-label="Copy AI Fix: CI&#39;s Test step has no matching root script, and the highest-risk package is excluded from root build/lint">Copy AI Fix</button>
+        <button type="button" class="action-button ghost" data-view-finding-dialog="finding-dialog-3" aria-label="View details: CI&#39;s Test step has no matching root script, and the highest-risk package is excluded from root build/lint">View details</button>
+      </div>
+      <dialog class="finding-dialog" id="finding-dialog-3" data-finding-dialog-id="ci-test-script-missing-and-core-excluded" aria-labelledby="finding-dialog-3-title">
+        <div class="dialog-heading">
+          <div><span class="label">Finding details</span><h3 id="finding-dialog-3-title">CI&#39;s Test step has no matching root script, and the highest-risk package is excluded from root build/lint</h3></div>
+          <span class="pill warning">Medium</span>
+        </div>
+        <div class="dialog-section"><span class="label">Cause</span><p>ci.yml&#39;s Test step runs &#39;pnpm test&#39;, but the root package.json still defines no test script (only build, dev, lint, nexus, nexus:stop, wt) -- reconfirmed by reading package.json directly in this review. Root build and lint still explicitly exclude apps/nexus-backend and apps/nexus-frontend via --filter=!nexus-backend --filter=!nexus-frontend. nexus-backend remains the highest-scoring core-change candidate (score 80) in the project&#39;s own risk pack. This defect is currently masked by the still-unfixed Node/pnpm CI failure, but will surface as soon as that is fixed.</p></div>
+        <div class="dialog-section"><span class="label">Expected Output</span><ol><li>A root pnpm test command that actually exercises the highest-risk package&#39;s test suite, so CI&#39;s Test step stops being a no-op.</li></ol></div>
+        <div class="dialog-section"><span class="label">Acceptance Checks</span><ul><li>Run pnpm test at the repo root and confirm it exits 0 and visibly runs apps/nexus-backend&#39;s and tools/scripts&#39;s test suites</li><li>Re-run CI (after the Node/pnpm fix) and confirm the Test step passes</li></ul></div>
+        <div class="dialog-actions">
+          <button type="button" class="action-button secondary" data-copy-finding="ci-test-script-missing-and-core-excluded" aria-label="Copy AI Fix: CI&#39;s Test step has no matching root script, and the highest-risk package is excluded from root build/lint">Copy AI Fix</button>
+          <button type="button" class="action-button ghost" data-close-finding-dialog="finding-dialog-3">Close</button>
+        </div>
+      </dialog>
+    </article>
+<article class="finding-card" data-finding-id="no-git-in-docs-rule-unenforced">
+      <div class="finding-card-main">
+        <div class="finding-meta">
+          <span class="pill warning">Medium</span>
+          <span class="pill neutral">Controlled Execution</span>
+        </div>
+        <h3>The &#39;never run git in this control repo&#39; rule still has no mechanical guardrail</h3>
+        <p class="finding-preview">CLAUDE.md and AGENTS.md still declare it INVIOLAVEL that agents must never run git commit/push/add inside Docs and must instead queue intent via fila.mjs. Reconfirmed unchanged: the only hook in .claude/settings.json is a PostToolUse Edit|Write matcher running validate-ds-metadata.mjs (design-system metadata) -- no PreToolUse/deny rule blocking git subcommands exists. CLAUDE.md itself records two prior incidents of &#39;gate passed without a real commit&#39; in this area.</p>
+      </div>
+      <div class="finding-actions">
+        <button type="button" class="action-button secondary" data-copy-finding="no-git-in-docs-rule-unenforced" aria-label="Copy AI Fix: The &#39;never run git in this control repo&#39; rule still has no mechanical guardrail">Copy AI Fix</button>
+        <button type="button" class="action-button ghost" data-view-finding-dialog="finding-dialog-4" aria-label="View details: The &#39;never run git in this control repo&#39; rule still has no mechanical guardrail">View details</button>
+      </div>
+      <dialog class="finding-dialog" id="finding-dialog-4" data-finding-dialog-id="no-git-in-docs-rule-unenforced" aria-labelledby="finding-dialog-4-title">
+        <div class="dialog-heading">
+          <div><span class="label">Finding details</span><h3 id="finding-dialog-4-title">The &#39;never run git in this control repo&#39; rule still has no mechanical guardrail</h3></div>
+          <span class="pill warning">Medium</span>
+        </div>
+        <div class="dialog-section"><span class="label">Cause</span><p>CLAUDE.md and AGENTS.md still declare it INVIOLAVEL that agents must never run git commit/push/add inside Docs and must instead queue intent via fila.mjs. Reconfirmed unchanged: the only hook in .claude/settings.json is a PostToolUse Edit|Write matcher running validate-ds-metadata.mjs (design-system metadata) -- no PreToolUse/deny rule blocking git subcommands exists. CLAUDE.md itself records two prior incidents of &#39;gate passed without a real commit&#39; in this area.</p></div>
+        <div class="dialog-section"><span class="label">Expected Output</span><ol><li>A direct git commit/push/add attempt inside Docs is mechanically denied, not just discouraged in prose.</li></ol></div>
+        <div class="dialog-section"><span class="label">Acceptance Checks</span><ul><li>Attempt a git commit from an agent session in this repo and confirm the hook denies it with a message pointing to fila.mjs</li><li>Confirm fila.mjs add still works unaffected</li></ul></div>
+        <div class="dialog-actions">
+          <button type="button" class="action-button secondary" data-copy-finding="no-git-in-docs-rule-unenforced" aria-label="Copy AI Fix: The &#39;never run git in this control repo&#39; rule still has no mechanical guardrail">Copy AI Fix</button>
+          <button type="button" class="action-button ghost" data-close-finding-dialog="finding-dialog-4">Close</button>
+        </div>
+      </dialog>
+    </article>
+<article class="finding-card" data-finding-id="agile-reviewer-tool-role-conflict">
+      <div class="finding-card-main">
+        <div class="finding-meta">
+          <span class="pill warning">Medium</span>
+          <span class="pill neutral">Controlled Execution</span>
+        </div>
+        <h3>The read-only QA reviewer agent is still granted Edit despite its declared review-only role</h3>
+        <p class="finding-preview">`.claude/agents/agile-reviewer.md` frontmatter still declares tools: Read, Grep, Glob, Bash, Edit while its description states &#39;Review-only: NUNCA modifica codigo-fonte&#39;. Reconfirmed unchanged in this review: the restriction to two narrow Edit cases (Section 8 of the audited task file, and self-created *.probe.test.ts files) exists only as prose in the prompt body, with no host-level tool scoping. The project&#39;s own deterministic agent-lint still flags this as a custom-agent-tool-role-conflict error.</p>
+      </div>
+      <div class="finding-actions">
+        <button type="button" class="action-button secondary" data-copy-finding="agile-reviewer-tool-role-conflict" aria-label="Copy AI Fix: The read-only QA reviewer agent is still granted Edit despite its declared review-only role">Copy AI Fix</button>
+        <button type="button" class="action-button ghost" data-view-finding-dialog="finding-dialog-5" aria-label="View details: The read-only QA reviewer agent is still granted Edit despite its declared review-only role">View details</button>
+      </div>
+      <dialog class="finding-dialog" id="finding-dialog-5" data-finding-dialog-id="agile-reviewer-tool-role-conflict" aria-labelledby="finding-dialog-5-title">
+        <div class="dialog-heading">
+          <div><span class="label">Finding details</span><h3 id="finding-dialog-5-title">The read-only QA reviewer agent is still granted Edit despite its declared review-only role</h3></div>
+          <span class="pill warning">Medium</span>
+        </div>
+        <div class="dialog-section"><span class="label">Cause</span><p>`.claude/agents/agile-reviewer.md` frontmatter still declares tools: Read, Grep, Glob, Bash, Edit while its description states &#39;Review-only: NUNCA modifica codigo-fonte&#39;. Reconfirmed unchanged in this review: the restriction to two narrow Edit cases (Section 8 of the audited task file, and self-created *.probe.test.ts files) exists only as prose in the prompt body, with no host-level tool scoping. The project&#39;s own deterministic agent-lint still flags this as a custom-agent-tool-role-conflict error.</p></div>
+        <div class="dialog-section"><span class="label">Expected Output</span><ol><li>agile-reviewer&#39;s declared tool access matches its actual read-only role, closing the standing lint error.</li></ol></div>
+        <div class="dialog-section"><span class="label">Acceptance Checks</span><ul><li>Re-run the project&#39;s agent-lint / asset-integrity check and confirm the custom-agent-tool-role-conflict finding for agile-reviewer.md clears</li></ul></div>
+        <div class="dialog-actions">
+          <button type="button" class="action-button secondary" data-copy-finding="agile-reviewer-tool-role-conflict" aria-label="Copy AI Fix: The read-only QA reviewer agent is still granted Edit despite its declared review-only role">Copy AI Fix</button>
+          <button type="button" class="action-button ghost" data-close-finding-dialog="finding-dialog-5">Close</button>
+        </div>
+      </dialog>
+    </article>
+<article class="finding-card" data-finding-id="fila-silent-drop-no-regression-test">
+      <div class="finding-card-main">
+        <div class="finding-meta">
+          <span class="pill neutral">Low</span>
+          <span class="pill neutral">Reliable Delivery</span>
+        </div>
+        <h3>Today&#39;s commit-queue silent-drop bug was fixed reactively, with no regression test</h3>
+        <p class="finding-preview">A code comment in tools/scripts/fila.mjs (added in commit 47867af, 2026-08-06 13:46:38, nine seconds after the docs-v2/ commit) documents that `add()`&#39;s check-ignore step matched the trailing-slash path &#39;docs-v2/&#39; against a blank line in .gitignore and silently discarded the entire queued entry as &#39;gitignored&#39;, with no visible error -- i.e. queued work was lost silently. The fix (stripping trailing slashes from extra paths) is present in the current code, but no test file for fila.mjs exists anywhere in the repo (confirmed by search), so nothing guards against this class of bug recurring for a different path shape.</p>
+      </div>
+      <div class="finding-actions">
+        <button type="button" class="action-button secondary" data-copy-finding="fila-silent-drop-no-regression-test" aria-label="Copy AI Fix: Today&#39;s commit-queue silent-drop bug was fixed reactively, with no regression test">Copy AI Fix</button>
+        <button type="button" class="action-button ghost" data-view-finding-dialog="finding-dialog-6" aria-label="View details: Today&#39;s commit-queue silent-drop bug was fixed reactively, with no regression test">View details</button>
+      </div>
+      <dialog class="finding-dialog" id="finding-dialog-6" data-finding-dialog-id="fila-silent-drop-no-regression-test" aria-labelledby="finding-dialog-6-title">
+        <div class="dialog-heading">
+          <div><span class="label">Finding details</span><h3 id="finding-dialog-6-title">Today&#39;s commit-queue silent-drop bug was fixed reactively, with no regression test</h3></div>
+          <span class="pill neutral">Low</span>
+        </div>
+        <div class="dialog-section"><span class="label">Cause</span><p>A code comment in tools/scripts/fila.mjs (added in commit 47867af, 2026-08-06 13:46:38, nine seconds after the docs-v2/ commit) documents that `add()`&#39;s check-ignore step matched the trailing-slash path &#39;docs-v2/&#39; against a blank line in .gitignore and silently discarded the entire queued entry as &#39;gitignored&#39;, with no visible error -- i.e. queued work was lost silently. The fix (stripping trailing slashes from extra paths) is present in the current code, but no test file for fila.mjs exists anywhere in the repo (confirmed by search), so nothing guards against this class of bug recurring for a different path shape.</p></div>
+        <div class="dialog-section"><span class="label">Expected Output</span><ol><li>A regression test that would have caught today&#39;s silent-drop bug before it reached a live commit queue.</li></ol></div>
+        <div class="dialog-section"><span class="label">Acceptance Checks</span><ul><li>Run the new test and confirm it fails against the pre-fix behavior (trailing-slash path silently dropped) and passes against the current code</li></ul></div>
+        <div class="dialog-actions">
+          <button type="button" class="action-button secondary" data-copy-finding="fila-silent-drop-no-regression-test" aria-label="Copy AI Fix: Today&#39;s commit-queue silent-drop bug was fixed reactively, with no regression test">Copy AI Fix</button>
+          <button type="button" class="action-button ghost" data-close-finding-dialog="finding-dialog-6">Close</button>
+        </div>
+      </dialog>
+    </article>
+<article class="finding-card" data-finding-id="orchestrator-missing-env-example">
+      <div class="finding-card-main">
+        <div class="finding-meta">
+          <span class="pill neutral">Low</span>
+          <span class="pill neutral">Controlled Execution</span>
+        </div>
+        <h3>The agent orchestrator&#39;s required API keys have no committed template</h3>
+        <p class="finding-preview">tools/orchestrator loads DEEPSEEK_API_KEY, OPENROUTER_API_KEY, and SAKANA_API_KEY via --env-file=../../.env, but .env is gitignored and no .env.example (or similar template) exists at the repo root -- confirmed by direct file check. Discovering which keys are required currently depends on reading the orchestrator&#39;s source rather than a documented setup step, which works against a clean, reproducible startup.</p>
+      </div>
+      <div class="finding-actions">
+        <button type="button" class="action-button secondary" data-copy-finding="orchestrator-missing-env-example" aria-label="Copy AI Fix: The agent orchestrator&#39;s required API keys have no committed template">Copy AI Fix</button>
+        <button type="button" class="action-button ghost" data-view-finding-dialog="finding-dialog-7" aria-label="View details: The agent orchestrator&#39;s required API keys have no committed template">View details</button>
+      </div>
+      <dialog class="finding-dialog" id="finding-dialog-7" data-finding-dialog-id="orchestrator-missing-env-example" aria-labelledby="finding-dialog-7-title">
+        <div class="dialog-heading">
+          <div><span class="label">Finding details</span><h3 id="finding-dialog-7-title">The agent orchestrator&#39;s required API keys have no committed template</h3></div>
+          <span class="pill neutral">Low</span>
+        </div>
+        <div class="dialog-section"><span class="label">Cause</span><p>tools/orchestrator loads DEEPSEEK_API_KEY, OPENROUTER_API_KEY, and SAKANA_API_KEY via --env-file=../../.env, but .env is gitignored and no .env.example (or similar template) exists at the repo root -- confirmed by direct file check. Discovering which keys are required currently depends on reading the orchestrator&#39;s source rather than a documented setup step, which works against a clean, reproducible startup.</p></div>
+        <div class="dialog-section"><span class="label">Expected Output</span><ol><li>A new contributor or agent can discover and set every required orchestrator API key without reading source code.</li></ol></div>
+        <div class="dialog-section"><span class="label">Acceptance Checks</span><ul><li>Confirm a fresh clone can identify every required env var from .env.example alone, without reading tools/orchestrator&#39;s source</li></ul></div>
+        <div class="dialog-actions">
+          <button type="button" class="action-button secondary" data-copy-finding="orchestrator-missing-env-example" aria-label="Copy AI Fix: The agent orchestrator&#39;s required API keys have no committed template">Copy AI Fix</button>
+          <button type="button" class="action-button ghost" data-close-finding-dialog="finding-dialog-7">Close</button>
+        </div>
+      </dialog>
+    </article>
+<article class="finding-card" data-finding-id="playwright-mcp-artifacts-untracked">
+      <div class="finding-card-main">
+        <div class="finding-meta">
+          <span class="pill neutral">Low</span>
+          <span class="pill neutral">Task Understanding</span>
+        </div>
+        <h3>Agent-generated .playwright-mcp/ artifacts are still untracked and inflate the project&#39;s own risk signal</h3>
+        <p class="finding-preview">.gitignore still only covers playwright-report/ and playwright/.cache/; git status --porcelain still shows .playwright-mcp/ as untracked (browser-MCP session captures). This continues to inflate the core-change-watch pack&#39;s diff/risk severity relative to the actual tracked source diff, unchanged from the prior review.</p>
+      </div>
+      <div class="finding-actions">
+        <button type="button" class="action-button secondary" data-copy-finding="playwright-mcp-artifacts-untracked" aria-label="Copy AI Fix: Agent-generated .playwright-mcp/ artifacts are still untracked and inflate the project&#39;s own risk signal">Copy AI Fix</button>
+        <button type="button" class="action-button ghost" data-view-finding-dialog="finding-dialog-8" aria-label="View details: Agent-generated .playwright-mcp/ artifacts are still untracked and inflate the project&#39;s own risk signal">View details</button>
+      </div>
+      <dialog class="finding-dialog" id="finding-dialog-8" data-finding-dialog-id="playwright-mcp-artifacts-untracked" aria-labelledby="finding-dialog-8-title">
+        <div class="dialog-heading">
+          <div><span class="label">Finding details</span><h3 id="finding-dialog-8-title">Agent-generated .playwright-mcp/ artifacts are still untracked and inflate the project&#39;s own risk signal</h3></div>
+          <span class="pill neutral">Low</span>
+        </div>
+        <div class="dialog-section"><span class="label">Cause</span><p>.gitignore still only covers playwright-report/ and playwright/.cache/; git status --porcelain still shows .playwright-mcp/ as untracked (browser-MCP session captures). This continues to inflate the core-change-watch pack&#39;s diff/risk severity relative to the actual tracked source diff, unchanged from the prior review.</p></div>
+        <div class="dialog-section"><span class="label">Expected Output</span><ol><li>Agent tool byproducts stop polluting git status and the project&#39;s own diff/risk signal.</li></ol></div>
+        <div class="dialog-section"><span class="label">Acceptance Checks</span><ul><li>Run git status --porcelain and confirm .playwright-mcp/ no longer appears as untracked</li></ul></div>
+        <div class="dialog-actions">
+          <button type="button" class="action-button secondary" data-copy-finding="playwright-mcp-artifacts-untracked" aria-label="Copy AI Fix: Agent-generated .playwright-mcp/ artifacts are still untracked and inflate the project&#39;s own risk signal">Copy AI Fix</button>
+          <button type="button" class="action-button ghost" data-close-finding-dialog="finding-dialog-8">Close</button>
+        </div>
+      </dialog>
+    </article>
+<article class="finding-card" data-finding-id="claude-md-agent-list-stale">
+      <div class="finding-card-main">
+        <div class="finding-meta">
+          <span class="pill neutral">Low</span>
+          <span class="pill neutral">Task Understanding</span>
+        </div>
+        <h3>CLAUDE.md&#39;s subagent list is still out of sync with the actual .claude/agents/ directory</h3>
+        <p class="finding-preview">.claude/agents/ still contains 9 agent files; CLAUDE.md&#39;s agent list still omits auditor-wiki -- reconfirmed unchanged by direct grep in this review.</p>
+      </div>
+      <div class="finding-actions">
+        <button type="button" class="action-button secondary" data-copy-finding="claude-md-agent-list-stale" aria-label="Copy AI Fix: CLAUDE.md&#39;s subagent list is still out of sync with the actual .claude/agents/ directory">Copy AI Fix</button>
+        <button type="button" class="action-button ghost" data-view-finding-dialog="finding-dialog-9" aria-label="View details: CLAUDE.md&#39;s subagent list is still out of sync with the actual .claude/agents/ directory">View details</button>
+      </div>
+      <dialog class="finding-dialog" id="finding-dialog-9" data-finding-dialog-id="claude-md-agent-list-stale" aria-labelledby="finding-dialog-9-title">
+        <div class="dialog-heading">
+          <div><span class="label">Finding details</span><h3 id="finding-dialog-9-title">CLAUDE.md&#39;s subagent list is still out of sync with the actual .claude/agents/ directory</h3></div>
+          <span class="pill neutral">Low</span>
+        </div>
+        <div class="dialog-section"><span class="label">Cause</span><p>.claude/agents/ still contains 9 agent files; CLAUDE.md&#39;s agent list still omits auditor-wiki -- reconfirmed unchanged by direct grep in this review.</p></div>
+        <div class="dialog-section"><span class="label">Expected Output</span><ol><li>CLAUDE.md&#39;s agent list names every agent actually present in .claude/agents/.</li></ol></div>
+        <div class="dialog-section"><span class="label">Acceptance Checks</span><ul><li>Diff the CLAUDE.md agent list against ls .claude/agents/*.md and confirm they match</li></ul></div>
+        <div class="dialog-actions">
+          <button type="button" class="action-button secondary" data-copy-finding="claude-md-agent-list-stale" aria-label="Copy AI Fix: CLAUDE.md&#39;s subagent list is still out of sync with the actual .claude/agents/ directory">Copy AI Fix</button>
+          <button type="button" class="action-button ghost" data-close-finding-dialog="finding-dialog-9">Close</button>
+        </div>
+      </dialog>
+    </article>
+<article class="finding-card" data-finding-id="hot-path-dirs-missing-local-agents-md">
+      <div class="finding-card-main">
+        <div class="finding-meta">
+          <span class="pill neutral">Low</span>
+          <span class="pill neutral">Task Understanding</span>
+        </div>
+        <h3>The highest-churn and highest-risk directories still have no local AGENTS.md</h3>
+        <p class="finding-preview">The project&#39;s own core-change-watch pack again reports nestedSourceFileCoveragePercent: 0, listing tools/scripts and apps/nexus-backend as uncovered suggestedScopes, unchanged from the prior review. The one nested AGENTS.md that exists documents the separate &#39;superapp&#39; codebase, not either of these directories.</p>
+      </div>
+      <div class="finding-actions">
+        <button type="button" class="action-button secondary" data-copy-finding="hot-path-dirs-missing-local-agents-md" aria-label="Copy AI Fix: The highest-churn and highest-risk directories still have no local AGENTS.md">Copy AI Fix</button>
+        <button type="button" class="action-button ghost" data-view-finding-dialog="finding-dialog-10" aria-label="View details: The highest-churn and highest-risk directories still have no local AGENTS.md">View details</button>
+      </div>
+      <dialog class="finding-dialog" id="finding-dialog-10" data-finding-dialog-id="hot-path-dirs-missing-local-agents-md" aria-labelledby="finding-dialog-10-title">
+        <div class="dialog-heading">
+          <div><span class="label">Finding details</span><h3 id="finding-dialog-10-title">The highest-churn and highest-risk directories still have no local AGENTS.md</h3></div>
+          <span class="pill neutral">Low</span>
+        </div>
+        <div class="dialog-section"><span class="label">Cause</span><p>The project&#39;s own core-change-watch pack again reports nestedSourceFileCoveragePercent: 0, listing tools/scripts and apps/nexus-backend as uncovered suggestedScopes, unchanged from the prior review. The one nested AGENTS.md that exists documents the separate &#39;superapp&#39; codebase, not either of these directories.</p></div>
+        <div class="dialog-section"><span class="label">Expected Output</span><ol><li>The two hottest directories in the repo have a local, short context map instead of relying entirely on the root file.</li></ol></div>
+        <div class="dialog-section"><span class="label">Acceptance Checks</span><ul><li>Confirm a cold read of the new AGENTS.md alone is enough to know the directory&#39;s test command and any hard constraint, without opening CLAUDE.md</li></ul></div>
+        <div class="dialog-actions">
+          <button type="button" class="action-button secondary" data-copy-finding="hot-path-dirs-missing-local-agents-md" aria-label="Copy AI Fix: The highest-churn and highest-risk directories still have no local AGENTS.md">Copy AI Fix</button>
+          <button type="button" class="action-button ghost" data-close-finding-dialog="finding-dialog-10">Close</button>
+        </div>
+      </dialog>
+    </article>
+<article class="finding-card" data-finding-id="session-evidence-severely-truncated">
+      <div class="finding-card-main">
+        <div class="finding-meta">
+          <span class="pill neutral">Low</span>
+          <span class="pill neutral">Learning Capture</span>
+        </div>
+        <h3>Session evidence for this review is still too truncated to confirm a clean window or a real repeat gap</h3>
+        <p class="finding-preview">This run&#39;s session evidence bundle found 156 candidate episodes / 149 distinct requests in the 30-day window, and this normal-depth review&#39;s evidence limit again materialized only 5 of them (144 omitted by candidate budget), with the bundle again flagging population-portfolio-divergence and portfolio-truncated. That remains an evidence boundary, not a confirmed clean window or a confirmed repeat gap.</p>
+      </div>
+      <div class="finding-actions">
+        <button type="button" class="action-button secondary" data-copy-finding="session-evidence-severely-truncated" aria-label="Copy AI Fix: Session evidence for this review is still too truncated to confirm a clean window or a real repeat gap">Copy AI Fix</button>
+        <button type="button" class="action-button ghost" data-view-finding-dialog="finding-dialog-11" aria-label="View details: Session evidence for this review is still too truncated to confirm a clean window or a real repeat gap">View details</button>
+      </div>
+      <dialog class="finding-dialog" id="finding-dialog-11" data-finding-dialog-id="session-evidence-severely-truncated" aria-labelledby="finding-dialog-11-title">
+        <div class="dialog-heading">
+          <div><span class="label">Finding details</span><h3 id="finding-dialog-11-title">Session evidence for this review is still too truncated to confirm a clean window or a real repeat gap</h3></div>
+          <span class="pill neutral">Low</span>
+        </div>
+        <div class="dialog-section"><span class="label">Cause</span><p>This run&#39;s session evidence bundle found 156 candidate episodes / 149 distinct requests in the 30-day window, and this normal-depth review&#39;s evidence limit again materialized only 5 of them (144 omitted by candidate budget), with the bundle again flagging population-portfolio-divergence and portfolio-truncated. That remains an evidence boundary, not a confirmed clean window or a confirmed repeat gap.</p></div>
+        <div class="dialog-section"><span class="label">Expected Output</span><ol><li>Enough materialized Task Episodes to actually confirm or rule out a repeated-workflow gap, instead of an inconclusive ~3%-coverage sample.</li></ol></div>
+        <div class="dialog-section"><span class="label">Acceptance Checks</span><ul><li>Confirm the follow-up run&#39;s omitted.candidateBudget is smaller and materializes enough candidates to compare at least two distinct comparable Task Episodes for any suspected repeated procedure</li></ul></div>
+        <div class="dialog-actions">
+          <button type="button" class="action-button secondary" data-copy-finding="session-evidence-severely-truncated" aria-label="Copy AI Fix: Session evidence for this review is still too truncated to confirm a clean window or a real repeat gap">Copy AI Fix</button>
+          <button type="button" class="action-button ghost" data-close-finding-dialog="finding-dialog-11">Close</button>
+        </div>
+      </dialog>
+    </article>
+<article class="finding-card" data-finding-id="skills-missing-progressive-disclosure">
+      <div class="finding-card-main">
+        <div class="finding-meta">
+          <span class="pill neutral">Low</span>
+          <span class="pill neutral">Learning Capture</span>
+        </div>
+        <h3>Several Skills still bury INVIOLAVEL rules in a single long file instead of using progressive disclosure</h3>
+        <p class="finding-preview">The project&#39;s deterministic agent-lint still flags 5 Skills as skill-long-without-progressive-references: qa-review (227 lines), executar-task, endurecer-task, handoff, sync-provider. Direct inspection reconfirmed it for qa-review/SKILL.md: a single monolithic file with no references/ subfolder, mixing several INVIOLAVEL rules inline with the operational flow.</p>
+      </div>
+      <div class="finding-actions">
+        <button type="button" class="action-button secondary" data-copy-finding="skills-missing-progressive-disclosure" aria-label="Copy AI Fix: Several Skills still bury INVIOLAVEL rules in a single long file instead of using progressive disclosure">Copy AI Fix</button>
+        <button type="button" class="action-button ghost" data-view-finding-dialog="finding-dialog-12" aria-label="View details: Several Skills still bury INVIOLAVEL rules in a single long file instead of using progressive disclosure">View details</button>
+      </div>
+      <dialog class="finding-dialog" id="finding-dialog-12" data-finding-dialog-id="skills-missing-progressive-disclosure" aria-labelledby="finding-dialog-12-title">
+        <div class="dialog-heading">
+          <div><span class="label">Finding details</span><h3 id="finding-dialog-12-title">Several Skills still bury INVIOLAVEL rules in a single long file instead of using progressive disclosure</h3></div>
+          <span class="pill neutral">Low</span>
+        </div>
+        <div class="dialog-section"><span class="label">Cause</span><p>The project&#39;s deterministic agent-lint still flags 5 Skills as skill-long-without-progressive-references: qa-review (227 lines), executar-task, endurecer-task, handoff, sync-provider. Direct inspection reconfirmed it for qa-review/SKILL.md: a single monolithic file with no references/ subfolder, mixing several INVIOLAVEL rules inline with the operational flow.</p></div>
+        <div class="dialog-section"><span class="label">Expected Output</span><ol><li>The confirmed monolithic Skill(s) split into a short always-loaded file plus references, with INVIOLAVEL rules kept easy to find.</li></ol></div>
+        <div class="dialog-section"><span class="label">Acceptance Checks</span><ul><li>Re-run agent-lint and confirm the skill-long-without-progressive-references advisory clears for the Skills that were restructured</li></ul></div>
+        <div class="dialog-actions">
+          <button type="button" class="action-button secondary" data-copy-finding="skills-missing-progressive-disclosure" aria-label="Copy AI Fix: Several Skills still bury INVIOLAVEL rules in a single long file instead of using progressive disclosure">Copy AI Fix</button>
+          <button type="button" class="action-button ghost" data-close-finding-dialog="finding-dialog-12">Close</button>
+        </div>
+      </dialog>
+    </article></div>
+  </section>
+  <section class="section" data-section="customize" aria-labelledby="section-customize">
+    <div class="section-heading">
+      <div><span class="eyebrow">04 · Capability</span><h2 id="section-customize">Agent Customize</h2></div>
+      <p>Inspected project and authorized host surfaces.</p>
+    </div>
+    <div class="custom-grid"><article><span class="custom-mark">R</span><div><h3>Rules</h3><p>Project · 1</p></div></article><article><span class="custom-mark">S</span><div><h3>Skills</h3><p>Project · 29</p></div></article><article><span class="custom-mark">H</span><div><h3>Hooks</h3><p>Project · 1</p></div></article><article><span class="custom-mark">C</span><div><h3>Custom Agents</h3><p>Project · 9</p></div></article></div>
+  </section>
+  <section class="section" data-section="methodology" aria-labelledby="section-methodology">
+    <div class="section-heading">
+      <div><span class="eyebrow">05 · Boundary</span><h2 id="section-methodology">Evidence and methodology</h2></div>
+      <p>Reader-safe evidence only.</p>
+    </div>
+    <div class="evidence-grid"><div><span>Evidence mode</span><strong>—</strong></div><div><span>Task episodes</span><strong>0</strong></div><div><span>Edited episodes</span><strong>0</strong></div><div><span>Sampling</span><strong>0 / 0</strong></div><div><span>Confidence</span><strong>—</strong></div><div><span>Learning state</span><strong>—</strong></div></div>
+    
+    <p class="method-note">Activity totals describe volume, not quality or savings. Fluency conclusions come from the reviewed task sample and remain bounded by the retained evidence.</p>
+  </section>
+<footer>Generated from one reviewed Harness source · self-contained Codex HTML</footer>
+</main>
+<dialog id="manual-copy-dialog" class="manual-copy-dialog" aria-labelledby="manual-copy-title" aria-describedby="manual-copy-description">
+  <div class="dialog-heading">
+    <div>
+      <span class="label">Manual fallback</span>
+      <h3 id="manual-copy-title">Copy the AI Fix prompt</h3>
+    </div>
+  </div>
+  <p id="manual-copy-description">Automatic copy was blocked. The exact prompt is selected below.</p>
+  <textarea id="manual-copy-text" readonly aria-label="AI Fix prompt"></textarea>
+  <div class="dialog-actions">
+    <button type="button" class="action-button ghost" data-close-finding-dialog="manual-copy-dialog">Close</button>
+  </div>
+</dialog>
+<script id="harness-report-data" type="application/json">{"findings":[{"id":"ci-node-pnpm-version-mismatch","aiFixPrompt":"/better-harness fix this issue\n\nRaise .github/workflows/ci.yml's node-version to 22.13 or newer (matching the pinned pnpm@11.1.2 requirement), or pin package.json's packageManager to a pnpm version compatible with Node 20 -- pick one, and keep engines.node consistent with the choice.\n\n## Validation\n\n- Push and confirm the next CI run passes the Install Dependencies step\n- Confirm pnpm -v in the CI log matches the pinned packageManager version"},{"id":"docs-v2-unrouted-from-entrypoint","aiFixPrompt":"Add a short pointer to docs-v2/ (what it is, its relationship to docs/, and whether it's authoritative yet) in CLAUDE.md's routing section or AGENTS.md, next to the existing docs/ references.\n\n## Validation\n\n- Confirm an agent reading only AGENTS.md/CLAUDE.md can discover docs-v2/ exists and knows whether to treat it as current"},{"id":"ci-test-script-missing-and-core-excluded","aiFixPrompt":"/better-harness fix this issue\n\nAdd a root test script to package.json (e.g. a turbo task or a per-package pnpm --filter loop covering apps/nexus-backend and the non-workspace packages under tools/scripts, hooks/, tools/orchestrator), or change ci.yml's Test step to explicitly invoke each package's own test command.\n\n## Validation\n\n- Run pnpm test at the repo root and confirm it exits 0 and visibly runs apps/nexus-backend's and tools/scripts's test suites\n- Re-run CI (after the Node/pnpm fix) and confirm the Test step passes"},{"id":"no-git-in-docs-rule-unenforced","aiFixPrompt":"/better-harness fix this issue\n\nAdd a PreToolUse hook in .claude/settings.json that denies Bash invocations matching 'git commit', 'git push', or 'git add' when the cwd is inside this repo, and points the agent to fila.mjs instead.\n\n## Validation\n\n- Attempt a git commit from an agent session in this repo and confirm the hook denies it with a message pointing to fila.mjs\n- Confirm fila.mjs add still works unaffected"},{"id":"agile-reviewer-tool-role-conflict","aiFixPrompt":"/better-harness fix this issue\n\nNarrow agile-reviewer.md's tools frontmatter to drop unscoped Edit (Read, Grep, Glob, Bash should cover review), or split the two legitimate write cases into a separate narrowly-scoped tool/hook so the declared role and the enforced permission match.\n\n## Validation\n\n- Re-run the project's agent-lint / asset-integrity check and confirm the custom-agent-tool-role-conflict finding for agile-reviewer.md clears"},{"id":"fila-silent-drop-no-regression-test","aiFixPrompt":"Add a small test for tools/scripts/fila.mjs's add()/check-ignore path-filtering logic, covering at least: a directory path with and without a trailing slash, and a path that matches a real vs. a blank .gitignore line.\n\n## Validation\n\n- Run the new test and confirm it fails against the pre-fix behavior (trailing-slash path silently dropped) and passes against the current code"},{"id":"orchestrator-missing-env-example","aiFixPrompt":"Add a root .env.example listing DEEPSEEK_API_KEY, OPENROUTER_API_KEY, SAKANA_API_KEY (and any other keys tools/orchestrator reads) with placeholder values and a one-line comment on where to get each one.\n\n## Validation\n\n- Confirm a fresh clone can identify every required env var from .env.example alone, without reading tools/orchestrator's source"},{"id":"playwright-mcp-artifacts-untracked","aiFixPrompt":"Add .playwright-mcp/ to .gitignore.\n\n## Validation\n\n- Run git status --porcelain and confirm .playwright-mcp/ no longer appears as untracked"},{"id":"claude-md-agent-list-stale","aiFixPrompt":"Add auditor-wiki to CLAUDE.md's agent list with its one-line role, matching the existing entries' format.\n\n## Validation\n\n- Diff the CLAUDE.md agent list against ls .claude/agents/*.md and confirm they match"},{"id":"hot-path-dirs-missing-local-agents-md","aiFixPrompt":"Add a short AGENTS.md under tools/scripts/ and apps/nexus-backend/ stating only the always-needed local constraints and linking back to root CLAUDE.md for shared process -- do not duplicate the root file's content.\n\n## Validation\n\n- Confirm a cold read of the new AGENTS.md alone is enough to know the directory's test command and any hard constraint, without opening CLAUDE.md"},{"id":"session-evidence-severely-truncated","aiFixPrompt":"Re-run the Better Harness session evidence pass with a higher --evidence-limit before drawing lifecycle/repeat conclusions for this workspace, or scope a follow-up review to a narrower window so more candidates can be materialized.\n\n## Validation\n\n- Confirm the follow-up run's omitted.candidateBudget is smaller and materializes enough candidates to compare at least two distinct comparable Task Episodes for any suspected repeated procedure"},{"id":"skills-missing-progressive-disclosure","aiFixPrompt":"For qa-review/SKILL.md (confirmed), move rarely-needed detail into a references/ subfolder per progressive disclosure, keeping the top-level SKILL.md to the always-needed trigger and steps. Inspect the other 4 flagged skills before applying the same change to them.\n\n## Validation\n\n- Re-run agent-lint and confirm the skill-long-without-progressive-references advisory clears for the Skills that were restructured"}]}</script>
+<script id="harness-report-actions" type="application/json">{"reportRoute":null,"findings":[]}</script>
+<script id="harness-report-interactions">(function installHtmlReportInteractions({
+  document,
+  navigator,
+  location,
+  labels,
+  schedule = (callback, delay) => globalThis.setTimeout(callback, delay),
+}) {
+  document.documentElement.classList.remove("no-js");
+
+  function readJson(id) {
+    const element = document.getElementById(id);
+    if (!element) return { ok: false, value: null };
+    try {
+      return { ok: true, value: JSON.parse(element.textContent || "{}") };
+    } catch {
+      return { ok: false, value: null };
+    }
+  }
+
+  function hasOnlyKeys(value, keys) {
+    return value && typeof value === "object" && !Array.isArray(value)
+      && Object.keys(value).every((key) => keys.includes(key));
+  }
+
+  function safeReportRoute(value) {
+    if (typeof value !== "string" || value.length === 0 || value.includes("\\")) return false;
+    if (value.startsWith("/") || /^[A-Za-z]:/u.test(value)) return false;
+    const segments = value.split("/");
+    return segments.at(-1) === "report.html"
+      && segments.every((segment) => segment && segment !== "." && segment !== "..");
+  }
+
+  const reportDataState = readJson("harness-report-data");
+  const reportActionsState = readJson("harness-report-actions");
+  const prompts = new Map();
+  const actions = new Map();
+  let bindingMode = "invalid";
+  let reportRoute = null;
+
+  if (reportDataState.ok
+    && hasOnlyKeys(reportDataState.value, ["findings"])
+    && Array.isArray(reportDataState.value.findings)) {
+    let validPrompts = true;
+    for (const finding of reportDataState.value.findings) {
+      const id = String(finding?.id ?? "");
+      if (!hasOnlyKeys(finding, ["id", "aiFixPrompt"])
+        || !id
+        || typeof finding.aiFixPrompt !== "string"
+        || finding.aiFixPrompt.trim().length === 0
+        || prompts.has(id)) {
+        validPrompts = false;
+        break;
+      }
+      prompts.set(id, finding.aiFixPrompt);
+    }
+
+    const payload = reportActionsState.value;
+    if (validPrompts
+      && reportActionsState.ok
+      && hasOnlyKeys(payload, ["reportRoute", "findings"])
+      && Array.isArray(payload.findings)) {
+      let validActions = true;
+      for (const finding of payload.findings) {
+        const id = String(finding?.id ?? "");
+        if (!hasOnlyKeys(finding, ["id", "expectedRevision"])
+          || !id
+          || !Number.isInteger(finding.expectedRevision)
+          || finding.expectedRevision < 0
+          || actions.has(id)) {
+          validActions = false;
+          break;
+        }
+        actions.set(id, finding);
+      }
+      const sameIds = actions.size === prompts.size
+        && [...prompts.keys()].every((id) => actions.has(id));
+      if (validActions && payload.reportRoute === null && actions.size === 0) {
+        bindingMode = "empty";
+      } else if (validActions && safeReportRoute(payload.reportRoute) && sameIds) {
+        bindingMode = "bound";
+        reportRoute = payload.reportRoute;
+      }
+    }
+  }
+
+  function resolveBindingPaths() {
+    try {
+      const url = new URL(String(location?.href ?? ""));
+      if (url.protocol !== "file:") return null;
+      const pathname = decodeURIComponent(url.pathname);
+      const windowsDrive = /^\/[A-Za-z]:\//u.test(pathname);
+      const windowsUnc = Boolean(url.hostname);
+      const suffix = `/${reportRoute}`;
+      const comparablePath = windowsDrive || windowsUnc ? pathname.toLowerCase() : pathname;
+      const comparableSuffix = windowsDrive || windowsUnc ? suffix.toLowerCase() : suffix;
+      if (!comparablePath.endsWith(comparableSuffix)) return null;
+
+      const workspaceUrlPath = pathname.slice(0, pathname.length - suffix.length);
+      const reportDirectory = pathname.slice(0, pathname.lastIndexOf("/"));
+      const findingsUrlPath = `${reportDirectory}/findings.json`;
+      const toNativePath = (value) => {
+        if (windowsDrive) return value.slice(1).replace(/\//gu, "\\");
+        if (windowsUnc) {
+          const host = decodeURIComponent(url.hostname);
+          return `\\\\${host}${value.replace(/\//gu, "\\")}`;
+        }
+        return value || "/";
+      };
+      return {
+        workspacePath: toNativePath(workspaceUrlPath),
+        findingsPath: toNativePath(findingsUrlPath),
+      };
+    } catch {
+      return null;
+    }
+  }
+
+  function promptForFinding(findingId) {
+    if (bindingMode === "invalid") return null;
+    const id = String(findingId);
+    const prompt = prompts.get(id);
+    if (typeof prompt !== "string" || prompt.trim().length === 0) return null;
+    if (bindingMode === "empty") return prompt;
+    const paths = resolveBindingPaths();
+    if (!paths) return prompt;
+    const action = actions.get(id);
+    if (!action) return null;
+    const callback = {
+      contract: "better-harness-fix-output/v1",
+      workspacePath: paths.workspacePath,
+      findingsPath: paths.findingsPath,
+      findingId: id,
+      expectedRevision: action.expectedRevision,
+    };
+    return `${prompt}\n\n<better-harness-fix-output>\n${JSON.stringify(callback)}\n</better-harness-fix-output>`;
+  }
+
+  const status = document.getElementById("copy-status");
+  const manualDialog = document.getElementById("manual-copy-dialog");
+  const manualText = document.getElementById("manual-copy-text");
+  const dialogTriggers = new Map();
+
+  function report(message, state) {
+    if (!status) return;
+    status.textContent = message;
+    status.dataset.state = state;
+  }
+
+  function legacyCopy(prompt) {
+    const textarea = document.createElement("textarea");
+    textarea.value = prompt;
+    textarea.setAttribute("readonly", "");
+    textarea.style.position = "fixed";
+    textarea.style.opacity = "0";
+    document.body.append(textarea);
+    try {
+      textarea.select();
+      return document.execCommand("copy") === true;
+    } catch {
+      return false;
+    } finally {
+      textarea.remove();
+    }
+  }
+
+  function copied(trigger) {
+    report(labels.copySuccess, "success");
+    if (trigger) {
+      const originalLabel = trigger.textContent;
+      trigger.textContent = labels.copied;
+      schedule(() => {
+        trigger.textContent = originalLabel || labels.copy;
+      }, 1800);
+    }
+    return true;
+  }
+
+  async function copyFinding(findingId, trigger) {
+    const prompt = promptForFinding(findingId);
+    if (typeof prompt !== "string" || prompt.length === 0) {
+      report(labels.missingPrompt, "error");
+      return false;
+    }
+
+    try {
+      if (!navigator?.clipboard?.writeText) throw new Error("Clipboard API unavailable");
+      await navigator.clipboard.writeText(prompt);
+      return copied(trigger);
+    } catch {
+      if (legacyCopy(prompt)) return copied(trigger);
+    }
+
+    if (manualDialog && typeof manualDialog.showModal === "function") {
+      dialogTriggers.set(manualDialog.id, trigger);
+      if (!manualDialog.open) manualDialog.showModal();
+    }
+    if (manualText) {
+      manualText.value = prompt;
+      manualText.focus();
+      manualText.select();
+    }
+    report(labels.manualCopy, "error");
+    return false;
+  }
+
+  function openDialog(dialogId, trigger) {
+    const dialog = document.getElementById(dialogId);
+    if (!dialog || typeof dialog.showModal !== "function") return false;
+    dialogTriggers.set(dialogId, trigger);
+    dialog.showModal();
+    return true;
+  }
+
+  function closeDialog(dialogId) {
+    const dialog = document.getElementById(dialogId);
+    if (!dialog || !dialog.open || typeof dialog.close !== "function") return false;
+    dialog.close();
+    return true;
+  }
+
+  for (const trigger of document.querySelectorAll("[data-copy-finding]")) {
+    trigger.addEventListener("click", () => copyFinding(trigger.dataset.copyFinding, trigger));
+  }
+  for (const trigger of document.querySelectorAll("[data-view-finding-dialog]")) {
+    trigger.addEventListener("click", () => openDialog(trigger.dataset.viewFindingDialog, trigger));
+  }
+  for (const trigger of document.querySelectorAll("[data-close-finding-dialog]")) {
+    trigger.addEventListener("click", () => closeDialog(trigger.dataset.closeFindingDialog));
+  }
+  const interactiveDialogs = [
+    ...document.querySelectorAll("dialog[data-finding-dialog-id]"),
+    manualDialog,
+  ].filter(Boolean);
+  for (const dialog of interactiveDialogs) {
+    dialog.addEventListener("close", () => {
+      const trigger = dialogTriggers.get(dialog.id);
+      dialogTriggers.delete(dialog.id);
+      trigger?.focus();
+    });
+    dialog.addEventListener("click", (event) => {
+      if (event.target !== dialog) return;
+      const rect = dialog.getBoundingClientRect();
+      const outside = event.clientX < rect.left
+        || event.clientX > rect.right
+        || event.clientY < rect.top
+        || event.clientY > rect.bottom;
+      if (outside) closeDialog(dialog.id);
+    });
+  }
+
+  return { copyFinding, openDialog, closeDialog };
+})({document,navigator,location:globalThis.location,labels:{"copy":"Copy AI Fix","copied":"Copied","copySuccess":"Copied. Paste into the Codex input.","manualCopy":"Automatic copy was blocked. Copy the selected prompt manually.","missingPrompt":"No AI Fix prompt is available for this finding."}});</script>
+</body>
+</html>

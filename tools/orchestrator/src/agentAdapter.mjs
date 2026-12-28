@@ -19,6 +19,7 @@ import { assemblePrompt } from '../../scripts/orquestrar.mjs';
 const PROVIDERS = {
   deepseek:   { baseURL: 'https://api.deepseek.com/v1',    apiKeyEnv: 'DEEPSEEK_API_KEY' },
   openrouter: { baseURL: 'https://openrouter.ai/api/v1',   apiKeyEnv: 'OPENROUTER_API_KEY' },
+  sakana:     { baseURL: 'https://api.sakana.ai/v1',       apiKeyEnv: 'SAKANA_API_KEY' },
 };
 
 export function resolveModel(rosterName) {

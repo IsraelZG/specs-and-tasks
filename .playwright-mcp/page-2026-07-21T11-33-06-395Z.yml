@@ -1,0 +1,29 @@
+- generic [ref=e1]:
+  - generic: FindBorderBarSize
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e14]:
+        - generic [ref=e17] [cursor=pointer]: Chat
+        - generic [ref=e21] [cursor=pointer]: Board
+        - generic [ref=e25] [cursor=pointer]: Execução
+        - generic [ref=e29] [cursor=pointer]: Frota
+        - generic [ref=e33] [cursor=pointer]: Docs/RAG
+      - generic [ref=e39]:
+        - generic [ref=e40] [cursor=pointer]: Decisões
+        - generic [ref=e43] [cursor=pointer]: Custo
+        - generic [ref=e46] [cursor=pointer]: Config
+        - generic [ref=e49] [cursor=pointer]: Planejamento
+    - generic [ref=e52]: Terminal
+  - status [ref=e119]:
+    - paragraph [ref=e120]: Nenhum agente ativo
+  - generic [ref=e77]:
+    - generic [ref=e78]: Decisões
+    - generic [ref=e81]: Custo
+    - generic [ref=e84]: Config
+    - generic [ref=e87]: Planejamento
+    - generic [ref=e90]: Terminal
+    - generic [ref=e93]: Chat
+    - generic [ref=e96]: Board
+    - generic [ref=e99]: Execução
+    - generic [ref=e102]: Frota
+    - generic [ref=e105]: Docs/RAG

@@ -1,0 +1,1264 @@
+- generic [active] [ref=f2e1]:
+  - link "Pular para o conteúdo" [ref=f2e2] [cursor=pointer]:
+    - /url: "#_top"
+  - generic [ref=f2e3]:
+    - banner [ref=f2e4]:
+      - generic [ref=f2e5]:
+        - link "OpenCode" [ref=f2e7] [cursor=pointer]:
+          - /url: /docs/pt-br
+        - generic [ref=f2e9]:
+          - generic [ref=f2e10]:
+            - link [ref=f2e11] [cursor=pointer]:
+              - /url: https://github.com/anomalyco/opencode
+            - link [ref=f2e14] [cursor=pointer]:
+              - /url: https://opencode.ai/discord
+          - button "Pesquisar" [ref=f2e18] [cursor=pointer]:
+            - generic [ref=f2e20]:
+              - generic [ref=f2e21]: Ctrl
+              - generic [ref=f2e22]: K
+    - navigation "Principal":
+      - list [ref=f2e26]:
+        - listitem [ref=f2e27]:
+          - link "Introdução" [ref=f2e28] [cursor=pointer]:
+            - /url: /docs/pt-br/
+        - listitem [ref=f2e29]:
+          - link "Configuração" [ref=f2e30] [cursor=pointer]:
+            - /url: /docs/pt-br/config/
+        - listitem [ref=f2e31]:
+          - link "Provedores" [ref=f2e32] [cursor=pointer]:
+            - /url: /docs/pt-br/providers/
+        - listitem [ref=f2e33]:
+          - link "Rede" [ref=f2e34] [cursor=pointer]:
+            - /url: /docs/pt-br/network/
+        - listitem [ref=f2e35]:
+          - link "Empresa" [ref=f2e36] [cursor=pointer]:
+            - /url: /docs/pt-br/enterprise/
+        - listitem [ref=f2e37]:
+          - link "Solução de Problemas" [ref=f2e38] [cursor=pointer]:
+            - /url: /docs/pt-br/troubleshooting/
+        - listitem [ref=f2e39]:
+          - link "Windows" [ref=f2e40] [cursor=pointer]:
+            - /url: /docs/pt-br/windows-wsl
+        - listitem [ref=f2e41]:
+          - group [ref=f2e42]:
+            - generic "Uso" [ref=f2e43] [cursor=pointer]
+            - list [ref=f2e47]:
+              - listitem [ref=f2e48]:
+                - link "Go" [ref=f2e49] [cursor=pointer]:
+                  - /url: /docs/pt-br/go/
+              - listitem [ref=f2e50]:
+                - link "TUI" [ref=f2e51] [cursor=pointer]:
+                  - /url: /docs/pt-br/tui/
+              - listitem [ref=f2e52]:
+                - link "CLI" [ref=f2e53] [cursor=pointer]:
+                  - /url: /docs/pt-br/cli/
+              - listitem [ref=f2e54]:
+                - link "Web" [ref=f2e55] [cursor=pointer]:
+                  - /url: /docs/pt-br/web/
+              - listitem [ref=f2e56]:
+                - link "IDE" [ref=f2e57] [cursor=pointer]:
+                  - /url: /docs/pt-br/ide/
+              - listitem [ref=f2e58]:
+                - link "Zen" [ref=f2e59] [cursor=pointer]:
+                  - /url: /docs/pt-br/zen/
+              - listitem [ref=f2e60]:
+                - link "Compartilhar" [ref=f2e61] [cursor=pointer]:
+                  - /url: /docs/pt-br/share/
+              - listitem [ref=f2e62]:
+                - link "GitHub" [ref=f2e63] [cursor=pointer]:
+                  - /url: /docs/pt-br/github/
+              - listitem [ref=f2e64]:
+                - link "GitLab" [ref=f2e65] [cursor=pointer]:
+                  - /url: /docs/pt-br/gitlab/
+        - listitem [ref=f2e66]:
+          - group [ref=f2e67]:
+            - generic "Configuração" [ref=f2e68] [cursor=pointer]
+            - list [ref=f2e72]:
+              - listitem [ref=f2e73]:
+                - link "Ferramentas" [ref=f2e74] [cursor=pointer]:
+                  - /url: /docs/pt-br/tools/
+              - listitem [ref=f2e75]:
+                - link "Regras" [ref=f2e76] [cursor=pointer]:
+                  - /url: /docs/pt-br/rules/
+              - listitem [ref=f2e77]:
+                - link "Agentes" [ref=f2e78] [cursor=pointer]:
+                  - /url: /docs/pt-br/agents/
+              - listitem [ref=f2e79]:
+                - link "Modelos" [ref=f2e80] [cursor=pointer]:
+                  - /url: /docs/pt-br/models/
+              - listitem [ref=f2e81]:
+                - link "Temas" [ref=f2e82] [cursor=pointer]:
+                  - /url: /docs/pt-br/themes/
+              - listitem [ref=f2e83]:
+                - link "Atalhos de Teclado" [ref=f2e84] [cursor=pointer]:
+                  - /url: /docs/pt-br/keybinds/
+              - listitem [ref=f2e85]:
+                - link "Comandos" [ref=f2e86] [cursor=pointer]:
+                  - /url: /docs/pt-br/commands/
+              - listitem [ref=f2e87]:
+                - link "Formatadores" [ref=f2e88] [cursor=pointer]:
+                  - /url: /docs/pt-br/formatters/
+              - listitem [ref=f2e89]:
+                - link "Permissões" [ref=f2e90] [cursor=pointer]:
+                  - /url: /docs/pt-br/permissions/
+              - listitem [ref=f2e91]:
+                - link "Policies" [ref=f2e92] [cursor=pointer]:
+                  - /url: /docs/pt-br/policies/
+              - listitem [ref=f2e93]:
+                - link "Servidores LSP" [ref=f2e94] [cursor=pointer]:
+                  - /url: /docs/pt-br/lsp/
+              - listitem [ref=f2e95]:
+                - link "Servidores MCP" [ref=f2e96] [cursor=pointer]:
+                  - /url: /docs/pt-br/mcp-servers/
+              - listitem [ref=f2e97]:
+                - link "Suporte ACP" [ref=f2e98] [cursor=pointer]:
+                  - /url: /docs/pt-br/acp/
+              - listitem [ref=f2e99]:
+                - link "Habilidades do Agente" [ref=f2e100] [cursor=pointer]:
+                  - /url: /docs/pt-br/skills/
+              - listitem [ref=f2e101]:
+                - link "References" [ref=f2e102] [cursor=pointer]:
+                  - /url: /docs/pt-br/references/
+              - listitem [ref=f2e103]:
+                - link "Ferramentas Personalizadas" [ref=f2e104] [cursor=pointer]:
+                  - /url: /docs/pt-br/custom-tools/
+        - listitem [ref=f2e105]:
+          - group [ref=f2e106]:
+            - generic "Desenvolvimento" [ref=f2e107] [cursor=pointer]
+            - list [ref=f2e111]:
+              - listitem [ref=f2e112]:
+                - link "SDK" [ref=f2e113] [cursor=pointer]:
+                  - /url: /docs/pt-br/sdk/
+              - listitem [ref=f2e114]:
+                - link "Servidor" [ref=f2e115] [cursor=pointer]:
+                  - /url: /docs/pt-br/server/
+              - listitem [ref=f2e116]:
+                - link "Plugins" [ref=f2e117] [cursor=pointer]:
+                  - /url: /docs/pt-br/plugins/
+              - listitem [ref=f2e118]:
+                - link "Ecossistema" [ref=f2e119] [cursor=pointer]:
+                  - /url: /docs/pt-br/ecosystem/
+    - generic [ref=f2e121]:
+      - complementary [ref=f2e122]:
+        - navigation [ref=f2e127]:
+          - heading "Nesta página" [level=2] [ref=f2e128]
+          - list [ref=f2e129]:
+            - listitem [ref=f2e130]:
+              - link "Visão geral" [ref=f2e131] [cursor=pointer]:
+                - /url: "#_top"
+            - listitem [ref=f2e132]:
+              - link "Contexto" [ref=f2e133] [cursor=pointer]:
+                - /url: "#contexto"
+            - listitem [ref=f2e134]:
+              - link "Como funciona" [ref=f2e135] [cursor=pointer]:
+                - /url: "#como-funciona"
+            - listitem [ref=f2e136]:
+              - link "Endpoints" [ref=f2e137] [cursor=pointer]:
+                - /url: "#endpoints"
+              - list [ref=f2e138]:
+                - listitem [ref=f2e139]:
+                  - link "Modelos" [ref=f2e140] [cursor=pointer]:
+                    - /url: "#modelos"
+            - listitem [ref=f2e141]:
+              - link "Preços" [ref=f2e142] [cursor=pointer]:
+                - /url: "#preços"
+              - list [ref=f2e143]:
+                - listitem [ref=f2e144]:
+                  - link "Recarga automática" [ref=f2e145] [cursor=pointer]:
+                    - /url: "#recarga-automática"
+                - listitem [ref=f2e146]:
+                  - link "Limites mensais" [ref=f2e147] [cursor=pointer]:
+                    - /url: "#limites-mensais"
+                - listitem [ref=f2e148]:
+                  - link "Modelos obsoletos" [ref=f2e149] [cursor=pointer]:
+                    - /url: "#modelos-obsoletos"
+            - listitem [ref=f2e150]:
+              - link "Privacidade" [ref=f2e151] [cursor=pointer]:
+                - /url: "#privacidade"
+            - listitem [ref=f2e152]:
+              - link "Para equipes" [ref=f2e153] [cursor=pointer]:
+                - /url: "#para-equipes"
+              - list [ref=f2e154]:
+                - listitem [ref=f2e155]:
+                  - link "Papéis" [ref=f2e156] [cursor=pointer]:
+                    - /url: "#papéis"
+                - listitem [ref=f2e157]:
+                  - link "Acesso a modelos" [ref=f2e158] [cursor=pointer]:
+                    - /url: "#acesso-a-modelos"
+                - listitem [ref=f2e159]:
+                  - link "Traga sua própria chave" [ref=f2e160] [cursor=pointer]:
+                    - /url: "#traga-sua-própria-chave"
+            - listitem [ref=f2e161]:
+              - link "Objetivos" [ref=f2e162] [cursor=pointer]:
+                - /url: "#objetivos"
+      - main [ref=f2e164]:
+        - generic [ref=f2e166]:
+          - heading "Zen" [level=1] [ref=f2e167]
+          - paragraph [ref=f2e168]: Lista selecionada de modelos fornecidos pelo OpenCode.
+        - generic [ref=f2e170]:
+          - generic [ref=f2e171]:
+            - paragraph [ref=f2e172]: O OpenCode Zen é uma lista de modelos testados e verificados fornecidos pela equipe do OpenCode.
+            - paragraph [ref=f2e173]:
+              - text: O Zen funciona como qualquer outro provedor no OpenCode. Você faz login no OpenCode Zen e recebe sua chave de API. É
+              - strong [ref=f2e174]: completamente opcional
+              - text: e você não precisa usá-lo para usar o OpenCode.
+            - separator [ref=f2e175]
+            - heading [level=2] [ref=f2e176]:
+              - link "Contexto" [ref=f2e177]:
+                - /url: "#contexto"
+            - paragraph [ref=f2e178]: Existe um grande número de modelos disponíveis, mas apenas alguns deles funcionam bem como agentes de codificação. Além disso, a maioria dos provedores é configurada de formas muito diferentes; portanto, você obtém desempenho e qualidade muito diferentes.
+            - complementary "Dica" [ref=f2e179]:
+              - paragraph [ref=f2e180]: Dica
+              - paragraph [ref=f2e185]: Testamos um grupo selecionado de modelos e provedores que funcionam bem com o OpenCode.
+            - paragraph [ref=f2e186]: Então, se você estiver usando um modelo por meio de algo como OpenRouter, nunca pode ter certeza de que está obtendo a melhor versão do modelo que deseja.
+            - paragraph [ref=f2e187]: "Para corrigir isso, fizemos algumas coisas:"
+            - list [ref=f2e188]:
+              - listitem [ref=f2e189]: Testamos um grupo selecionado de modelos e conversamos com suas equipes sobre a melhor forma de executá-los.
+              - listitem [ref=f2e190]: Depois, trabalhamos com alguns provedores para garantir que esses modelos fossem servidos corretamente.
+              - listitem [ref=f2e191]: Por fim, fizemos benchmark da combinação modelo/provedor e chegamos a uma lista que nos sentimos confortáveis em recomendar.
+            - paragraph [ref=f2e192]: O OpenCode Zen é um gateway de AI que dá a você acesso a esses modelos.
+            - separator [ref=f2e193]
+            - heading [level=2] [ref=f2e194]:
+              - link "Como funciona" [ref=f2e195]:
+                - /url: "#como-funciona"
+            - paragraph [ref=f2e196]: O OpenCode Zen funciona como qualquer outro provedor no OpenCode.
+            - list [ref=f2e197]:
+              - listitem [ref=f2e198]:
+                - text: Você faz login no
+                - strong [ref=f2e199]:
+                  - link "OpenCode Zen" [ref=f2e200] [cursor=pointer]:
+                    - /url: https://opencode.ai/auth
+                - text: ", adiciona seus dados de cobrança e copia sua chave de API."
+              - listitem [ref=f2e201]:
+                - text: Você executa o comando
+                - code [ref=f2e202]: "`/connect`"
+                - text: no TUI, seleciona OpenCode Zen e cola sua chave de API.
+              - listitem [ref=f2e203]:
+                - text: Execute
+                - code [ref=f2e204]: "`/models`"
+                - text: no TUI para ver a lista de modelos que recomendamos.
+            - paragraph [ref=f2e205]: Você é cobrado por solicitação e pode adicionar créditos à sua conta.
+            - separator [ref=f2e206]
+            - heading [level=2] [ref=f2e207]:
+              - link "Endpoints" [ref=f2e208]:
+                - /url: "#endpoints"
+            - paragraph [ref=f2e209]: Você também pode acessar nossos modelos pelos seguintes endpoints de API.
+            - table [ref=f2e210]:
+              - rowgroup [ref=f2e211]:
+                - row [ref=f2e212]:
+                  - columnheader "Modelo" [ref=f2e213]
+                  - columnheader "ID do modelo" [ref=f2e214]
+                  - columnheader "Endpoint" [ref=f2e215]
+                  - columnheader "Pacote AI SDK" [ref=f2e216]
+              - rowgroup [ref=f2e217]:
+                - row [ref=f2e218]:
+                  - cell "GPT 5.6 Sol" [ref=f2e219]
+                  - cell "gpt-5.6-sol" [ref=f2e220]
+                  - cell [ref=f2e221]:
+                    - code [ref=f2e222]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e223]:
+                    - code [ref=f2e224]: "`@ai-sdk/openai`"
+                - row [ref=f2e225]:
+                  - cell "GPT 5.6 Terra" [ref=f2e226]
+                  - cell "gpt-5.6-terra" [ref=f2e227]
+                  - cell [ref=f2e228]:
+                    - code [ref=f2e229]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e230]:
+                    - code [ref=f2e231]: "`@ai-sdk/openai`"
+                - row [ref=f2e232]:
+                  - cell "GPT 5.6 Luna" [ref=f2e233]
+                  - cell "gpt-5.6-luna" [ref=f2e234]
+                  - cell [ref=f2e235]:
+                    - code [ref=f2e236]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e237]:
+                    - code [ref=f2e238]: "`@ai-sdk/openai`"
+                - row [ref=f2e239]:
+                  - cell "GPT 5.5" [ref=f2e240]
+                  - cell "gpt-5.5" [ref=f2e241]
+                  - cell [ref=f2e242]:
+                    - code [ref=f2e243]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e244]:
+                    - code [ref=f2e245]: "`@ai-sdk/openai`"
+                - row [ref=f2e246]:
+                  - cell "GPT 5.5 Pro" [ref=f2e247]
+                  - cell "gpt-5.5-pro" [ref=f2e248]
+                  - cell [ref=f2e249]:
+                    - code [ref=f2e250]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e251]:
+                    - code [ref=f2e252]: "`@ai-sdk/openai`"
+                - row [ref=f2e253]:
+                  - cell "GPT 5.4" [ref=f2e254]
+                  - cell "gpt-5.4" [ref=f2e255]
+                  - cell [ref=f2e256]:
+                    - code [ref=f2e257]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e258]:
+                    - code [ref=f2e259]: "`@ai-sdk/openai`"
+                - row [ref=f2e260]:
+                  - cell "GPT 5.4 Pro" [ref=f2e261]
+                  - cell "gpt-5.4-pro" [ref=f2e262]
+                  - cell [ref=f2e263]:
+                    - code [ref=f2e264]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e265]:
+                    - code [ref=f2e266]: "`@ai-sdk/openai`"
+                - row [ref=f2e267]:
+                  - cell "GPT 5.4 Mini" [ref=f2e268]
+                  - cell "gpt-5.4-mini" [ref=f2e269]
+                  - cell [ref=f2e270]:
+                    - code [ref=f2e271]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e272]:
+                    - code [ref=f2e273]: "`@ai-sdk/openai`"
+                - row [ref=f2e274]:
+                  - cell "GPT 5.4 Nano" [ref=f2e275]
+                  - cell "gpt-5.4-nano" [ref=f2e276]
+                  - cell [ref=f2e277]:
+                    - code [ref=f2e278]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e279]:
+                    - code [ref=f2e280]: "`@ai-sdk/openai`"
+                - row [ref=f2e281]:
+                  - cell "GPT 5.3 Codex" [ref=f2e282]
+                  - cell "gpt-5.3-codex" [ref=f2e283]
+                  - cell [ref=f2e284]:
+                    - code [ref=f2e285]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e286]:
+                    - code [ref=f2e287]: "`@ai-sdk/openai`"
+                - row [ref=f2e288]:
+                  - cell "GPT 5.3 Codex Spark" [ref=f2e289]
+                  - cell "gpt-5.3-codex-spark" [ref=f2e290]
+                  - cell [ref=f2e291]:
+                    - code [ref=f2e292]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e293]:
+                    - code [ref=f2e294]: "`@ai-sdk/openai`"
+                - row [ref=f2e295]:
+                  - cell "GPT 5.2" [ref=f2e296]
+                  - cell "gpt-5.2" [ref=f2e297]
+                  - cell [ref=f2e298]:
+                    - code [ref=f2e299]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e300]:
+                    - code [ref=f2e301]: "`@ai-sdk/openai`"
+                - row [ref=f2e302]:
+                  - cell "GPT 5.2 Codex" [ref=f2e303]
+                  - cell "gpt-5.2-codex" [ref=f2e304]
+                  - cell [ref=f2e305]:
+                    - code [ref=f2e306]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e307]:
+                    - code [ref=f2e308]: "`@ai-sdk/openai`"
+                - row [ref=f2e309]:
+                  - cell "GPT 5.1" [ref=f2e310]
+                  - cell "gpt-5.1" [ref=f2e311]
+                  - cell [ref=f2e312]:
+                    - code [ref=f2e313]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e314]:
+                    - code [ref=f2e315]: "`@ai-sdk/openai`"
+                - row [ref=f2e316]:
+                  - cell "GPT 5.1 Codex" [ref=f2e317]
+                  - cell "gpt-5.1-codex" [ref=f2e318]
+                  - cell [ref=f2e319]:
+                    - code [ref=f2e320]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e321]:
+                    - code [ref=f2e322]: "`@ai-sdk/openai`"
+                - row [ref=f2e323]:
+                  - cell "GPT 5.1 Codex Max" [ref=f2e324]
+                  - cell "gpt-5.1-codex-max" [ref=f2e325]
+                  - cell [ref=f2e326]:
+                    - code [ref=f2e327]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e328]:
+                    - code [ref=f2e329]: "`@ai-sdk/openai`"
+                - row [ref=f2e330]:
+                  - cell "GPT 5.1 Codex Mini" [ref=f2e331]
+                  - cell "gpt-5.1-codex-mini" [ref=f2e332]
+                  - cell [ref=f2e333]:
+                    - code [ref=f2e334]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e335]:
+                    - code [ref=f2e336]: "`@ai-sdk/openai`"
+                - row [ref=f2e337]:
+                  - cell "GPT 5" [ref=f2e338]
+                  - cell "gpt-5" [ref=f2e339]
+                  - cell [ref=f2e340]:
+                    - code [ref=f2e341]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e342]:
+                    - code [ref=f2e343]: "`@ai-sdk/openai`"
+                - row [ref=f2e344]:
+                  - cell "GPT 5 Codex" [ref=f2e345]
+                  - cell "gpt-5-codex" [ref=f2e346]
+                  - cell [ref=f2e347]:
+                    - code [ref=f2e348]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e349]:
+                    - code [ref=f2e350]: "`@ai-sdk/openai`"
+                - row [ref=f2e351]:
+                  - cell "GPT 5 Nano" [ref=f2e352]
+                  - cell "gpt-5-nano" [ref=f2e353]
+                  - cell [ref=f2e354]:
+                    - code [ref=f2e355]: "`https://opencode.ai/zen/v1/responses`"
+                  - cell [ref=f2e356]:
+                    - code [ref=f2e357]: "`@ai-sdk/openai`"
+                - row [ref=f2e358]:
+                  - cell "Claude Fable 5" [ref=f2e359]
+                  - cell "claude-fable-5" [ref=f2e360]
+                  - cell [ref=f2e361]:
+                    - code [ref=f2e362]: "`https://opencode.ai/zen/v1/messages`"
+                  - cell [ref=f2e363]:
+                    - code [ref=f2e364]: "`@ai-sdk/anthropic`"
+                - row [ref=f2e365]:
+                  - cell "Claude Opus 4.8" [ref=f2e366]
+                  - cell "claude-opus-4-8" [ref=f2e367]
+                  - cell [ref=f2e368]:
+                    - code [ref=f2e369]: "`https://opencode.ai/zen/v1/messages`"
+                  - cell [ref=f2e370]:
+                    - code [ref=f2e371]: "`@ai-sdk/anthropic`"
+                - row [ref=f2e372]:
+                  - cell "Claude Opus 4.7" [ref=f2e373]
+                  - cell "claude-opus-4-7" [ref=f2e374]
+                  - cell [ref=f2e375]:
+                    - code [ref=f2e376]: "`https://opencode.ai/zen/v1/messages`"
+                  - cell [ref=f2e377]:
+                    - code [ref=f2e378]: "`@ai-sdk/anthropic`"
+                - row [ref=f2e379]:
+                  - cell "Claude Opus 4.6" [ref=f2e380]
+                  - cell "claude-opus-4-6" [ref=f2e381]
+                  - cell [ref=f2e382]:
+                    - code [ref=f2e383]: "`https://opencode.ai/zen/v1/messages`"
+                  - cell [ref=f2e384]:
+                    - code [ref=f2e385]: "`@ai-sdk/anthropic`"
+                - row [ref=f2e386]:
+                  - cell "Claude Opus 4.5" [ref=f2e387]
+                  - cell "claude-opus-4-5" [ref=f2e388]
+                  - cell [ref=f2e389]:
+                    - code [ref=f2e390]: "`https://opencode.ai/zen/v1/messages`"
+                  - cell [ref=f2e391]:
+                    - code [ref=f2e392]: "`@ai-sdk/anthropic`"
+                - row [ref=f2e393]:
+                  - cell "Claude Sonnet 5" [ref=f2e394]
+                  - cell "claude-sonnet-5" [ref=f2e395]
+                  - cell [ref=f2e396]:
+                    - code [ref=f2e397]: "`https://opencode.ai/zen/v1/messages`"
+                  - cell [ref=f2e398]:
+                    - code [ref=f2e399]: "`@ai-sdk/anthropic`"
+                - row [ref=f2e400]:
+                  - cell "Claude Sonnet 4.6" [ref=f2e401]
+                  - cell "claude-sonnet-4-6" [ref=f2e402]
+                  - cell [ref=f2e403]:
+                    - code [ref=f2e404]: "`https://opencode.ai/zen/v1/messages`"
+                  - cell [ref=f2e405]:
+                    - code [ref=f2e406]: "`@ai-sdk/anthropic`"
+                - row [ref=f2e407]:
+                  - cell "Claude Sonnet 4.5" [ref=f2e408]
+                  - cell "claude-sonnet-4-5" [ref=f2e409]
+                  - cell [ref=f2e410]:
+                    - code [ref=f2e411]: "`https://opencode.ai/zen/v1/messages`"
+                  - cell [ref=f2e412]:
+                    - code [ref=f2e413]: "`@ai-sdk/anthropic`"
+                - row [ref=f2e414]:
+                  - cell "Claude Haiku 4.5" [ref=f2e415]
+                  - cell "claude-haiku-4-5" [ref=f2e416]
+                  - cell [ref=f2e417]:
+                    - code [ref=f2e418]: "`https://opencode.ai/zen/v1/messages`"
+                  - cell [ref=f2e419]:
+                    - code [ref=f2e420]: "`@ai-sdk/anthropic`"
+                - row [ref=f2e421]:
+                  - cell "Gemini 3.5 Flash" [ref=f2e422]
+                  - cell "gemini-3.5-flash" [ref=f2e423]
+                  - cell [ref=f2e424]:
+                    - code [ref=f2e425]: "`https://opencode.ai/zen/v1/models/gemini-3.5-flash`"
+                  - cell [ref=f2e426]:
+                    - code [ref=f2e427]: "`@ai-sdk/google`"
+                - row [ref=f2e428]:
+                  - cell "Gemini 3.1 Pro" [ref=f2e429]
+                  - cell "gemini-3.1-pro" [ref=f2e430]
+                  - cell [ref=f2e431]:
+                    - code [ref=f2e432]: "`https://opencode.ai/zen/v1/models/gemini-3.1-pro`"
+                  - cell [ref=f2e433]:
+                    - code [ref=f2e434]: "`@ai-sdk/google`"
+                - row [ref=f2e435]:
+                  - cell "Gemini 3 Flash" [ref=f2e436]
+                  - cell "gemini-3-flash" [ref=f2e437]
+                  - cell [ref=f2e438]:
+                    - code [ref=f2e439]: "`https://opencode.ai/zen/v1/models/gemini-3-flash`"
+                  - cell [ref=f2e440]:
+                    - code [ref=f2e441]: "`@ai-sdk/google`"
+                - row [ref=f2e442]:
+                  - cell "Grok 4.5" [ref=f2e443]
+                  - cell "grok-4.5" [ref=f2e444]
+                  - cell [ref=f2e445]:
+                    - code [ref=f2e446]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e447]:
+                    - code [ref=f2e448]: "`@ai-sdk/openai-compatible`"
+                - row [ref=f2e449]:
+                  - cell "Grok Build 0.1" [ref=f2e450]
+                  - cell "grok-build-0.1" [ref=f2e451]
+                  - cell [ref=f2e452]:
+                    - code [ref=f2e453]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e454]:
+                    - code [ref=f2e455]: "`@ai-sdk/openai-compatible`"
+                - row [ref=f2e456]:
+                  - cell "Qwen3.7 Max" [ref=f2e457]
+                  - cell "qwen3.7-max" [ref=f2e458]
+                  - cell [ref=f2e459]:
+                    - code [ref=f2e460]: "`https://opencode.ai/zen/v1/messages`"
+                  - cell [ref=f2e461]:
+                    - code [ref=f2e462]: "`@ai-sdk/anthropic`"
+                - row [ref=f2e463]:
+                  - cell "Qwen3.7 Plus" [ref=f2e464]
+                  - cell "qwen3.7-plus" [ref=f2e465]
+                  - cell [ref=f2e466]:
+                    - code [ref=f2e467]: "`https://opencode.ai/zen/v1/messages`"
+                  - cell [ref=f2e468]:
+                    - code [ref=f2e469]: "`@ai-sdk/anthropic`"
+                - row [ref=f2e470]:
+                  - cell "Qwen3.6 Plus" [ref=f2e471]
+                  - cell "qwen3.6-plus" [ref=f2e472]
+                  - cell [ref=f2e473]:
+                    - code [ref=f2e474]: "`https://opencode.ai/zen/v1/messages`"
+                  - cell [ref=f2e475]:
+                    - code [ref=f2e476]: "`@ai-sdk/anthropic`"
+                - row [ref=f2e477]:
+                  - cell "Qwen3.5 Plus" [ref=f2e478]
+                  - cell "qwen3.5-plus" [ref=f2e479]
+                  - cell [ref=f2e480]:
+                    - code [ref=f2e481]: "`https://opencode.ai/zen/v1/messages`"
+                  - cell [ref=f2e482]:
+                    - code [ref=f2e483]: "`@ai-sdk/anthropic`"
+                - row [ref=f2e484]:
+                  - cell "DeepSeek V4 Pro" [ref=f2e485]
+                  - cell "deepseek-v4-pro" [ref=f2e486]
+                  - cell [ref=f2e487]:
+                    - code [ref=f2e488]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e489]:
+                    - code [ref=f2e490]: "`@ai-sdk/openai-compatible`"
+                - row [ref=f2e491]:
+                  - cell "DeepSeek V4 Flash" [ref=f2e492]
+                  - cell "deepseek-v4-flash" [ref=f2e493]
+                  - cell [ref=f2e494]:
+                    - code [ref=f2e495]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e496]:
+                    - code [ref=f2e497]: "`@ai-sdk/openai-compatible`"
+                - row [ref=f2e498]:
+                  - cell "MiniMax M3" [ref=f2e499]
+                  - cell "minimax-m3" [ref=f2e500]
+                  - cell [ref=f2e501]:
+                    - code [ref=f2e502]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e503]:
+                    - code [ref=f2e504]: "`@ai-sdk/openai-compatible`"
+                - row [ref=f2e505]:
+                  - cell "MiniMax M2.7" [ref=f2e506]
+                  - cell "minimax-m2.7" [ref=f2e507]
+                  - cell [ref=f2e508]:
+                    - code [ref=f2e509]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e510]:
+                    - code [ref=f2e511]: "`@ai-sdk/openai-compatible`"
+                - row [ref=f2e512]:
+                  - cell "MiniMax M2.5" [ref=f2e513]
+                  - cell "minimax-m2.5" [ref=f2e514]
+                  - cell [ref=f2e515]:
+                    - code [ref=f2e516]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e517]:
+                    - code [ref=f2e518]: "`@ai-sdk/openai-compatible`"
+                - row [ref=f2e519]:
+                  - cell "GLM 5.2" [ref=f2e520]
+                  - cell "glm-5.2" [ref=f2e521]
+                  - cell [ref=f2e522]:
+                    - code [ref=f2e523]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e524]:
+                    - code [ref=f2e525]: "`@ai-sdk/openai-compatible`"
+                - row [ref=f2e526]:
+                  - cell "GLM 5.1" [ref=f2e527]
+                  - cell "glm-5.1" [ref=f2e528]
+                  - cell [ref=f2e529]:
+                    - code [ref=f2e530]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e531]:
+                    - code [ref=f2e532]: "`@ai-sdk/openai-compatible`"
+                - row [ref=f2e533]:
+                  - cell "GLM 5" [ref=f2e534]
+                  - cell "glm-5" [ref=f2e535]
+                  - cell [ref=f2e536]:
+                    - code [ref=f2e537]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e538]:
+                    - code [ref=f2e539]: "`@ai-sdk/openai-compatible`"
+                - row [ref=f2e540]:
+                  - cell "Kimi K2.5" [ref=f2e541]
+                  - cell "kimi-k2.5" [ref=f2e542]
+                  - cell [ref=f2e543]:
+                    - code [ref=f2e544]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e545]:
+                    - code [ref=f2e546]: "`@ai-sdk/openai-compatible`"
+                - row [ref=f2e547]:
+                  - cell "Kimi K2.6" [ref=f2e548]
+                  - cell "kimi-k2.6" [ref=f2e549]
+                  - cell [ref=f2e550]:
+                    - code [ref=f2e551]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e552]:
+                    - code [ref=f2e553]: "`@ai-sdk/openai-compatible`"
+                - row [ref=f2e554]:
+                  - cell "Kimi K2.7 Code" [ref=f2e555]
+                  - cell "kimi-k2.7-code" [ref=f2e556]
+                  - cell [ref=f2e557]:
+                    - code [ref=f2e558]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e559]:
+                    - code [ref=f2e560]: "`@ai-sdk/openai-compatible`"
+                - row [ref=f2e561]:
+                  - cell "Big Pickle" [ref=f2e562]
+                  - cell "big-pickle" [ref=f2e563]
+                  - cell [ref=f2e564]:
+                    - code [ref=f2e565]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e566]:
+                    - code [ref=f2e567]: "`@ai-sdk/openai-compatible`"
+                - row [ref=f2e568]:
+                  - cell "MiMo-V2.5 Free" [ref=f2e569]
+                  - cell "mimo-v2.5-free" [ref=f2e570]
+                  - cell [ref=f2e571]:
+                    - code [ref=f2e572]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e573]:
+                    - code [ref=f2e574]: "`@ai-sdk/openai-compatible`"
+                - row [ref=f2e575]:
+                  - cell "North Mini Code Free" [ref=f2e576]
+                  - cell "north-mini-code-free" [ref=f2e577]
+                  - cell [ref=f2e578]:
+                    - code [ref=f2e579]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e580]:
+                    - code [ref=f2e581]: "`@ai-sdk/openai-compatible`"
+                - row [ref=f2e582]:
+                  - cell "Nemotron 3 Ultra Free" [ref=f2e583]
+                  - cell "nemotron-3-ultra-free" [ref=f2e584]
+                  - cell [ref=f2e585]:
+                    - code [ref=f2e586]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e587]:
+                    - code [ref=f2e588]: "`@ai-sdk/openai-compatible`"
+                - row [ref=f2e589]:
+                  - cell "DeepSeek V4 Flash Free" [ref=f2e590]
+                  - cell "deepseek-v4-flash-free" [ref=f2e591]
+                  - cell [ref=f2e592]:
+                    - code [ref=f2e593]: "`https://opencode.ai/zen/v1/chat/completions`"
+                  - cell [ref=f2e594]:
+                    - code [ref=f2e595]: "`@ai-sdk/openai-compatible`"
+            - paragraph [ref=f2e596]:
+              - text: O
+              - link "model id" [ref=f2e597] [cursor=pointer]:
+                - /url: /docs/config/#models
+              - text: na sua configuração do OpenCode usa o formato
+              - code [ref=f2e598]: "`opencode/<model-id>`"
+              - text: . Por exemplo, para GPT 5.5, você usaria
+              - code [ref=f2e599]: "`opencode/gpt-5.5`"
+              - text: na sua configuração.
+            - separator [ref=f2e600]
+            - heading [level=3] [ref=f2e601]:
+              - link "Modelos" [ref=f2e602]:
+                - /url: "#modelos"
+            - paragraph [ref=f2e603]: "Você pode buscar a lista completa de modelos disponíveis e seus metadados em:"
+            - figure [ref=f2e605]:
+              - code [ref=f2e607]:
+                - generic [ref=f2e608]: https://opencode.ai/zen/v1/models
+              - button "Copy to clipboard" [ref=f2e611] [cursor=pointer]
+            - separator [ref=f2e613]
+            - heading [level=2] [ref=f2e614]:
+              - link "Preços" [ref=f2e615]:
+                - /url: "#preços"
+            - paragraph [ref=f2e616]:
+              - text: Oferecemos um modelo pay-as-you-go. Abaixo estão os preços
+              - strong [ref=f2e617]: por 1M tokens
+              - text: .
+            - table [ref=f2e618]:
+              - rowgroup [ref=f2e619]:
+                - row [ref=f2e620]:
+                  - columnheader "Modelo" [ref=f2e621]
+                  - columnheader "Entrada" [ref=f2e622]
+                  - columnheader "Saída" [ref=f2e623]
+                  - columnheader "Leitura em cache" [ref=f2e624]
+                  - columnheader "Escrita em cache" [ref=f2e625]
+              - rowgroup [ref=f2e626]:
+                - row [ref=f2e627]:
+                  - cell "Big Pickle" [ref=f2e628]
+                  - cell "Free" [ref=f2e629]
+                  - cell "Free" [ref=f2e630]
+                  - cell "Free" [ref=f2e631]
+                  - cell "-" [ref=f2e632]
+                - row [ref=f2e633]:
+                  - cell "DeepSeek V4 Flash Free" [ref=f2e634]
+                  - cell "Free" [ref=f2e635]
+                  - cell "Free" [ref=f2e636]
+                  - cell "Free" [ref=f2e637]
+                  - cell "-" [ref=f2e638]
+                - row [ref=f2e639]:
+                  - cell "MiMo-V2.5 Free" [ref=f2e640]
+                  - cell "Free" [ref=f2e641]
+                  - cell "Free" [ref=f2e642]
+                  - cell "Free" [ref=f2e643]
+                  - cell "-" [ref=f2e644]
+                - row [ref=f2e645]:
+                  - cell "North Mini Code Free" [ref=f2e646]
+                  - cell "Free" [ref=f2e647]
+                  - cell "Free" [ref=f2e648]
+                  - cell "Free" [ref=f2e649]
+                  - cell "-" [ref=f2e650]
+                - row [ref=f2e651]:
+                  - cell "Nemotron 3 Ultra Free" [ref=f2e652]
+                  - cell "Free" [ref=f2e653]
+                  - cell "Free" [ref=f2e654]
+                  - cell "Free" [ref=f2e655]
+                  - cell "-" [ref=f2e656]
+                - row [ref=f2e657]:
+                  - cell "MiniMax M3" [ref=f2e658]
+                  - cell "$0.30" [ref=f2e659]
+                  - cell "$1.20" [ref=f2e660]
+                  - cell "$0.06" [ref=f2e661]
+                  - cell "-" [ref=f2e662]
+                - row [ref=f2e663]:
+                  - cell "MiniMax M2.7" [ref=f2e664]
+                  - cell "$0.30" [ref=f2e665]
+                  - cell "$1.20" [ref=f2e666]
+                  - cell "$0.06" [ref=f2e667]
+                  - cell "-" [ref=f2e668]
+                - row [ref=f2e669]:
+                  - cell "MiniMax M2.5" [ref=f2e670]
+                  - cell "$0.30" [ref=f2e671]
+                  - cell "$1.20" [ref=f2e672]
+                  - cell "$0.06" [ref=f2e673]
+                  - cell "-" [ref=f2e674]
+                - row [ref=f2e675]:
+                  - cell "GLM 5.2" [ref=f2e676]
+                  - cell "$1.40" [ref=f2e677]
+                  - cell "$4.40" [ref=f2e678]
+                  - cell "$0.26" [ref=f2e679]
+                  - cell "-" [ref=f2e680]
+                - row [ref=f2e681]:
+                  - cell "GLM 5.1" [ref=f2e682]
+                  - cell "$1.40" [ref=f2e683]
+                  - cell "$4.40" [ref=f2e684]
+                  - cell "$0.26" [ref=f2e685]
+                  - cell "-" [ref=f2e686]
+                - row [ref=f2e687]:
+                  - cell "GLM 5" [ref=f2e688]
+                  - cell "$1.00" [ref=f2e689]
+                  - cell "$3.20" [ref=f2e690]
+                  - cell "$0.20" [ref=f2e691]
+                  - cell "-" [ref=f2e692]
+                - row [ref=f2e693]:
+                  - cell "Kimi K2.7 Code" [ref=f2e694]
+                  - cell "$0.95" [ref=f2e695]
+                  - cell "$4.00" [ref=f2e696]
+                  - cell "$0.19" [ref=f2e697]
+                  - cell "-" [ref=f2e698]
+                - row [ref=f2e699]:
+                  - cell "Kimi K2.6" [ref=f2e700]
+                  - cell "$0.95" [ref=f2e701]
+                  - cell "$4.00" [ref=f2e702]
+                  - cell "$0.16" [ref=f2e703]
+                  - cell "-" [ref=f2e704]
+                - row [ref=f2e705]:
+                  - cell "Kimi K2.5" [ref=f2e706]
+                  - cell "$0.60" [ref=f2e707]
+                  - cell "$3.00" [ref=f2e708]
+                  - cell "$0.10" [ref=f2e709]
+                  - cell "-" [ref=f2e710]
+                - row [ref=f2e711]:
+                  - cell "Qwen3.7 Max" [ref=f2e712]
+                  - cell "$2.50" [ref=f2e713]
+                  - cell "$7.50" [ref=f2e714]
+                  - cell "$0.50" [ref=f2e715]
+                  - cell "$3.125" [ref=f2e716]
+                - row [ref=f2e717]:
+                  - cell "Qwen3.7 Plus" [ref=f2e718]
+                  - cell "$0.40" [ref=f2e719]
+                  - cell "$1.60" [ref=f2e720]
+                  - cell "$0.04" [ref=f2e721]
+                  - cell "$0.50" [ref=f2e722]
+                - row [ref=f2e723]:
+                  - cell "Qwen3.6 Plus" [ref=f2e724]
+                  - cell "$0.50" [ref=f2e725]
+                  - cell "$3.00" [ref=f2e726]
+                  - cell "$0.05" [ref=f2e727]
+                  - cell "$0.625" [ref=f2e728]
+                - row [ref=f2e729]:
+                  - cell "Qwen3.5 Plus" [ref=f2e730]
+                  - cell "$0.20" [ref=f2e731]
+                  - cell "$1.20" [ref=f2e732]
+                  - cell "$0.02" [ref=f2e733]
+                  - cell "$0.25" [ref=f2e734]
+                - row [ref=f2e735]:
+                  - cell "DeepSeek V4 Pro" [ref=f2e736]
+                  - cell "$1.74" [ref=f2e737]
+                  - cell "$3.48" [ref=f2e738]
+                  - cell "$0.145" [ref=f2e739]
+                  - cell "-" [ref=f2e740]
+                - row [ref=f2e741]:
+                  - cell "DeepSeek V4 Flash" [ref=f2e742]
+                  - cell "$0.14" [ref=f2e743]
+                  - cell "$0.28" [ref=f2e744]
+                  - cell "$0.028" [ref=f2e745]
+                  - cell "-" [ref=f2e746]
+                - row [ref=f2e747]:
+                  - cell "Claude Fable 5" [ref=f2e748]
+                  - cell "$10.00" [ref=f2e749]
+                  - cell "$50.00" [ref=f2e750]
+                  - cell "$1.00" [ref=f2e751]
+                  - cell "$12.50" [ref=f2e752]
+                - row [ref=f2e753]:
+                  - cell "Claude Opus 4.8" [ref=f2e754]
+                  - cell "$5.00" [ref=f2e755]
+                  - cell "$25.00" [ref=f2e756]
+                  - cell "$0.50" [ref=f2e757]
+                  - cell "$6.25" [ref=f2e758]
+                - row [ref=f2e759]:
+                  - cell "Claude Opus 4.7" [ref=f2e760]
+                  - cell "$5.00" [ref=f2e761]
+                  - cell "$25.00" [ref=f2e762]
+                  - cell "$0.50" [ref=f2e763]
+                  - cell "$6.25" [ref=f2e764]
+                - row [ref=f2e765]:
+                  - cell "Claude Opus 4.6" [ref=f2e766]
+                  - cell "$5.00" [ref=f2e767]
+                  - cell "$25.00" [ref=f2e768]
+                  - cell "$0.50" [ref=f2e769]
+                  - cell "$6.25" [ref=f2e770]
+                - row [ref=f2e771]:
+                  - cell "Claude Opus 4.5" [ref=f2e772]
+                  - cell "$5.00" [ref=f2e773]
+                  - cell "$25.00" [ref=f2e774]
+                  - cell "$0.50" [ref=f2e775]
+                  - cell "$6.25" [ref=f2e776]
+                - row [ref=f2e777]:
+                  - cell "Claude Sonnet 5" [ref=f2e778]
+                  - cell "$2.00" [ref=f2e779]
+                  - cell "$10.00" [ref=f2e780]
+                  - cell "$0.20" [ref=f2e781]
+                  - cell "$2.50" [ref=f2e782]
+                - row [ref=f2e783]:
+                  - cell "Claude Sonnet 4.6" [ref=f2e784]
+                  - cell "$3.00" [ref=f2e785]
+                  - cell "$15.00" [ref=f2e786]
+                  - cell "$0.30" [ref=f2e787]
+                  - cell "$3.75" [ref=f2e788]
+                - row [ref=f2e789]:
+                  - cell "Claude Sonnet 4.5 (≤ 200K tokens)" [ref=f2e790]
+                  - cell "$3.00" [ref=f2e791]
+                  - cell "$15.00" [ref=f2e792]
+                  - cell "$0.30" [ref=f2e793]
+                  - cell "$3.75" [ref=f2e794]
+                - row [ref=f2e795]:
+                  - cell "Claude Sonnet 4.5 (> 200K tokens)" [ref=f2e796]
+                  - cell "$6.00" [ref=f2e797]
+                  - cell "$22.50" [ref=f2e798]
+                  - cell "$0.60" [ref=f2e799]
+                  - cell "$7.50" [ref=f2e800]
+                - row [ref=f2e801]:
+                  - cell "Claude Haiku 4.5" [ref=f2e802]
+                  - cell "$1.00" [ref=f2e803]
+                  - cell "$5.00" [ref=f2e804]
+                  - cell "$0.10" [ref=f2e805]
+                  - cell "$1.25" [ref=f2e806]
+                - row [ref=f2e807]:
+                  - cell "Gemini 3.5 Flash" [ref=f2e808]
+                  - cell "$1.50" [ref=f2e809]
+                  - cell "$9.00" [ref=f2e810]
+                  - cell "$0.15" [ref=f2e811]
+                  - cell "-" [ref=f2e812]
+                - row [ref=f2e813]:
+                  - cell "Gemini 3.1 Pro (≤ 200K tokens)" [ref=f2e814]
+                  - cell "$2.00" [ref=f2e815]
+                  - cell "$12.00" [ref=f2e816]
+                  - cell "$0.20" [ref=f2e817]
+                  - cell "-" [ref=f2e818]
+                - row [ref=f2e819]:
+                  - cell "Gemini 3.1 Pro (> 200K tokens)" [ref=f2e820]
+                  - cell "$4.00" [ref=f2e821]
+                  - cell "$18.00" [ref=f2e822]
+                  - cell "$0.40" [ref=f2e823]
+                  - cell "-" [ref=f2e824]
+                - row [ref=f2e825]:
+                  - cell "Gemini 3 Flash" [ref=f2e826]
+                  - cell "$0.50" [ref=f2e827]
+                  - cell "$3.00" [ref=f2e828]
+                  - cell "$0.05" [ref=f2e829]
+                  - cell "-" [ref=f2e830]
+                - row [ref=f2e831]:
+                  - cell "Grok 4.5 (≤ 200K tokens)" [ref=f2e832]
+                  - cell "$2.00" [ref=f2e833]
+                  - cell "$6.00" [ref=f2e834]
+                  - cell "$0.30" [ref=f2e835]
+                  - cell "-" [ref=f2e836]
+                - row [ref=f2e837]:
+                  - cell "Grok 4.5 (> 200K tokens)" [ref=f2e838]
+                  - cell "$4.00" [ref=f2e839]
+                  - cell "$12.00" [ref=f2e840]
+                  - cell "$0.60" [ref=f2e841]
+                  - cell "-" [ref=f2e842]
+                - row [ref=f2e843]:
+                  - cell "Grok Build 0.1" [ref=f2e844]
+                  - cell "$1.00" [ref=f2e845]
+                  - cell "$2.00" [ref=f2e846]
+                  - cell "$0.20" [ref=f2e847]
+                  - cell "-" [ref=f2e848]
+                - row [ref=f2e849]:
+                  - cell "GPT 5.6 Sol (≤ 272K tokens)" [ref=f2e850]
+                  - cell "$5.00" [ref=f2e851]
+                  - cell "$30.00" [ref=f2e852]
+                  - cell "$0.50" [ref=f2e853]
+                  - cell "$6.25" [ref=f2e854]
+                - row [ref=f2e855]:
+                  - cell "GPT 5.6 Sol (> 272K tokens)" [ref=f2e856]
+                  - cell "$10.00" [ref=f2e857]
+                  - cell "$45.00" [ref=f2e858]
+                  - cell "$1.00" [ref=f2e859]
+                  - cell "$12.50" [ref=f2e860]
+                - row [ref=f2e861]:
+                  - cell "GPT 5.6 Terra (≤ 272K tokens)" [ref=f2e862]
+                  - cell "$2.50" [ref=f2e863]
+                  - cell "$15.00" [ref=f2e864]
+                  - cell "$0.25" [ref=f2e865]
+                  - cell "$3.125" [ref=f2e866]
+                - row [ref=f2e867]:
+                  - cell "GPT 5.6 Terra (> 272K tokens)" [ref=f2e868]
+                  - cell "$5.00" [ref=f2e869]
+                  - cell "$22.50" [ref=f2e870]
+                  - cell "$0.50" [ref=f2e871]
+                  - cell "$6.25" [ref=f2e872]
+                - row [ref=f2e873]:
+                  - cell "GPT 5.6 Luna (≤ 272K tokens)" [ref=f2e874]
+                  - cell "$1.00" [ref=f2e875]
+                  - cell "$6.00" [ref=f2e876]
+                  - cell "$0.10" [ref=f2e877]
+                  - cell "$1.25" [ref=f2e878]
+                - row [ref=f2e879]:
+                  - cell "GPT 5.6 Luna (> 272K tokens)" [ref=f2e880]
+                  - cell "$2.00" [ref=f2e881]
+                  - cell "$9.00" [ref=f2e882]
+                  - cell "$0.20" [ref=f2e883]
+                  - cell "$2.50" [ref=f2e884]
+                - row [ref=f2e885]:
+                  - cell "GPT 5.5 (≤ 272K tokens)" [ref=f2e886]
+                  - cell "$5.00" [ref=f2e887]
+                  - cell "$30.00" [ref=f2e888]
+                  - cell "$0.50" [ref=f2e889]
+                  - cell "-" [ref=f2e890]
+                - row [ref=f2e891]:
+                  - cell "GPT 5.5 (> 272K tokens)" [ref=f2e892]
+                  - cell "$10.00" [ref=f2e893]
+                  - cell "$45.00" [ref=f2e894]
+                  - cell "$1.00" [ref=f2e895]
+                  - cell "-" [ref=f2e896]
+                - row [ref=f2e897]:
+                  - cell "GPT 5.5 Pro" [ref=f2e898]
+                  - cell "$30.00" [ref=f2e899]
+                  - cell "$180.00" [ref=f2e900]
+                  - cell "$30.00" [ref=f2e901]
+                  - cell "-" [ref=f2e902]
+                - row [ref=f2e903]:
+                  - cell "GPT 5.4 (≤ 272K tokens)" [ref=f2e904]
+                  - cell "$2.50" [ref=f2e905]
+                  - cell "$15.00" [ref=f2e906]
+                  - cell "$0.25" [ref=f2e907]
+                  - cell "-" [ref=f2e908]
+                - row [ref=f2e909]:
+                  - cell "GPT 5.4 (> 272K tokens)" [ref=f2e910]
+                  - cell "$5.00" [ref=f2e911]
+                  - cell "$22.50" [ref=f2e912]
+                  - cell "$0.50" [ref=f2e913]
+                  - cell "-" [ref=f2e914]
+                - row [ref=f2e915]:
+                  - cell "GPT 5.4 Pro" [ref=f2e916]
+                  - cell "$30.00" [ref=f2e917]
+                  - cell "$180.00" [ref=f2e918]
+                  - cell "$30.00" [ref=f2e919]
+                  - cell "-" [ref=f2e920]
+                - row [ref=f2e921]:
+                  - cell "GPT 5.4 Mini" [ref=f2e922]
+                  - cell "$0.75" [ref=f2e923]
+                  - cell "$4.50" [ref=f2e924]
+                  - cell "$0.075" [ref=f2e925]
+                  - cell "-" [ref=f2e926]
+                - row [ref=f2e927]:
+                  - cell "GPT 5.4 Nano" [ref=f2e928]
+                  - cell "$0.20" [ref=f2e929]
+                  - cell "$1.25" [ref=f2e930]
+                  - cell "$0.02" [ref=f2e931]
+                  - cell "-" [ref=f2e932]
+                - row [ref=f2e933]:
+                  - cell "GPT 5.3 Codex Spark" [ref=f2e934]
+                  - cell "$1.75" [ref=f2e935]
+                  - cell "$14.00" [ref=f2e936]
+                  - cell "$0.175" [ref=f2e937]
+                  - cell "-" [ref=f2e938]
+                - row [ref=f2e939]:
+                  - cell "GPT 5.3 Codex" [ref=f2e940]
+                  - cell "$1.75" [ref=f2e941]
+                  - cell "$14.00" [ref=f2e942]
+                  - cell "$0.175" [ref=f2e943]
+                  - cell "-" [ref=f2e944]
+                - row [ref=f2e945]:
+                  - cell "GPT 5.2" [ref=f2e946]
+                  - cell "$1.75" [ref=f2e947]
+                  - cell "$14.00" [ref=f2e948]
+                  - cell "$0.175" [ref=f2e949]
+                  - cell "-" [ref=f2e950]
+                - row [ref=f2e951]:
+                  - cell "GPT 5.2 Codex" [ref=f2e952]
+                  - cell "$1.75" [ref=f2e953]
+                  - cell "$14.00" [ref=f2e954]
+                  - cell "$0.175" [ref=f2e955]
+                  - cell "-" [ref=f2e956]
+                - row [ref=f2e957]:
+                  - cell "GPT 5.1" [ref=f2e958]
+                  - cell "$1.07" [ref=f2e959]
+                  - cell "$8.50" [ref=f2e960]
+                  - cell "$0.107" [ref=f2e961]
+                  - cell "-" [ref=f2e962]
+                - row [ref=f2e963]:
+                  - cell "GPT 5.1 Codex" [ref=f2e964]
+                  - cell "$1.07" [ref=f2e965]
+                  - cell "$8.50" [ref=f2e966]
+                  - cell "$0.107" [ref=f2e967]
+                  - cell "-" [ref=f2e968]
+                - row [ref=f2e969]:
+                  - cell "GPT 5.1 Codex Max" [ref=f2e970]
+                  - cell "$1.25" [ref=f2e971]
+                  - cell "$10.00" [ref=f2e972]
+                  - cell "$0.125" [ref=f2e973]
+                  - cell "-" [ref=f2e974]
+                - row [ref=f2e975]:
+                  - cell "GPT 5.1 Codex Mini" [ref=f2e976]
+                  - cell "$0.25" [ref=f2e977]
+                  - cell "$2.00" [ref=f2e978]
+                  - cell "$0.025" [ref=f2e979]
+                  - cell "-" [ref=f2e980]
+                - row [ref=f2e981]:
+                  - cell "GPT 5" [ref=f2e982]
+                  - cell "$1.07" [ref=f2e983]
+                  - cell "$8.50" [ref=f2e984]
+                  - cell "$0.107" [ref=f2e985]
+                  - cell "-" [ref=f2e986]
+                - row [ref=f2e987]:
+                  - cell "GPT 5 Codex" [ref=f2e988]
+                  - cell "$1.07" [ref=f2e989]
+                  - cell "$8.50" [ref=f2e990]
+                  - cell "$0.107" [ref=f2e991]
+                  - cell "-" [ref=f2e992]
+                - row [ref=f2e993]:
+                  - cell "GPT 5 Nano" [ref=f2e994]
+                  - cell "$0.05" [ref=f2e995]
+                  - cell "$0.40" [ref=f2e996]
+                  - cell "$0.005" [ref=f2e997]
+                  - cell "-" [ref=f2e998]
+            - paragraph [ref=f2e999]:
+              - text: Você pode notar
+              - emphasis [ref=f2e1000]: Claude Haiku 3.5
+              - text: no seu histórico de uso. Este é um
+              - link "low cost model" [ref=f2e1001] [cursor=pointer]:
+                - /url: /docs/config/#models
+              - text: usado para gerar os títulos das suas sessões.
+            - complementary "Nota" [ref=f2e1002]:
+              - paragraph [ref=f2e1003]: Nota
+              - paragraph [ref=f2e1007]: As taxas de cartão de crédito são repassadas a preço de custo (4.4% + $0.30 por transação); não cobramos nada além disso.
+            - paragraph [ref=f2e1008]: "Os modelos gratuitos:"
+            - list [ref=f2e1009]:
+              - listitem [ref=f2e1010]: DeepSeek V4 Flash Free está disponível no OpenCode por tempo limitado. A equipe está usando esse período para coletar feedback e melhorar o modelo.
+              - listitem [ref=f2e1011]: MiMo-V2.5 Free está disponível no OpenCode por tempo limitado. A equipe está usando esse período para coletar feedback e melhorar o modelo.
+              - listitem [ref=f2e1012]: North Mini Code Free está disponível no OpenCode por tempo limitado. A equipe está usando esse período para coletar feedback e melhorar o modelo.
+              - listitem [ref=f2e1013]: Nemotron 3 Ultra Free está disponível no OpenCode por tempo limitado. A equipe está usando esse período para coletar feedback e melhorar o modelo.
+              - listitem [ref=f2e1014]: Big Pickle é um modelo stealth que está gratuito no OpenCode por tempo limitado. A equipe está usando esse período para coletar feedback e melhorar o modelo.
+            - paragraph [ref=f2e1015]:
+              - link "Entre em contato" [ref=f2e1016] [cursor=pointer]:
+                - /url: mailto:help@anoma.ly
+              - text: se você tiver alguma dúvida.
+            - separator [ref=f2e1017]
+            - heading [level=3] [ref=f2e1018]:
+              - link "Recarga automática" [ref=f2e1019]:
+                - /url: "#recarga-automática"
+            - paragraph [ref=f2e1020]: Se o seu saldo cair abaixo de $5, o Zen recarregará automaticamente $20.
+            - paragraph [ref=f2e1021]: Você pode alterar o valor da recarga automática. Também pode desativar a recarga automática por completo.
+            - separator [ref=f2e1022]
+            - heading [level=3] [ref=f2e1023]:
+              - link "Limites mensais" [ref=f2e1024]:
+                - /url: "#limites-mensais"
+            - paragraph [ref=f2e1025]: Você também pode definir um limite mensal de uso para todo o workspace e para cada membro da sua equipe.
+            - paragraph [ref=f2e1026]: Por exemplo, digamos que você defina um limite mensal de uso de $20; o Zen não usará mais de $20 em um mês. Mas, se você tiver a recarga automática ativada, o Zen pode acabar cobrando mais de $20 se o seu saldo cair abaixo de $5.
+            - separator [ref=f2e1027]
+            - heading [level=3] [ref=f2e1028]:
+              - link "Modelos obsoletos" [ref=f2e1029]:
+                - /url: "#modelos-obsoletos"
+            - table [ref=f2e1030]:
+              - rowgroup [ref=f2e1031]:
+                - row [ref=f2e1032]:
+                  - columnheader "Modelo" [ref=f2e1033]
+                  - columnheader "Data de descontinuação" [ref=f2e1034]
+              - rowgroup [ref=f2e1035]:
+                - row [ref=f2e1036]:
+                  - cell "GPT 5.2 Codex" [ref=f2e1037]
+                  - cell "July 23, 2026" [ref=f2e1038]
+                - row [ref=f2e1039]:
+                  - cell "GPT 5.1 Codex" [ref=f2e1040]
+                  - cell "July 23, 2026" [ref=f2e1041]
+                - row [ref=f2e1042]:
+                  - cell "GPT 5.1 Codex Max" [ref=f2e1043]
+                  - cell "July 23, 2026" [ref=f2e1044]
+                - row [ref=f2e1045]:
+                  - cell "GPT 5.1 Codex Mini" [ref=f2e1046]
+                  - cell "July 23, 2026" [ref=f2e1047]
+                - row [ref=f2e1048]:
+                  - cell "GPT 5 Codex" [ref=f2e1049]
+                  - cell "July 23, 2026" [ref=f2e1050]
+                - row [ref=f2e1051]:
+                  - cell "Claude Opus 4.1" [ref=f2e1052]
+                  - cell "August 5, 2026" [ref=f2e1053]
+                - row [ref=f2e1054]:
+                  - cell "Claude Sonnet 4" [ref=f2e1055]
+                  - cell "June 15, 2026" [ref=f2e1056]
+                - row [ref=f2e1057]:
+                  - cell "Claude Haiku 3.5" [ref=f2e1058]
+                  - cell "February 16, 2026" [ref=f2e1059]
+                - row [ref=f2e1060]:
+                  - cell "Gemini 3 Pro" [ref=f2e1061]
+                  - cell "March 9, 2026" [ref=f2e1062]
+                - row [ref=f2e1063]:
+                  - cell "MiniMax M2.5" [ref=f2e1064]
+                  - cell "August 5, 2026" [ref=f2e1065]
+                - row [ref=f2e1066]:
+                  - cell "MiniMax M2.1" [ref=f2e1067]
+                  - cell "March 15, 2026" [ref=f2e1068]
+                - row [ref=f2e1069]:
+                  - cell "GLM 5" [ref=f2e1070]
+                  - cell "May 14, 2026" [ref=f2e1071]
+                - row [ref=f2e1072]:
+                  - cell "GLM 4.7" [ref=f2e1073]
+                  - cell "March 15, 2026" [ref=f2e1074]
+                - row [ref=f2e1075]:
+                  - cell "GLM 4.6" [ref=f2e1076]
+                  - cell "March 15, 2026" [ref=f2e1077]
+                - row [ref=f2e1078]:
+                  - cell "Kimi K2.5" [ref=f2e1079]
+                  - cell "August 5, 2026" [ref=f2e1080]
+                - row [ref=f2e1081]:
+                  - cell "Kimi K2 Thinking" [ref=f2e1082]
+                  - cell "March 6, 2026" [ref=f2e1083]
+                - row [ref=f2e1084]:
+                  - cell "Kimi K2" [ref=f2e1085]
+                  - cell "March 6, 2026" [ref=f2e1086]
+                - row [ref=f2e1087]:
+                  - cell "Qwen3 Coder 480B" [ref=f2e1088]
+                  - cell "February 6, 2026" [ref=f2e1089]
+            - separator [ref=f2e1090]
+            - heading [level=2] [ref=f2e1091]:
+              - link "Privacidade" [ref=f2e1092]:
+                - /url: "#privacidade"
+            - paragraph [ref=f2e1093]: "Todos os nossos modelos são hospedados nos US. Nossos provedores seguem uma política de zero-retention e não usam seus dados para treinamento de modelos, com as seguintes exceções:"
+            - list [ref=f2e1094]:
+              - listitem [ref=f2e1095]: "Big Pickle: Durante seu período gratuito, os dados coletados podem ser usados para melhorar o modelo."
+              - listitem [ref=f2e1096]: "DeepSeek V4 Flash Free: Durante seu período gratuito, os dados coletados podem ser usados para melhorar o modelo."
+              - listitem [ref=f2e1097]: "MiMo-V2.5 Free: Durante seu período gratuito, os dados coletados podem ser usados para melhorar o modelo."
+              - listitem [ref=f2e1098]:
+                - text: "North Mini Code Free: Durante o período gratuito, os dados coletados poderão ser retidos e usados para aprimorar o modelo. Não envie dados pessoais ou confidenciais. Consulte nossos"
+                - link "Termos de Uso" [ref=f2e1099] [cursor=pointer]:
+                  - /url: https://cohere.com/terms-of-use
+                - text: e nossa
+                - link "Política de Privacidade" [ref=f2e1100] [cursor=pointer]:
+                  - /url: https://cohere.com/privacy
+                - text: .
+              - listitem [ref=f2e1101]:
+                - text: "Nemotron 3 Ultra Free (endpoints gratuitos da NVIDIA): Apenas para uso de avaliação — não envie dados pessoais ou confidenciais. Seu uso é registrado para fins de segurança e para melhorar os produtos e serviços da NVIDIA. Os dados de sessão registrados para fins de melhoria não estão vinculados à sua identidade nem a qualquer identificador persistente. Para mais informações sobre nossas práticas de processamento de dados, consulte nossa"
+                - link "Política de Privacidade" [ref=f2e1102] [cursor=pointer]:
+                  - /url: https://assets.ngc.nvidia.com/products/api-catalog/legal/NVIDIA%20API%20Trial%20Terms%20of%20Service.pdf
+                - text: . Ao interagir com este endpoint, você consente com a nossa coleta, registro e uso dessas informações e com os
+                - link "NVIDIA API Trial Terms of Service" [ref=f2e1103] [cursor=pointer]:
+                  - /url: https://assets.ngc.nvidia.com/products/api-catalog/legal/NVIDIA%20API%20Trial%20Terms%20of%20Service.pdf
+                - text: .
+              - listitem [ref=f2e1104]:
+                - text: "OpenAI APIs: As solicitações são retidas por 30 dias de acordo com"
+                - link "OpenAI’s Data Policies" [ref=f2e1105] [cursor=pointer]:
+                  - /url: https://platform.openai.com/docs/guides/your-data
+                - text: .
+              - listitem [ref=f2e1106]:
+                - text: "Anthropic APIs: As solicitações são retidas por 30 dias de acordo com"
+                - link "Anthropic’s Data Policies" [ref=f2e1107] [cursor=pointer]:
+                  - /url: https://docs.anthropic.com/en/docs/claude-code/data-usage
+                - text: .
+            - separator [ref=f2e1108]
+            - heading [level=2] [ref=f2e1109]:
+              - link "Para equipes" [ref=f2e1110]:
+                - /url: "#para-equipes"
+            - paragraph [ref=f2e1111]: O Zen também funciona muito bem para equipes. Você pode convidar colegas de equipe, atribuir papéis, selecionar os modelos que sua equipe usa e muito mais.
+            - complementary "Nota" [ref=f2e1112]:
+              - paragraph [ref=f2e1113]: Nota
+              - paragraph [ref=f2e1117]: Workspaces estão atualmente gratuitos para equipes como parte do beta.
+            - paragraph [ref=f2e1118]: Gerenciar seu workspace está atualmente gratuito para equipes como parte do beta. Em breve, compartilharemos mais detalhes sobre os preços.
+            - separator [ref=f2e1119]
+            - heading [level=3] [ref=f2e1120]:
+              - link "Papéis" [ref=f2e1121]:
+                - /url: "#papéis"
+            - paragraph [ref=f2e1122]: "Você pode convidar colegas de equipe para o seu workspace e atribuir papéis:"
+            - list [ref=f2e1123]:
+              - listitem [ref=f2e1124]:
+                - strong [ref=f2e1125]: Admin
+                - text: ": Gerenciar modelos, membros, chaves de API e cobrança"
+              - listitem [ref=f2e1126]:
+                - strong [ref=f2e1127]: Member
+                - text: ": Gerenciar apenas as próprias chaves de API"
+            - paragraph [ref=f2e1128]: Admins também podem definir limites mensais de gastos para cada membro para manter os custos sob controle.
+            - separator [ref=f2e1129]
+            - heading [level=3] [ref=f2e1130]:
+              - link "Acesso a modelos" [ref=f2e1131]:
+                - /url: "#acesso-a-modelos"
+            - paragraph [ref=f2e1132]: Admins podem habilitar ou desabilitar modelos específicos para o workspace. Solicitações feitas a um modelo desabilitado retornarão um erro.
+            - paragraph [ref=f2e1133]: Isso é útil em casos nos quais você quer desabilitar o uso de um modelo que coleta dados.
+            - separator [ref=f2e1134]
+            - heading [level=3] [ref=f2e1135]:
+              - link "Traga sua própria chave" [ref=f2e1136]:
+                - /url: "#traga-sua-própria-chave"
+            - paragraph [ref=f2e1137]: Você pode usar suas próprias chaves de API da OpenAI ou Anthropic e ainda acessar outros modelos no Zen.
+            - paragraph [ref=f2e1138]: Quando você usa suas próprias chaves, os tokens são cobrados diretamente pelo provedor, não pelo Zen.
+            - paragraph [ref=f2e1139]: Por exemplo, sua organização pode já ter uma chave para OpenAI ou Anthropic e você quer usar essa em vez da que o Zen fornece.
+            - separator [ref=f2e1140]
+            - heading [level=2] [ref=f2e1141]:
+              - link "Objetivos" [ref=f2e1142]:
+                - /url: "#objetivos"
+            - paragraph [ref=f2e1143]: "Criamos o OpenCode Zen para:"
+            - list [ref=f2e1144]:
+              - listitem [ref=f2e1145]:
+                - text: Fazer
+                - strong [ref=f2e1146]: benchmark
+                - text: dos melhores modelos/provedores para agentes de codificação.
+              - listitem [ref=f2e1147]:
+                - text: Ter acesso às opções de
+                - strong [ref=f2e1148]: mais alta qualidade
+                - text: e não degradar o desempenho nem encaminhar para provedores mais baratos.
+              - listitem [ref=f2e1149]:
+                - text: Repassar quaisquer
+                - strong [ref=f2e1150]: quedas de preço
+                - text: vendendo a preço de custo; assim, a única margem é para cobrir nossas taxas de processamento.
+              - listitem [ref=f2e1151]:
+                - text: Não ter
+                - strong [ref=f2e1152]: lock-in
+                - text: ", permitindo que você o use com qualquer outro agente de codificação. E sempre permitir que você use qualquer outro provedor com o OpenCode também."
+          - generic [ref=f2e1154]:
+            - generic [ref=f2e1155]:
+              - link "Editar página" [ref=f2e1156] [cursor=pointer]:
+                - /url: https://github.com/anomalyco/opencode/edit/dev/packages/web/src/content/docs/pt-br/zen.mdx
+              - link "Encontrou um bug? Abra uma issue" [ref=f2e1159] [cursor=pointer]:
+                - /url: https://github.com/anomalyco/opencode/issues/new
+              - link "Participe da nossa comunidade no Discord" [ref=f2e1162] [cursor=pointer]:
+                - /url: https://opencode.ai/discord
+              - generic [ref=f2e1167]:
+                - generic [ref=f2e1168]: Selecionar língua
+                - combobox "Selecionar língua" [ref=f2e1169] [cursor=pointer]:
+                  - option "English"
+                  - option "العربية"
+                  - option "Bosanski"
+                  - option "Dansk"
+                  - option "Deutsch"
+                  - option "Español"
+                  - option "Français"
+                  - option "Italiano"
+                  - option "日本語"
+                  - option "한국어"
+                  - option "Norsk Bokmål"
+                  - option "Polski"
+                  - option "Português (Brasil)" [selected]
+                  - option "Русский"
+                  - option "ไทย"
+                  - option "Türkçe"
+                  - option "简体中文"
+                  - option "繁體中文"
+            - generic [ref=f2e1170]:
+              - paragraph [ref=f2e1171]:
+                - text: ©
+                - link "Anomaly" [ref=f2e1172] [cursor=pointer]:
+                  - /url: https://anoma.ly
+              - paragraph [ref=f2e1173]:
+                - text: "Última atualização:"
+                - time [ref=f2e1174]: 20 de jul. de 2026

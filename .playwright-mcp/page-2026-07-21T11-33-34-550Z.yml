@@ -1,0 +1,49 @@
+- generic [ref=e1]:
+  - generic: FindBorderBarSize
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e14]:
+        - generic [ref=e17] [cursor=pointer]: Chat
+        - generic [ref=e21] [cursor=pointer]: Board
+        - generic [ref=e25] [cursor=pointer]: Execução
+        - generic [ref=e29] [cursor=pointer]: Frota
+        - generic [ref=e33] [cursor=pointer]: Docs/RAG
+      - generic [ref=e39]:
+        - generic [ref=e40] [cursor=pointer]: Decisões
+        - generic [ref=e43] [cursor=pointer]: Custo
+        - generic [ref=e46] [cursor=pointer]: Config
+        - generic [ref=e49] [cursor=pointer]: Planejamento
+    - generic [ref=e52]: Terminal
+  - generic [ref=e125]:
+    - heading "Knowledge" [level=2] [ref=e126]
+    - textbox "Buscar documentos..." [ref=e128]
+    - generic [ref=e129]:
+      - list [ref=e132]:
+        - listitem [ref=e133]:
+          - generic [ref=e134] [cursor=pointer]: SuperApp
+        - listitem [ref=e136]:
+          - generic [ref=e137] [cursor=pointer]:
+            - generic [ref=e138]: ▾
+            - generic [ref=e139]: Conceitos
+          - list [ref=e140]:
+            - listitem [ref=e141]:
+              - generic [ref=e142] [cursor=pointer]: Agente
+            - listitem [ref=e144]:
+              - generic [ref=e145] [cursor=pointer]: Task
+            - listitem [ref=e147]:
+              - generic [ref=e148] [cursor=pointer]: Wiki
+        - listitem [ref=e150]:
+          - generic [ref=e151] [cursor=pointer]: Playbook
+      - generic [ref=e153]: Selecione um documento na árvore
+  - paragraph [ref=e160]: Nenhuma decisão pendente
+  - generic [ref=e77]:
+    - generic [ref=e78]: Decisões
+    - generic [ref=e81]: Custo
+    - generic [ref=e84]: Config
+    - generic [ref=e87]: Planejamento
+    - generic [ref=e90]: Terminal
+    - generic [ref=e93]: Chat
+    - generic [ref=e96]: Board
+    - generic [ref=e99]: Execução
+    - generic [ref=e102]: Frota
+    - generic [ref=e105]: Docs/RAG

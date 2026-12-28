@@ -1,0 +1,60 @@
+- generic [ref=f1e3]:
+  - banner [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - generic [ref=f1e6]: Estaleiro
+      - generic [ref=f1e7]: v0.0.1
+      - generic [ref=f1e8]: local
+    - button "Ativar modo claro" [ref=f1e10]: ☀
+  - main [ref=f1e11]:
+    - generic [ref=f1e12]:
+      - generic: FindBorderBarSize
+      - generic [ref=f1e14]:
+        - generic [ref=f1e15]:
+          - generic [ref=f1e25]:
+            - generic [ref=f1e28] [cursor=pointer]: Chat
+            - generic [ref=f1e32] [cursor=pointer]: Board
+            - generic [ref=f1e36] [cursor=pointer]: Execução
+            - generic [ref=f1e40] [cursor=pointer]: Frota
+            - generic [ref=f1e44] [cursor=pointer]: Docs/RAG
+          - generic [ref=f1e50]:
+            - generic [ref=f1e51] [cursor=pointer]: Decisões
+            - generic [ref=f1e54] [cursor=pointer]: Custo
+            - generic [ref=f1e57] [cursor=pointer]: Config
+            - generic [ref=f1e60] [cursor=pointer]: Planejamento
+        - generic [ref=f1e63]: Terminal
+      - generic [ref=f1e71]:
+        - generic [ref=f1e72]:
+          - generic [ref=f1e73]:
+            - generic [ref=f1e74]: Conversas
+            - button "+ Nova conversa" [ref=f1e75] [cursor=pointer]
+          - paragraph [ref=f1e77]: Nenhuma conversa ainda.
+        - generic [ref=f1e78]:
+          - generic [ref=f1e79]:
+            - button "Ocultar conversas" [ref=f1e80] [cursor=pointer]: «
+            - combobox [disabled] [ref=f1e81]:
+              - generic: Modelo...
+              - generic [ref=f1e82]: ▼
+            - generic [ref=f1e83] [cursor=pointer]:
+              - checkbox "Modo agente" [ref=f1e84]
+              - text: Modo agente
+            - button "Definir workspace" [ref=f1e85] [cursor=pointer]:
+              - generic [ref=f1e86]: 📁
+              - text: definir workspace
+            - generic [ref=f1e87] [cursor=pointer]:
+              - checkbox "CLAUDE.md" [ref=f1e88]
+              - text: CLAUDE.md
+          - log [ref=f1e89]
+      - generic [ref=f1e90]:
+        - generic [ref=f1e91]: Decisões
+        - generic [ref=f1e94]: Custo
+        - generic [ref=f1e97]: Config
+        - generic [ref=f1e100]: Planejamento
+        - generic [ref=f1e103]: Terminal
+        - generic [ref=f1e106]: Chat
+        - generic [ref=f1e109]: Board
+        - generic [ref=f1e112]: Execução
+        - generic [ref=f1e115]: Frota
+        - generic [ref=f1e118]: Docs/RAG
+  - contentinfo [ref=f1e121]:
+    - generic [ref=f1e122]: Estaleiro v0.0.1
+    - generic [ref=f1e123]: "tema: dark"

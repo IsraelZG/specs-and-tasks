@@ -1,0 +1,64 @@
+- generic [ref=f6e3]:
+  - banner [ref=f6e4]:
+    - generic [ref=f6e5]:
+      - generic [ref=f6e6]: Estaleiro
+      - generic [ref=f6e7]: v0.0.1
+      - generic [ref=f6e8]: local
+    - button "Ativar modo claro" [ref=f6e10]: ☀
+  - main [ref=f6e11]:
+    - generic [ref=f6e12]:
+      - generic: FindBorderBarSize
+      - generic [ref=f6e14]:
+        - generic [ref=f6e15]:
+          - generic [ref=f6e25]:
+            - generic [ref=f6e28] [cursor=pointer]: Chat
+            - generic [ref=f6e32] [cursor=pointer]: Board
+            - generic [ref=f6e36] [cursor=pointer]: Execução
+            - generic [ref=f6e40] [cursor=pointer]: Frota
+            - generic [ref=f6e44] [cursor=pointer]: Docs/RAG
+            - generic [ref=f6e48] [cursor=pointer]: Diagnóstico
+          - generic [ref=f6e54]:
+            - generic [ref=f6e55] [cursor=pointer]: Inspector
+            - generic [ref=f6e58] [cursor=pointer]: Decisões
+            - generic [ref=f6e61] [cursor=pointer]: Custo
+            - generic [ref=f6e64] [cursor=pointer]: Config
+            - generic [ref=f6e67] [cursor=pointer]: Planejamento
+        - generic [ref=f6e70]: Terminal
+      - generic [ref=f6e78]:
+        - generic [ref=f6e79]:
+          - generic [ref=f6e80]:
+            - generic [ref=f6e81]: Conversas
+            - button "+ Nova conversa" [ref=f6e82] [cursor=pointer]
+          - paragraph [ref=f6e84]: Nenhuma conversa ainda.
+        - generic [ref=f6e85]:
+          - generic [ref=f6e86]:
+            - button "Ocultar conversas" [ref=f6e87] [cursor=pointer]: «
+            - combobox [disabled] [ref=f6e88]:
+              - generic: Modelo...
+              - generic [ref=f6e89]: ▼
+            - generic [ref=f6e90] [cursor=pointer]:
+              - checkbox "Modo agente" [ref=f6e91]
+              - text: Modo agente
+            - button "Definir workspace" [ref=f6e92] [cursor=pointer]:
+              - generic [ref=f6e93]: 📁
+              - text: definir workspace
+            - generic [ref=f6e94] [cursor=pointer]:
+              - checkbox "CLAUDE.md" [ref=f6e95]
+              - text: CLAUDE.md
+          - log [ref=f6e96]
+      - generic [ref=f6e97]:
+        - generic [ref=f6e98]: Inspector
+        - generic [ref=f6e101]: Decisões
+        - generic [ref=f6e104]: Custo
+        - generic [ref=f6e107]: Config
+        - generic [ref=f6e110]: Planejamento
+        - generic [ref=f6e113]: Terminal
+        - generic [ref=f6e116]: Chat
+        - generic [ref=f6e119]: Board
+        - generic [ref=f6e122]: Execução
+        - generic [ref=f6e125]: Frota
+        - generic [ref=f6e128]: Docs/RAG
+        - generic [ref=f6e131]: Diagnóstico
+  - contentinfo [ref=f6e134]:
+    - generic [ref=f6e135]: Estaleiro v0.0.1
+    - generic [ref=f6e136]: "tema: dark"

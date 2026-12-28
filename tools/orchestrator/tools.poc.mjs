@@ -19,7 +19,8 @@ const BASH_ALLOWLIST = (() => {
 })();
 const BASH_TIMEOUT_MS = 120_000;
 
-/** cwd está dentro do repo de controle (Docs)? Se sim, git write é PROIBIDO (regra inviolável). */
+/** cwd está dentro do repo de controle (Docs)? Se sim, git write é PROIBIDO (regra inviolável).
+ *  A branch MGTIA_ROOT (env var) foi adicionada para suportar caminho customizado; não é `no-op`. */
 function isDocsRepo(cwd) {
   const root = process.env.MGTIA_ROOT;
   if (root) {

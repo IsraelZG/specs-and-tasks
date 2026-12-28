@@ -1,0 +1,1 @@
+{"task":"GATE-TEST","phase":"gate.build","ts":"2026-07-17T19:07:22.946Z","wallMs":1234,"host":"Vivobook16","os":"arm64/win32","node":"v22.20.0","cmd":"pnpm gate test","exitCode":0,"actor":"gate"}

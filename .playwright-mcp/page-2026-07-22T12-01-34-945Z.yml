@@ -1,0 +1,146 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: Estaleiro
+      - generic [ref=e7]: v0.0.1
+      - generic [ref=e8]: local
+    - button "Ativar modo claro" [ref=e10]: ☀
+  - main [ref=e11]:
+    - generic [ref=e12]:
+      - generic: FindBorderBarSize
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - generic [ref=e25]:
+            - generic [ref=e28] [cursor=pointer]: Chat
+            - generic [ref=e32] [cursor=pointer]: Board
+            - generic [ref=e36] [cursor=pointer]: Execução
+            - generic [ref=e40] [cursor=pointer]: Frota
+            - generic [ref=e44] [cursor=pointer]: Docs/RAG
+          - generic [ref=e50]:
+            - generic [ref=e51] [cursor=pointer]: Decisões
+            - generic [ref=e54] [cursor=pointer]: Custo
+            - generic [ref=e57] [cursor=pointer]: Config
+            - generic [ref=e60] [cursor=pointer]: Planejamento
+        - generic [ref=e63]: Terminal
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - generic [ref=e74]: Conversas
+            - button "+ Nova conversa" [ref=e75] [cursor=pointer]
+          - generic [ref=e76]:
+            - generic [ref=e78]:
+              - generic "test" [ref=e79] [cursor=pointer]
+              - generic [ref=e80]:
+                - button "Renomear test" [ref=e81] [cursor=pointer]: ✎
+                - button "Excluir test" [ref=e82] [cursor=pointer]: 🗑
+            - generic [ref=e84]:
+              - generic "hello" [ref=e85] [cursor=pointer]
+              - generic [ref=e86]:
+                - button "Renomear hello" [ref=e87] [cursor=pointer]: ✎
+                - button "Excluir hello" [ref=e88] [cursor=pointer]: 🗑
+            - generic [ref=e90]:
+              - generic "ping" [ref=e91] [cursor=pointer]
+              - generic [ref=e92]:
+                - button "Renomear ping" [ref=e93] [cursor=pointer]: ✎
+                - button "Excluir ping" [ref=e94] [cursor=pointer]: 🗑
+            - generic [ref=e96]:
+              - generic "e2e-conv-1784554965907" [ref=e97] [cursor=pointer]
+              - generic [ref=e98]:
+                - button "Renomear e2e-conv-1784554965907" [ref=e99] [cursor=pointer]: ✎
+                - button "Excluir e2e-conv-1784554965907" [ref=e100] [cursor=pointer]: 🗑
+            - generic [ref=e102]:
+              - generic "teste" [ref=e103] [cursor=pointer]
+              - generic [ref=e104]:
+                - button "Renomear teste" [ref=e105] [cursor=pointer]: ✎
+                - button "Excluir teste" [ref=e106] [cursor=pointer]: 🗑
+            - generic [ref=e108]:
+              - generic "Responda só com a palavra PONG" [ref=e109] [cursor=pointer]
+              - generic [ref=e110]:
+                - button "Renomear Responda só com a palavra PONG" [ref=e111] [cursor=pointer]: ✎
+                - button "Excluir Responda só com a palavra PONG" [ref=e112] [cursor=pointer]: 🗑
+        - generic [ref=e113]:
+          - generic [ref=e114]:
+            - button "Ocultar conversas" [ref=e115] [cursor=pointer]: «
+            - generic [ref=e159]:
+              - generic [ref=e160]: "Provider:"
+              - generic [ref=e161]: openrouter (seed)
+              - generic [ref=e162]: (https://openrouter.ai/api/v1)
+            - combobox [ref=e116]:
+              - generic [ref=e117]: ▼
+            - generic [ref=e118] [cursor=pointer]:
+              - checkbox "Modo agente" [ref=e119]
+              - text: Modo agente
+            - button "Definir workspace" [ref=e120] [cursor=pointer]:
+              - generic [ref=e121]: 📁
+              - text: definir workspace
+            - generic [ref=e122] [cursor=pointer]:
+              - checkbox "CLAUDE.md" [ref=e123]
+              - text: CLAUDE.md
+          - log [ref=e124]
+          - generic [ref=e164]:
+            - textbox "Digite sua mensagem..." [ref=e165]
+            - button "Enviar" [disabled]
+      - generic [ref=e171]:
+        - generic [ref=e172]:
+          - heading "Config / Provider Profiles" [level=2] [ref=e173]
+          - generic [ref=e174]:
+            - generic [ref=e175]:
+              - heading "Profiles" [level=4] [ref=e176]
+              - button "+ New" [ref=e177] [cursor=pointer]
+            - generic [ref=e178]:
+              - generic [ref=e180]:
+                - generic [ref=e181]: deepseek (seed)
+                - generic [ref=e182]: remote
+                - generic [ref=e184]: Key set
+              - paragraph [ref=e185]: https://api.deepseek.com/v1
+              - generic [ref=e186]:
+                - button "Activate" [ref=e219] [cursor=pointer]
+                - button "Edit" [ref=e187] [cursor=pointer]
+                - button "Rotate Key" [ref=e188] [cursor=pointer]
+                - button "Delete" [ref=e189] [cursor=pointer]
+            - generic [ref=e190]:
+              - generic [ref=e192]:
+                - generic [ref=e193]: openrouter (seed)
+                - generic [ref=e194]: remote
+                - generic [ref=e220]: Active
+                - generic [ref=e195]: Key set
+              - paragraph [ref=e196]: https://openrouter.ai/api/v1
+              - generic [ref=e197]:
+                - button "Edit" [ref=e199] [cursor=pointer]
+                - button "Rotate Key" [ref=e200] [cursor=pointer]
+                - button "Delete" [ref=e201] [cursor=pointer]
+        - generic [ref=e202]:
+          - heading "Config / Servers MCP" [level=2] [ref=e203]
+          - generic [ref=e204]:
+            - paragraph [ref=e205]: Nenhum server MCP configurado.
+            - generic [ref=e206]:
+              - heading "Suggested Servers" [level=4] [ref=e207]
+              - paragraph [ref=e208]: "One-click install for popular MCP servers:"
+              - generic [ref=e209]:
+                - generic [ref=e210]: Playwright BrowserMicrosoft Playwright MCP browser automation
+                - button "Add" [ref=e211] [cursor=pointer]
+          - generic [ref=e212]:
+            - heading "Adicionar server MCP" [level=4] [ref=e213]
+            - textbox "Nome do server MCP" [ref=e214]:
+              - /placeholder: "Nome (ex.: everything)"
+            - textbox "Comando do server MCP" [ref=e215]:
+              - /placeholder: "Comando (ex.: npx)"
+            - textbox "Args do server MCP" [ref=e216]:
+              - /placeholder: "Args (ex.: -y @modelcontextprotocol/server-everything)"
+            - generic [ref=e217]:
+              - button "Testar conexão" [disabled]
+              - button "Adicionar" [ref=e218] [cursor=pointer]
+      - generic [ref=e125]:
+        - generic [ref=e126]: Decisões
+        - generic [ref=e129]: Custo
+        - generic [ref=e132]: Config
+        - generic [ref=e135]: Planejamento
+        - generic [ref=e138]: Terminal
+        - generic [ref=e141]: Chat
+        - generic [ref=e144]: Board
+        - generic [ref=e147]: Execução
+        - generic [ref=e150]: Frota
+        - generic [ref=e153]: Docs/RAG
+  - contentinfo [ref=e156]:
+    - generic [ref=e157]: Estaleiro v0.0.1
+    - generic [ref=e158]: "tema: dark"

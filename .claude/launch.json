@@ -6,6 +6,12 @@
       "runtimeExecutable": "cmd",
       "runtimeArgs": ["/c", "cd /d C:\\Dev2026\\superapp && set PORT=8899 && pnpm estaleiro:standalone"],
       "port": 8899
+    },
+    {
+      "name": "estaleiro-ui-dev",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "cd /d C:\\Dev2026\\superapp && pnpm --filter @plataforma/estaleiro-ui dev"],
+      "port": 5199
     }
   ]
 }

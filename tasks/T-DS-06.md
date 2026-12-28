@@ -1,7 +1,9 @@
 ---
 id: T-DS-06
+machine: Vivobook16
+worktree_path: C:\Dev2026\.superapp-worktrees\T-DS-06
 title: "Porta query/inspect do catálogo AI-ready"
-status: ready
+status: in_progress
 complexity: 4
 target_agent: logic_agent
 reviewer_agent: agile_reviewer
@@ -192,3 +194,5 @@ pnpm --filter @plataforma/design-system catalog:inspect -- Button
 - **[2026-07-15T18:56]** - *gpt-5* - `[Triado]`: Catálogo query-inspect para autoria de SPEC:PAGE triado; reendurecer após T-DS-02 e T-DS-03.
 - **[2026-07-15T20:18]** - *gpt-5* - `[Endurecido]`: Reescrita sobre artefatos reais; ranking, paths portáveis, CLIs, anti-fake e Dashi 16cbc33 fixados.
 - **[2026-07-15T20:18]** - *system* - `[Auto-promovida]`: deps todas done
+- **[2026-09-19T14:38]** - *Codex* - `[Iniciado]`: Iniciando M01: baseline e implementação da porta query/inspect do catálogo do Design System.
+- **[2026-09-19T14:42]** - *Codex* - `[Pausado/Handoff]`: Bloqueio de baseline: build passa, lint passa, mas pnpm --filter @plataforma/design-system test falha antes de alterações. tests/tokens-build.test.ts procura variables-light.css e variables-dark.css; o build atual gera theme-light.css e theme-dark.css. Corrigir ou decidir a compatibilidade desse contrato fora do escopo T-DS-06 antes de codificar a porta de catálogo.
